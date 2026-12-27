@@ -44,8 +44,7 @@ def page(monkeypatch, tmp_path):
             return script
         monkeypatch.setattr("policyqa.backends.get_backend", backend)
         at = AppTest.from_file(APP, default_timeout=60).run()
-        at.file_uploader[0].set_value(files)
-        return at.run()
+        return at.file_uploader[0].set_value(files).run() if files else at
     return start
 
 

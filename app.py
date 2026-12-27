@@ -1,14 +1,17 @@
 """Web UI: upload policies, ask, and see each answer proved on the PDF page.  Run: streamlit run app.py --server.address localhost"""
 import hashlib
+import json
 import tempfile
 from pathlib import Path
 
+import numpy as np
 import streamlit as st
 from dotenv import load_dotenv
 
 from policyqa.backends import get_backend, get_embeddings
 from policyqa.graph import LABELS, NOT_FOUND, SILENT, build_graph
-from policyqa.health import ADVICE
+from policyqa.health import ADVICE, Health
+from policyqa.index import PolicyIndex
 from policyqa.llm import LLMError
 from policyqa.proof import render_proof
 from policyqa.runs import LOG, NOT_AN_ANSWER, QuestionTooLong, answer_question
@@ -19,6 +22,7 @@ load_dotenv()
 st.set_option("client.showErrorDetails", "none")  # Streamlit Cloud turns this back on; never show a stack trace to a visitor
 
 DATA = Path(".policyqa")
+READY = Path("policies/ready")  # read in advance by policies/make_ready.py, so nobody waits for these
 MAX_QUESTIONS = 30  # per visit. It protects the day's model allowance from one open tab; reloading the page resets it
 EXAMPLES = ["Is cataract surgery covered in the first year?", "How long do I wait for a pre-existing disease?",
             "Are dental implants covered?"]
@@ -31,12 +35,33 @@ def plain(s: str) -> str:
     return "".join("\\" + ch if ch in "\\`*_{}[]<>#$~|" else ch for ch in s)
 
 
-@st.cache_resource(show_spinner="Reading the policies. About 20 seconds for each PDF…", max_entries=4)
+@st.cache_resource(show_spinner=False)
+def search_model():
+    return get_embeddings()
+
+
+@st.cache_resource(show_spinner="Opening the policies…")
+def load_ready():
+    """The policies the page opens with, or None if there are none."""
+    if not (READY / "chunks.jsonl").exists():
+        return None
+    health = {name: Health(**h) for name, h in json.loads((READY / "health.json").read_text(encoding="utf-8")).items()}
+    return PolicyIndex.load(READY, search_model()), [], health, {p.name: p.read_bytes() for p in READY.glob("*.pdf")}
+
+
+@st.cache_resource(show_spinner="Reading your policies. This can take a minute or more for each PDF…", max_entries=4)
 def load(key: str, _files: list[tuple[str, bytes]]):
+    """The uploaded policies, next to the ready ones."""
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp).resolve()
-        index, notes, health = read_uploads(_files, root, get_embeddings())
-        return index, notes, health, {str(p): p.read_bytes() for p in root.iterdir() if p.suffix.lower() == ".pdf"}
+        index, notes, health = read_uploads(_files, root, search_model())
+        pdfs = {str(p): p.read_bytes() for p in root.iterdir() if p.suffix.lower() == ".pdf"}
+    if ready := load_ready():
+        both = PolicyIndex(ready[0].chunks + index.chunks)
+        if index.vecs is not None:  # join the vectors, so nothing is embedded twice
+            both.vecs, both.emb = np.vstack([ready[0].vecs, index.vecs]), index.emb
+        return both, notes, ready[2] | health, ready[3] | pdfs
+    return index, notes, health, pdfs
 
 
 def advice(verdict: str) -> str:
@@ -46,26 +71,35 @@ def advice(verdict: str) -> str:
 with st.sidebar:
     st.header("Policies")
     files = st.file_uploader("Policy wording PDFs", type="pdf", accept_multiple_files=True)
+    st.caption("Public policy wordings only. Never upload a customer's own policy.")
 
 st.title("Health Policy Q&A")
-if not files:
+try:
+    ready = load_ready()
+except SystemExit as e:  # the search model could not be downloaded
+    st.error(str(e))
+    st.stop()
+if not files and not ready:
     st.write("Upload one or more policy wordings to begin. Every answer is shown on the page it came from.")
     st.stop()
 
 typed = st.session_state.setdefault("typed_names", {})  # kept per visitor, by file
-taken: set[str] = set()
+taken = set(ready[0].policies) if ready else set()
 names = [display_name(f.name, taken, typed.get(f.file_id, "")) for f in files]
 # a new name counts as a new upload, so search, answers and citations can't be left with the old one
 uploads = [(f"{name}.pdf", f.getvalue()) for name, f in zip(names, files)]
 try:
-    index, notes, health, pdfs = load(hashlib.sha256(b"".join(name.encode() + content for name, content in uploads)).hexdigest(), uploads)
+    index, notes, health, pdfs = ready if not files else load(
+        hashlib.sha256(b"".join(name.encode() + content for name, content in uploads)).hexdigest(), uploads)
     graph = build_graph(index, (backend := get_backend(cache_dir=DATA / "llm-cache")))
 except (UploadError, LLMError, SystemExit) as e:  # these messages are written for the reader
     st.error(str(e))
     st.stop()
 with st.sidebar:
-    chosen = st.multiselect("Policies to ask about", index.policies, default=index.policies)
-    with st.expander("Correct a policy name"), st.form("names", border=False):
+    # a visitor's own policies are asked first. The ready ones can be added to compare
+    chosen = st.multiselect("Policies to ask about", index.policies, default=[p for p in index.policies if p in names] or index.policies)
+if files:
+    with st.sidebar, st.expander("Correct a policy name"), st.form("names", border=False):
         boxes = [(f, name, st.text_input(f"Name for {plain(f.name)}", name, max_chars=MAX_NAME)) for f, name in zip(files, names) if name in index.policies]
         st.caption("The name is sent to the model provider with your question. Changing it reads the PDFs again.")
         if st.form_submit_button("Use these names"):

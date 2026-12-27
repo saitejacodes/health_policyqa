@@ -8,7 +8,7 @@ The brief for this project, point by point. Run the commands from the project fo
 | Policy name, page and clause with every answer | Yes | The `Sources:` list of any answer. `--proof <folder>` highlights each quote on its page | `test_claim_on_wrong_policy_rejected` |
 | Say "I couldn't find this in the policy" and don't guess | Yes | `python -m policyqa ask "Will they pay me for the salary I lose while I am in hospital?"` | `test_silent_policy_says_what_was_searched_and_that_silence_is_not_a_no` |
 | Notice when the first search isn't enough | Yes | Add `--trace` to the cataract question. The judge step says what is unclear and searches again, up to three times | `test_searching_stops_after_three_rounds` |
-| Two or more real policies | Yes, three | `python -m policyqa clauses` | A check by hand: the list names all three |
+| Two or more real policies | Yes, three | Open the web page: all three are loaded | `test_the_three_policies_in_the_repository_open_without_being_read_or_embedded_again` |
 | LangChain or LangGraph | Yes, LangGraph | `policyqa/graph.py` | `build_graph` returns the compiled graph that every answer uses |
 | Command line | Yes | `python -m policyqa --help` | A check by hand: the commands in the README |
 | Web page (optional) | Yes | `streamlit run app.py --server.address localhost` | `test_an_answer_shows_both_policies_the_steps_and_the_cost` |

@@ -12,3 +12,4 @@
 ## [2026-12-27] ingest | Four fixes after the locked questions (entries 47 to 51), run 14: practice only
 ## [2026-12-27] ingest | Ten new questions by an AI that never saw the app: agent 5/10, one search 3/10 (entry 52)
 ## [2026-12-27] ingest | Fixes after the 5 of 10, a second look at them, and B15 (entries 53 to 59), run 15: practice only
+## [2026-12-27] ingest | One zip of saved results, and three policies ready when the page opens (entries 62 and 63)

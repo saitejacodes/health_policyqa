@@ -16,17 +16,22 @@ python -m policyqa ingest policies/                       # after adding the PDF
 python -m policyqa ask "Is cataract surgery covered in the first year?" --trace
 ```
 
-To try it before you have real PDFs: `python -m policyqa ingest tests/fixtures` (two fictional policies).
+The web page needs no `ingest`. It opens with three real policies: `streamlit run app.py --server.address localhost`.
+To try the commands before you have real PDFs: `python -m policyqa ingest tests/fixtures` (two fictional policies).
 
 ## Add the policies
 
-Download these into `policies/`. `policies/policies.json` already maps the file names to display names.
+The commands read the PDFs in `policies/`. Copy the three from `policies/ready/`, or download them. `policies/policies.json` already maps the file names
+to display names.
 
-- `icici.pdf`: ICICI Lombard Complete Health Insurance policy wording, UIN ICIHLIP25035V082425, 63 pages. Look for it on icicilombard.com
+- `icici.pdf`: ICICI Lombard Complete Health Insurance policy wording, UIN ICIHLIP25035V082425, 63 pages, from [ICICI Lombard](https://www.icicilombard.com/docs/default-source/apps/chirenewal/assets/pdf/chi_policy_wordings_new.pdf)
 - `bajaj.pdf`: https://www.bajajgeneralinsurance.com/download-documents/health-insurance/my-health-care-plan-(plan-6)/MY-HEALTH-CARE-PLAN-(PLAN-6)_PF_POLICY-WORDINGS.pdf
-- `star.pdf`: Star Health Assure Insurance Policy wording, version V.12 / 2026, UIN SHAHLIP26048V032526, 47 pages, from [Star's product page](https://www.starhealth.in/health-insurance/star-assure/)
+- `star.pdf`: Star Health Assure Insurance Policy wording, version V.12 / 2026, UIN SHAHLIP26048V032526, 47 pages, listed on [Star's downloads page](https://www.starhealth.in/downloads/)
 
 The UIN is the policy's official number and is printed in the PDF. Insurers replace these files, so check that it matches. The tests and scores need these versions.
+The documents belong to the insurers. The copies in `policies/ready/` are there so the page can highlight each quote on its page.
+
+`policies/ready/` also holds the text and search vectors, read in advance. After changing a PDF or the way PDFs are read, run `python policies/make_ready.py`.
 
 Bajaj is a good test of a second search. Its cataract clause (Excl02, page 17) gives no number of months.
 The 24 months is in the Table of Benefits on page 44.
@@ -49,7 +54,7 @@ Lines marked `CHECK` during ingest point to places where the split may be wrong,
 
 `ask --proof <folder>` saves each cited PDF page as an image with the quote highlighted.
 
-Web page: `streamlit run app.py --server.address localhost` (the last part keeps it on this computer, because the page has no login; if it asks for an email, press Enter), then upload one or more policy PDFs. It says how well each PDF was read, and warns you if it was read badly. It draws the agent's steps while it works and highlights each quote on its PDF page.
+Web page: `streamlit run app.py --server.address localhost` (the last part keeps it on this computer, because the page has no login; if it asks for an email, press Enter). It opens with the three policies above. You can upload up to five of your own, and questions then go to those first. It says how well each PDF was read, and warns you if it was read badly. It draws the agent's steps while it works and highlights each quote on its PDF page.
 In the sidebar you can choose which policies to ask about and correct a policy's name.
 
 ## The model
@@ -159,7 +164,7 @@ The unit tests use a scripted model, so they check the machinery and not a real 
 - The rules for finding clauses were built on three real policies (Bajaj, ICICI and Star). No fourth insurer has been tried, so check each new one.
 - Some PDFs join words ("includingLoyalty"). Quotes may differ from the page in spacing only. A quote that starts or ends in the middle of a joined
   word such as "Bonusof" is refused, because code can't tell it from half a word.
-- Reading a 45-page PDF takes about 20 seconds, mostly to find tables and hidden text.
+- Reading a 45-page PDF takes about 20 seconds, mostly to find tables and hidden text. On Streamlit's free hosting a 44-page PDF took 130 seconds.
 - Scanned PDFs are skipped with a message.
 - Search by meaning runs on your machine. The first run downloads its model file, so connect to the internet once before a demo.
   `POLICYQA_EMBEDDINGS=off` in `.env` turns it off.
@@ -169,9 +174,9 @@ The unit tests use a scripted model, so they check the machinery and not a real 
 
 ## Three-minute demo
 
-1. Give the PDFs readable names, such as `ICICI Complete Health.pdf`. The page shows the file name.
-2. Run `streamlit run app.py --server.address localhost`, upload two and ask "Are dental implants covered?". Watch the steps light up.
-3. Show the two verdicts side by side, each with its exception highlighted on the PDF page.
+1. If you upload a PDF, give it a readable name first. The page shows the file name.
+2. Run `streamlit run app.py --server.address localhost` and ask "Are dental implants covered?". Watch the steps light up.
+3. Show the three verdicts side by side, each with its exception highlighted on the PDF page.
 4. Open "How I got this answer". Each step says "(model)" or "(code)", and each branch says when it is taken.
 5. Ask something the policies don't answer. It says it couldn't find it, and that this doesn't mean "not covered".
 6. Run `python -m policyqa attack` and show how many wrong claims are stopped.

@@ -61,7 +61,7 @@ flowchart LR
 | `evaluate.py` | Scores answers against the question sets |
 | `attack.py` | Breaks correct claims on purpose and counts what is stopped |
 
-`app.py` is the web page. `eval/hidden_instructions.py` runs the 14 planted-instruction attacks.
+`app.py` is the web page. It opens with `policies/ready/`, which `policies/make_ready.py` makes from the PDFs. `eval/hidden_instructions.py` runs the 14 planted-instruction attacks.
 
 **If you change one of these, check the others too:** `verify.py` is used by exceptions, linked, cover_time, waits, proof, attack and graph. `index.py` is used by graph,
 exceptions, runs, uploads and evaluate. Changing `prompts.py`, `schemas.py` or the model name means every saved reply is asked again.

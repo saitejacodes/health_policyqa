@@ -510,3 +510,15 @@ An AI compared the app with the build plan, line by line. What we changed, each 
   and checks the locked results against the same checksums. Two old checklists that nothing linked to were removed.
 - **Online:** the `address` line left `.streamlit/config.toml`, and `app.py` hides error details itself, because Streamlit Cloud turns them back on. On your own
   computer, start the page with `--server.address localhost`. Without it, anyone on the same Wi-Fi can open the page.
+
+## 63. The page opens with the three policies (27 December 2026, decided by Saiteja)
+
+- **Problem:** on Streamlit's free hosting, reading one 44-page PDF took 130 seconds. Every teammate would have had to upload three.
+- **Tried:** the same page with the policies read in advance. On a laptop it opened in seconds, gave the same answer to "Are dental implants covered?", and still drew the steps and
+  highlighted each quote. Its memory peaked at 0.39 GB.
+- **Decision:** `policies/make_ready.py` saves the text, the search vectors and the PDFs in `policies/ready/`. The PDFs are needed because the highlight is drawn on
+  the real page.
+- **Uploads stay.** They are joined to the ready policies for that visitor only, and questions go to the upload first, which also saves model calls.
+- **Cost:** the insurers' three PDFs are now in a public repository. They are offered on the insurers' own sites, but the insurers own them. Making the repository
+  private was the other choice.
+- The answering code in `policyqa/` did not change, so the scores still describe this version.

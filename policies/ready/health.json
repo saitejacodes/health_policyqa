@@ -1,0 +1,17 @@
+{
+  "Bajaj My Health Care": {
+    "verdict": "good",
+    "reasons": [],
+    "score": 1.0
+  },
+  "ICICI Complete Health": {
+    "verdict": "good",
+    "reasons": [],
+    "score": 0.96875
+  },
+  "Star Health Assure": {
+    "verdict": "good",
+    "reasons": [],
+    "score": 0.984375
+  }
+}

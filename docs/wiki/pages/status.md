@@ -6,7 +6,7 @@ related: [working-safely, verdict-rules]
 ---
 # Status and scores
 
-The app on 27 December: upload check, number chain, search by meaning, "Also see" lines, and two rounds of fixes (entries 47 to 50 and 53 to 60). All 798 tests pass.
+The app on 27 December: upload check, number chain, search by meaning, "Also see" lines, and two rounds of fixes (entries 47 to 50 and 53 to 60). All 807 tests pass.
 Model for every row: `google_genai:gemini-3.5-flash-lite`.
 
 | Measure | Result | Out of 10 | 9.89 met |
