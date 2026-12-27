@@ -517,7 +517,7 @@ The assistant that built the code also wrote these questions.
 
 ## Ten new questions from an AI that never saw the app: 5 of 10 (27 December 2026)
 
-This is the unseen score of the version in this folder (`ec40ffaf02f0`). The code was frozen, then a separate AI wrote ten questions from the three PDFs.
+This is the unseen score of that day's version (`ec40ffaf02f0`). The code was frozen, then a separate AI wrote ten questions from the three PDFs.
 Saiteja approved the expected answers, the file was locked, and each question was asked once.
 
 | | Agent | One search |
@@ -595,3 +595,29 @@ The 59 saved answers, replayed on the version in this folder. No model calls.
 - The README used to call the cataract question a good test of a second search. The first round already looks in the benefits table, so it is settled in one.
 
 The commands to replay one of them are in [REQUIREMENTS.md](REQUIREMENTS.md).
+
+## Twelve new questions on the version in this folder: 9 of 12 (28 December 2026)
+
+This is the unseen score of the version in this folder (`7b1c0f94e553`). A separate AI wrote the questions from the three PDFs, and they were sealed until the answers were saved.
+Each was asked once.
+
+| | Agent |
+|---|---|
+| Fully right | **9/12** |
+| Said yes when the policy says no | 0 |
+| Verdict right | 10/12 |
+| Quotes found on the PDF page they cite | 40/40 |
+| Model calls, including failed ones | 61 |
+| Missed | P05, P07, P11 |
+
+- **P11 is the worst miss.** It says the father was 61 or older when he joined, so he pays 10%. He was 59. The number check and the second reader both let it through. Code does
+  the sums for waiting periods, but not for age.
+- **P07 was right until our code changed it.** The model said "covered". Code added the general limits of hospital treatment and changed the verdict to "covered with conditions".
+- **P05 has the right verdict without the amounts.** The 16% is in a table row split over two pages, and our reader lost which zone it belongs to. The number check refused the
+  customer's own 10%.
+- **Practice could not have shown the P07 fault.** None of the 59 earlier questions has plain "covered" as the right verdict. These twelve had two, and both were missed.
+- One search has not been asked these questions yet, so this set says nothing about whether the agent is better.
+- Nobody checked the expected answers before the run. They were checked against the PDFs afterwards, and all twelve hold.
+- With 9 of 12 right, the true rate could be anywhere from about 43% to 95%.
+
+Every answer, reply and the code: `eval/results/held-out-4-2026-12-28/RESULT.md`.

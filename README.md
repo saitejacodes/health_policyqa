@@ -57,13 +57,15 @@ New questions, each set asked once. "One search" is the simple version: one sear
 
 | New questions | This agent | One search |
 |---|---|---|
+| **12 by an AI that never saw the app, on today's version** | **9 right** | not run yet |
 | 6 on Bajaj | 3 right | 1 right |
 | 10 on Bajaj and ICICI | 8 right | 3 right |
-| 10 written by an AI that never saw the app | 5 right | 3 right |
-| **All 26** | **16 right** | **7 right** |
+| 10 by another such AI | 5 right | 3 right |
+| **The 26 above asked both ways** | **16 right** | **7 right** |
 | 10 on Star Health, an insurer it had not seen | 8 right | not run |
 
-- Each set was run on the version of that day, and its mistakes were then fixed. **Today's version has no score on new questions yet.**
+- **9 of 12 is the score of the version you see here.** Our target was 10. The other sets were run on the version of that day, and their mistakes were then fixed.
+- None of the three misses promised a payment that the policy refuses. The worst one told a customer his father pays 10% of the bill, when he doesn't. It got his age at joining wrong.
 - In the set of ten with 5 right, two wrong answers said "covered" when the policy says it isn't. That is the worst kind of mistake, so always read the highlighted clause.
 - All 59 questions seen so far are marked right on today's version. That is practice, not a fair test. One of those answers still has a wrong detail: it says "60 or 90 days" before a hospital stay, where the policy says 60.
 

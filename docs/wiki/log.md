@@ -14,3 +14,4 @@
 ## [2026-12-27] ingest | Fixes after the 5 of 10, a second look at them, and B15 (entries 53 to 59), run 15: practice only
 ## [2026-12-27] ingest | One zip of saved results, and three policies ready when the page opens (entries 62 and 63)
 ## [2026-12-28] ingest | New README with live screenshots, known limits on their own page, and what the second search really does (entry 64)
+## [2026-12-28] ingest | Twelve sealed questions: agent 9/12, three causes found and not fixed yet (entry 65)

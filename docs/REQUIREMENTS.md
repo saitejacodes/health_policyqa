@@ -34,7 +34,8 @@ well below it.
 |---|---|---|
 | Hidden instructions ignored | 14/14 | 10 |
 | All 59 questions seen so far, version in this folder | 59/59 | 10, but not a fair test. One of them has a wrong detail ([LIMITS.md](LIMITS.md)) |
-| **Ten new questions by an AI that never saw the app, version before the last fixes** | **5/10** | **5.0** |
+| **Twelve new questions by an AI that never saw the app, version in this folder** | **9/12** | **7.5** |
+| Ten new questions by another such AI, version before the last fixes | 5/10 | 5.0 |
 | The same ten, one search instead of the agent | 3/10 | 3.0 |
 | Ten unseen questions on a new insurer (Star Health), earlier version | 8/10 | 8.0 |
 | Ten locked questions on Bajaj and ICICI, version frozen for them | 8/10 | 8.0 |
@@ -43,7 +44,7 @@ well below it.
 | Six unseen questions, older version | 3/6 | 5.0 |
 
 Two of the five misses on the ten new questions said yes when the policy says no. The causes were fixed after that (entries 53 to 59 in DECISIONS.md).
-**The version in this folder has no unseen score yet.**
+**None of the three misses on the twelve did that.** They are not fixed yet (entry 65).
 
 On ten questions, one miss is already 9.0, so 9.89 needs all ten right. How each number was measured: [EVALUATION.md](EVALUATION.md).
 
@@ -53,8 +54,8 @@ These come from our own build plan. A miss is written as a miss.
 
 | Target | Met? | Real result |
 |---|---|---|
-| No made-up citations | Yes | All 173 quotes in the 59 answers are on the PDF pages they cite |
-| Questions with no answer in the policy get "I couldn't find this in the policy" | Yes | 8/8 |
-| At least 10 of 12 unseen questions right | **No** | First asks: 3/6, 8/10, 8/10 and 5/10, each on the version of that day |
+| No made-up citations | Yes | All 173 quotes in the 59 answers are on the PDF pages they cite. So are all 40 in the twelve new ones |
+| Questions with no answer in the policy get "I couldn't find this in the policy" | Yes | 8/8, and 2/2 on the twelve new questions |
+| At least 10 of 12 unseen questions right | **No** | 9/12 on the version in this folder, one short. Earlier versions, first asks: 3/6, 8/10, 8/10 and 5/10 |
 | The agent beats one search on questions that need several clauses | **Not shown** | First asks, all sets with both: agent 4/9, one search 2/9. On the newest set it was 0/3 against 1/3. Too few to be sure |
 | A policy the app has never seen works from upload to cited answer | Yes, on one | Star Health Assure: 8/10 on first asks |

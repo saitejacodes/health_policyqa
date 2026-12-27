@@ -531,3 +531,12 @@ An AI compared the app with the build plan, line by line. What we changed, each 
   those answers cites a clause that only the later search found (EVALUATION.md, "How often it searches again").
 - **What we did about it:** the documents now say so. The loop itself was not changed.
 - **Not changed:** the answering code. It stays frozen until the twelve sealed questions have been asked.
+
+## 65. The twelve sealed questions: 9 of 12 (28 December 2026, run approved by Saiteja)
+
+- **Result:** 9 of 12 on the version in this folder. The target was 10, so it is a miss. The score stays.
+- **Why that night:** Google's rate limit page shows 500 calls a day for this model. We had been working with our own guess of 447. That left enough for the agent, but not for
+  one search as well, so the comparison waits for the next day's calls.
+- **Found:** three causes, listed in EVALUATION.md. Two are in our own code: it turns "covered" into "covered with conditions" whenever a general limit exists, and it refuses a
+  number the customer gave when a claim repeats it.
+- **Not changed:** the answering code. None of the three causes is fixed yet.

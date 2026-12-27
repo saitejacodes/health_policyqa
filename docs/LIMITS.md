@@ -8,6 +8,10 @@ What this prototype can't do, or can get wrong. The scores are in [EVALUATION.md
 - **A right verdict can carry a wrong detail.** For scans before a hospital stay, one answer says Bajaj Plans 2 and 3 cover "60 or 90 days". The policy says 60 before and
   90 after. The table prints them together as "60/90", so the number check lets it through. Our scorer marks that answer right.
 - **A second clause that changes the answer.** Code fetches a clause that lifts an exclusion only if the policy says so in words like "waived" or "will become payable".
+- **Age is not worked out by code.** "Born in August 1964, joined in March 2024" is left to the model. In one new question it got the age at joining wrong, and said the customer pays 10%
+  when he doesn't.
+- **Plain "covered" is rare.** Hospital treatment nearly always has a general limit, so code changes "covered" to "covered with conditions", even when nothing in the question calls for it.
+- **A table row that runs over two pages** can lose its first cell. In the ICICI policy the co-payment for a costlier zone (16%) is lost this way.
 - **Searching again is rare.** 4 of the 59 questions seen so far needed it. The model decides, so the same question can search twice on one run and once on another.
 - **The model varies.** The same question can cite different clauses on different runs. Question B11 was fully right in 3 of 6 runs, with the same verdict each time.
 - **"Also see" lines** are chosen by rules, so one can be beside the point.

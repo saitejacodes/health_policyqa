@@ -25,7 +25,7 @@ jobs:
       - name: Held-out questions and results are unchanged
         run: |
           unzip -qo eval/saved-results.zip
-          shasum -a 256 -c eval/held_out_2.sha256 eval/held_out_3.sha256 eval/star_held_out.sha256
+          shasum -a 256 -c eval/held_out_2.sha256 eval/held_out_3.sha256 eval/held_out_4.sha256 eval/star_held_out.sha256
           for run in eval/results/*held-out*; do (cd "$run" && shasum -a 256 -c SHA256SUMS); done
       - run: ruff check --select F policyqa tests eval app.py
       - run: mypy policyqa

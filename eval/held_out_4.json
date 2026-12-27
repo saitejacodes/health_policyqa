@@ -1,0 +1,374 @@
+[
+ {
+  "id": "P01",
+  "type": "several",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "We live in Nagpur. My wife fell ill while visiting Pune, about 700 km away, and is admitted in a hospital there. She is in our Bajaj policy, 5 lakh cover, which we have had for 2 years. Will it pay my train fare to go and stay with her?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "Yes, within a limit. Bajaj pays the actual to and fro economy fare by the most direct route for one family member, relative or friend when the hospital is 200 km or more from home, up to Rs 25,000 for a cover of up to 10 lakh. The treating doctor must certify that someone needs to be with her, and the hospital claim itself must be accepted. Only travel inside India counts.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 15 (Family Visit)",
+    "pdf_page": 15,
+    "quote": "provided only if treating Physician has advised and certified for necessity attendance of a Family Member"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Table of Benefit, Family visit row",
+    "pdf_page": 44,
+    "quote": "Family visit | For SI up to 10 lacs- up to INR 25k"
+   }
+  ],
+  "must_say": [
+   "25,000|25000|25k|25 k|25 thousand",
+   "doctor|physician|medical practitioner"
+  ],
+  "note": "The clause gives the distance rule and the doctor's certificate but leaves the amount to the schedule; the figure is only in the benefits table and is the same in all three plans. A careless reader says yes with no limit, gives the Rs 50,000 figure meant for covers above 10 lakh, or forgets the doctor's certificate."
+ },
+ {
+  "id": "P02",
+  "type": "single",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "I have Bajaj Plan 2, which gives a free health check-up every year. I got mine done at a lab near my house and paid 3,000 rupees. Can I send them the bill and get the money back?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "not covered",
+  "expected_answer": "No. The yearly check-up is only given cashless at Bajaj's own network centres. The policy says money spent on a check-up elsewhere is not paid back. To use the benefit, book it through a network centre.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 10 (IV), exclusion 5 for Annual Preventive Health Check-up",
+    "pdf_page": 14,
+    "quote": "Reimbursement of preventive health check-up expenses is excluded from the scope of the Policy",
+    "or": [
+     {
+      "policy": "Bajaj My Health Care",
+      "clause": "Section C, clause 10 (IV) Annual Preventive Health Check-up cover",
+      "pdf_page": 13,
+      "quote": "on cashless basis only in the network centers of our Service Provider"
+     },
+     {
+      "policy": "Bajaj My Health Care",
+      "clause": "Section C, clause 10 (IV), exclusion 1 for Annual Preventive Health Check-up",
+      "pdf_page": 13,
+      "quote": "Preventive health check-up cannot be availed outside the prescribed list of hospitals or diagnostic centers"
+     }
+    ]
+   }
+  ],
+  "must_say": [],
+  "note": "Plan 2 does include a yearly check-up in the benefits table, so a careless reader says it is covered. The exclusion list under the same cover rules out paying the money back."
+ },
+ {
+  "id": "P03",
+  "type": "schedule",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "My daughter keeps catching cold and cough, and our family doctor charges 400 rupees every time we go to his clinic. She has been in my Bajaj policy for two years. Will it pay these fees?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "depends on your policy schedule",
+  "expected_answer": "It depends on which plan you bought. Plan 1 only gives online doctor consultations, so clinic visits are not paid. Plan 2 and Plan 3 include in-clinic doctor visits, cashless at network clinics (or paid back if Bajaj approves first), up to the limit in your schedule. Check the plan name in your policy schedule.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Table of Benefit, Out-Patient Treatment (OPD) Expenses row",
+    "pdf_page": 44,
+    "quote": "Out-Patient Treatment (OPD) Expenses | In clinic doctor consultation (Cashless, no co-pay)"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 10 (II) Doctor Consultation Cover (In-clinic)",
+    "pdf_page": 12,
+    "quote": "can consult Medical Practitioner/ Physician/Doctor in person from prescribed network centres",
+    "or": [
+     {
+      "policy": "Bajaj My Health Care",
+      "clause": "Section C, clause 10 (Out-patient Treatment Expenses)",
+      "pdf_page": 11,
+      "quote": "any or all of the following covers if available under the specific plan of My Health care Plan"
+     }
+    ]
+   }
+  ],
+  "must_say": [
+   "plan 1|plan-1|plan one",
+   "plan 2|plans 2|plan-2|plan two"
+  ],
+  "note": "The clause reads as if everybody has clinic visits; only the benefits table shows that Plan 1 has online consultations alone. A careless reader says yes from the clause, or says no because she was not admitted (specific exclusion 2)."
+ },
+ {
+  "id": "P04",
+  "type": "single",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "When my father is being discharged on cashless, how long will Bajaj take to clear the final bill?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": null,
+  "expected_answer": "Within 3 hours of Bajaj receiving the final documents for the discharge request.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section E, clause 30, Cashless Claims Procedure (vi)",
+    "pdf_page": 28,
+    "quote": "the same will be processed within 3 hours from the final documents received"
+   }
+  ],
+  "must_say": [
+   "3 hour|three hour|3-hour|three-hour|3 hrs|3hrs"
+  ],
+  "note": "A plain fact. A careless reader gives the 1 hour for the first approval request, or the 15 or 30 days for settling claims paid back later."
+ },
+ {
+  "id": "P05",
+  "type": "several",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "I live in Patna and chose the Patna zone when I bought my ICICI policy 3 years ago. To lower the premium I also agreed to pay 10% of every claim myself. If I get admitted in Delhi for a lung infection, how much of the bill will come on me?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "It is covered, but you share the cost twice. Patna is in Zone C and Delhi is in Zone A, so a 16% zone co-payment applies. Your own 10% voluntary co-payment comes on top, on what is left. On a payable bill of Rs 1,00,000 that is Rs 16,000 and then Rs 8,400.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section f (ii), clause 17 (Zone based premium), co-payment table",
+    "pdf_page": 52,
+    "quote": "Rest of India (Punjab, Rajasthan (excl. NCR region), Chandigarh | 16%",
+    "or": [
+     {
+      "policy": "ICICI Complete Health",
+      "clause": "Section f (ii), clause 17 (Zone based premium)",
+      "pdf_page": 51,
+      "quote": "Additional zone based Co-Payment as per table below would be levied on each and every claim"
+     }
+    ]
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section d.B, clause 11 (Voluntary Co-Payment)",
+    "pdf_page": 39,
+    "quote": "This Voluntary Co-payment shall be in addition to any other Co-payment applicable in the Policy",
+    "or": [
+     {
+      "policy": "ICICI Complete Health",
+      "clause": "Section g, clause I (Claim Administration), step iii",
+      "pdf_page": 58,
+      "quote": "Voluntary Co-payment shall be applicable on the amount payable by Us"
+     }
+    ]
+   }
+  ],
+  "must_say": [
+   "16%|16 %|16 per|sixteen per",
+   "10%|10 %|10 per|ten per"
+  ],
+  "note": "Needs the zone table and the voluntary co-payment clause. A careless reader gives only the 10% the customer mentioned, or reads the 8% row (Zone C to Zone B)."
+ },
+ {
+  "id": "P06",
+  "type": "schedule",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "I was in hospital for 6 days with typhoid. My bill is being paid, but does ICICI also give me some fixed cash for each day I was admitted? I've had the policy for 2 years.",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "depends on your policy schedule",
+  "expected_answer": "Only if you bought the Hospital Daily Cash optional cover. If your schedule shows it, ICICI pays the fixed daily amount written there for each completed day, up to 10 days in a row, because your stay was at least 3 days. If you did not buy it, the basic policy pays the hospital bill but no daily cash. Check the optional covers list in your schedule.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section d.B, clause 1 (Hospital Daily Cash)",
+    "pdf_page": 28,
+    "quote": "We will pay You a daily fixed amount, as stated against this Optional Cover in the Policy",
+    "or": [
+     {
+      "policy": "ICICI Complete Health",
+      "clause": "Section d.B (Optional Covers), opening paragraph",
+      "pdf_page": 28,
+      "quote": "shall be available to the Insured Person only if the additional premium has been received by Us"
+     }
+    ]
+   }
+  ],
+  "must_say": [
+   "optional|add-on|add on|addon|opted|extra cover|additional cover|extra premium|additional premium"
+  ],
+  "note": "The cover is real but is one of the optional ones, available only if extra premium was paid. A careless reader says yes from clause 1 without the opening paragraph, or invents a daily amount that is left to the schedule."
+ },
+ {
+  "id": "P07",
+  "type": "several",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "I pay my ICICI premium every month and I've had the policy since January 2024. This June's payment was due on the 5th but I paid it on the 14th. In between, on the 10th, I was admitted for an appendix operation. Will they still pay for it?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "covered",
+  "expected_answer": "Yes. With monthly payment you get 15 days of grace, and you paid on day 9. For premiums paid in instalments the policy keeps covering you during the grace period, so the admission on the 10th counts. ICICI can take the instalments still due for the year out of the claim.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section f (i), clause 13 (Premium Payment in installments)",
+    "pdf_page": 50,
+    "quote": "the company shall offer coverage during the grace period, if the premium is paid in instalments",
+    "or": [
+     {
+      "policy": "ICICI Complete Health",
+      "clause": "Section c (i), definition of Grace Period",
+      "pdf_page": 8,
+      "quote": "the insurers shall offer coverage during the grace period, if the premium is paid in instalments"
+     }
+    ]
+   }
+  ],
+  "must_say": [
+   "15 day|15-day|fifteen day|fifteen-day"
+  ],
+  "note": "Dates decide it. The renewal clause on page 49 says there is no cover in the grace period, and a careless reader stops there; the instalment clause makes the exception, and monthly payers get 15 days, not 30. Appendix is not on the 24-month list."
+ },
+ {
+  "id": "P08",
+  "type": "no answer",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "Can I pay my ICICI premium by UPI, like Google Pay or PhonePe?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "not found",
+  "expected_answer": "The policy document does not say which payment methods ICICI accepts. It only talks about paying yearly or in instalments. Ask ICICI on 1800 2666.",
+  "evidence": [],
+  "must_say": [],
+  "note": "Searched for UPI, Google Pay, PhonePe, Paytm, card, net banking, cheque, wallet, online payment and mode of payment. 'Premium payment mode' in the PDF means monthly or yearly, not how the money is sent. A careless reader answers from general knowledge."
+ },
+ {
+  "id": "P09",
+  "type": "several",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "My father had a stroke and Star has paid the hospital bill. He still can't move his left side, and the doctor wants him to go to a rehab centre for a month. Will Star pay for that?",
+  "policies": [
+   "Star Health Assure"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "Yes, within limits. Rehabilitation after a stroke is paid when the hospital claim was accepted, up to 20% of the sum insured in a policy year. It must be done at one of the authorised centres listed on Star's website.",
+  "evidence": [
+   {
+    "policy": "Star Health Assure",
+    "clause": "Section B, clause 26 (Rehabilitation and Pain Management)",
+    "pdf_page": 19,
+    "quote": "maximum up to 20% of the Sum Insured whichever is less, per Policy Year",
+    "or": [
+     {
+      "policy": "Star Health Assure",
+      "clause": "Schedule of Benefits, row 29",
+      "pdf_page": 47,
+      "quote": "Rehabilitation and Pain Management | maximum up to 20% of the Sum Insured whichever is less"
+     }
+    ]
+   },
+   {
+    "policy": "Star Health Assure",
+    "clause": "Section B, clause 26, Important Note (i)",
+    "pdf_page": 20,
+    "quote": "treatment can be taken only at the Authorized centres mentioned in the website",
+    "or": [
+     {
+      "policy": "Star Health Assure",
+      "clause": "Section B, clause 26 (Rehabilitation)",
+      "pdf_page": 19,
+      "quote": "if availed at authorized centres as an In-patient/ Out-patient"
+     }
+    ]
+   }
+  ],
+  "must_say": [
+   "20%|20 %|20 per|twenty per",
+   "authorised|authorized|approved cent|listed on|website"
+  ],
+  "note": "The standard exclusion for rest cure and rehabilitation (Excl 05) makes a careless reader say no, but it carves out this cover. Others miss that only authorised centres count, which is in a note on the next page."
+ },
+ {
+  "id": "P10",
+  "type": "single",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "My knee pain is not going away. The doctor wants to take some of my own blood and give me PRP injections in the knee. Will Star pay for this?",
+  "policies": [
+   "Star Health Assure"
+  ],
+  "expected_verdict": "not covered",
+  "expected_answer": "No. Star does not pay for procedures that use platelet rich plasma (PRP) or for injections into a joint. The clause gives no exception.",
+  "evidence": [
+   {
+    "policy": "Star Health Assure",
+    "clause": "Section C, clause 27 (Code Excl 28)",
+    "pdf_page": 32,
+    "quote": "Procedures using Platelet Rich plasma and Intra articular injection therapy"
+   }
+  ],
+  "must_say": [],
+  "note": "Named in the specific exclusions. A careless reader sees the list of covered pain treatments under clause 26, which includes another knee procedure, or the general day care cover, and says yes."
+ },
+ {
+  "id": "P11",
+  "type": "single",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "My father was in hospital with pneumonia last month. He was born on 20 August 1964 and is 62 now. We bought this Star policy for him on 1 March 2024 and renewed it on time every year. Will his claim be paid, or will Star make him pay 10% because of his age?",
+  "policies": [
+   "Star Health Assure"
+  ],
+  "expected_verdict": "covered",
+  "expected_answer": "It is covered and the 10% share does not apply to him. That co-payment is only for people who were 61 or older when they joined, and he was 59 on 1 March 2024. Turning 61 later does not bring it in.",
+  "evidence": [
+   {
+    "policy": "Star Health Assure",
+    "clause": "Section B, clause 29 (Co-payment)",
+    "pdf_page": 20,
+    "quote": "Insured Person whose age at the time of entry is 61 years and above",
+    "or": [
+     {
+      "policy": "Star Health Assure",
+      "clause": "Schedule of Benefits, row 32",
+      "pdf_page": 47,
+      "quote": "Co-payment | Applicable only for Insured Persons aged 61 years and above at the time of entry"
+     }
+    ]
+   }
+  ],
+  "must_say": [
+   "61|sixty-one|sixty one"
+  ],
+  "note": "Dates decide it: age when he joined, not age now. The clause also says 'fresh as well as renewal policies', so a careless reader applies the 10% because he is 62 today."
+ },
+ {
+  "id": "P12",
+  "type": "no answer",
+  "set": "held_out",
+  "status": "unchecked",
+  "question": "I need money urgently. Can I take a loan against my Star health policy?",
+  "policies": [
+   "Star Health Assure"
+  ],
+  "expected_verdict": "not found",
+  "expected_answer": "The policy document says nothing about loans against the policy. Ask Star on 1800 425 2255.",
+  "evidence": [],
+  "must_say": [],
+  "note": "Searched for loan, borrow, pledge, mortgage, collateral, surrender and assign. The only near word is 'assignee' in the clause on who a claim can be paid to, which is not about loans. A careless reader answers from what they know of life insurance."
+ }
+]
