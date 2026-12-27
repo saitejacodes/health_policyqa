@@ -11,3 +11,6 @@ policies/*.pdf
 .mypy_cache/
 .ruff_cache/
 .claude/
+# kept in eval/saved-results.zip
+eval/results/*/*
+!eval/results/*/RESULT.md

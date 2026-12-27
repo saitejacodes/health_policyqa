@@ -501,3 +501,12 @@ An AI compared the app with the build plan, line by line. What we changed, each 
 | `held-out-2026-12-26/answers.json` | 64 `source` fields, now `policies/bajaj.pdf` | `35bef63ce198` | `12b009e58d25` |
 | `held-out-2-2026-12-27/run_script.py.txt` | line 13 | `af9bc90e0da6` | `187a81d58d10` |
 | `held-out-2-new-version-2026-12-27/run_script.py.txt` | line 13 | `3a003ab53b85` | `2bb15a564b5f` |
+
+## 62. One branch, one zip of saved results, and a page that can run online (27 December 2026, decided by Saiteja)
+
+- **Problem:** 665 of the 787 files were saved answers and model replies, so the app was hard to find. The page also listened on one computer only (entry 44), so a
+  host could not show it.
+- **Decision:** everything stays on `main`. The saved results are in `eval/saved-results.zip`, and only each `RESULT.md` is shown beside it. GitHub unzips the file on every push
+  and checks the locked results against the same checksums. Two old checklists that nothing linked to were removed.
+- **Online:** the `address` line left `.streamlit/config.toml`, and `app.py` hides error details itself, because Streamlit Cloud turns them back on. On your own
+  computer, start the page with `--server.address localhost`. Without it, anyone on the same Wi-Fi can open the page.

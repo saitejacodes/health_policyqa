@@ -2,6 +2,8 @@
 
 Runs 1 and 2 used `openai/gpt-oss-120b` on Groq, with the Bajaj policy only. Every later run used `gemini-3.5-flash-lite`. The newest result is at the end.
 
+The saved answers and replies named below are in one file. Run `unzip -qo eval/saved-results.zip` in the project folder first, and every `eval/results/` path opens.
+
 ## Run 1: first five development questions (26 December 2026)
 
 ```bash

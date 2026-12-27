@@ -1,1 +1,0 @@
-{"kind":"coverage","policies_named":["Star Health Assure"],"sub_queries":[{"facet":"claim submission period","query":"post hospitalization claim submission timeline"},{"facet":"reimbursement","query":"reimbursement of hospital expenses timeline"}]}

@@ -1,1 +1,0 @@
-{"kind":"coverage","policies_named":["Star Health Assure"],"sub_queries":[{"facet":"accidental death benefit","query":"accidental death sum insured lump sum"},{"facet":"death cover","query":"death benefit payout"}]}

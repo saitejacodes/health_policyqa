@@ -1,4 +1,4 @@
-"""Web UI: upload policies, ask, and see each answer proved on the PDF page.  Run: streamlit run app.py"""
+"""Web UI: upload policies, ask, and see each answer proved on the PDF page.  Run: streamlit run app.py --server.address localhost"""
 import hashlib
 import tempfile
 from pathlib import Path
@@ -16,6 +16,7 @@ from policyqa.steps import NAMES, edges_of, steps_graph
 from policyqa.uploads import MAX_NAME, UploadError, display_name, read_uploads
 
 load_dotenv()
+st.set_option("client.showErrorDetails", "none")  # Streamlit Cloud turns this back on; never show a stack trace to a visitor
 
 DATA = Path(".policyqa")
 MAX_QUESTIONS = 30  # per visit. It protects the day's model allowance from one open tab; reloading the page resets it

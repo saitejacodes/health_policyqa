@@ -10,6 +10,7 @@ To score them again without calling the model, ingest the three PDFs, copy the r
 text will do, because every reply is already saved.
 
 ```bash
+unzip -qo eval/saved-results.zip
 mkdir -p .policyqa/llm-cache
 cp eval/results/practice-59-2026-12-27/replies/*.json .policyqa/llm-cache/
 python -m policyqa eval eval/questions.json

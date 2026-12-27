@@ -7,6 +7,7 @@ related: [status, gotchas]
 # Working safely
 
 **Never change**
+- `eval/saved-results.zip`: holds every saved result listed below. Add a new run with `zip -rqX eval/saved-results.zip eval/results`, and never replace an old one
 - `eval/results/held-out-2026-12-26/`: the final result of the first held-out set
 - `eval/results/star-held-out-2026-12-27/` and `eval/star_held_out.json`: the ten unseen Star questions, asked once
 - `eval/held_out_2.json` and `docs/HELD_OUT_2_TO_CHECK.md`: the ten locked questions. Asked once on each version on 27 December. Asking them again is practice, never a new score

@@ -49,7 +49,7 @@ Lines marked `CHECK` during ingest point to places where the split may be wrong,
 
 `ask --proof <folder>` saves each cited PDF page as an image with the quote highlighted.
 
-Web page: `streamlit run app.py` (if it asks for an email, press Enter), then upload one or more policy PDFs. It says how well each PDF was read, and warns you if it was read badly. It draws the agent's steps while it works and highlights each quote on its PDF page.
+Web page: `streamlit run app.py --server.address localhost` (the last part keeps it on this computer, because the page has no login; if it asks for an email, press Enter), then upload one or more policy PDFs. It says how well each PDF was read, and warns you if it was read badly. It draws the agent's steps while it works and highlights each quote on its PDF page.
 In the sidebar you can choose which policies to ask about and correct a policy's name.
 
 ## The model
@@ -129,6 +129,7 @@ python -m policyqa eval eval/questions.json --retrieval-only
 
 All 24 questions in that file have been seen, so their scores are practice. The held-out sets are `eval/held_out_2.json`, `eval/held_out_3.json` and
 `eval/star_held_out.json`. `eval` leaves them out unless you add `--held-out`. They have been asked by now too, and the first results are in `eval/results/`.
+The full answers and model replies are in `eval/saved-results.zip`. `unzip -qo eval/saved-results.zip` puts them back in `eval/results/`.
 
 GitHub runs the tests, the type checker and a search for leaked keys on every push. It needs no key.
 
@@ -169,7 +170,7 @@ The unit tests use a scripted model, so they check the machinery and not a real 
 ## Three-minute demo
 
 1. Give the PDFs readable names, such as `ICICI Complete Health.pdf`. The page shows the file name.
-2. Run `streamlit run app.py`, upload two and ask "Are dental implants covered?". Watch the steps light up.
+2. Run `streamlit run app.py --server.address localhost`, upload two and ask "Are dental implants covered?". Watch the steps light up.
 3. Show the two verdicts side by side, each with its exception highlighted on the PDF page.
 4. Open "How I got this answer". Each step says "(model)" or "(code)", and each branch says when it is taken.
 5. Ask something the policies don't answer. It says it couldn't find it, and that this doesn't mean "not covered".

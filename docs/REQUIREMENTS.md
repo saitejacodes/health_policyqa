@@ -11,7 +11,7 @@ The brief for this project, point by point. Run the commands from the project fo
 | Two or more real policies | Yes, three | `python -m policyqa clauses` | A check by hand: the list names all three |
 | LangChain or LangGraph | Yes, LangGraph | `policyqa/graph.py` | `build_graph` returns the compiled graph that every answer uses |
 | Command line | Yes | `python -m policyqa --help` | A check by hand: the commands in the README |
-| Web page (optional) | Yes | `streamlit run app.py` | `test_an_answer_shows_both_policies_the_steps_and_the_cost` |
+| Web page (optional) | Yes | `streamlit run app.py --server.address localhost` | `test_an_answer_shows_both_policies_the_steps_and_the_cost` |
 | See how the agent worked (optional) | Yes | "How I got this answer" on the page, or `--trace` | `test_an_answer_shows_both_policies_the_steps_and_the_cost` |
 | A new policy PDF (asked for later) | Yes, tested on one new insurer | Upload a PDF on the page. It says how well the PDF was read | `test_an_upload_says_how_well_each_policy_was_read` |
 
