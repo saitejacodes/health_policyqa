@@ -17,6 +17,7 @@ related: [system-map, working-safely]
 - **`test_held_out_scoring.py` is skipped on GitHub**, because nothing is ingested there. Run it locally after `ingest`.
 - **`policies/ready/` goes stale.** After changing `ingest.py` or a PDF, run `python policies/make_ready.py`, or the page keeps showing the old clauses.
 - **`.policyqa/chunks.jsonl` holds full folder paths.** Never publish it. `make_ready.py` keeps only the file name.
+- **A question that searched twice may not do it again.** The model decides. T08 did in the saved run and didn't on the live page on 28 December. For a demo, replay the saved replies.
 - **Streamlit's free hosting is slow at reading PDFs.** One took 130 seconds there. That is why three policies are read in advance (entry 63).
 - **Search by meaning downloads its model file once.** Run one question online before a demo without internet.
 - **Lines added by code skip the model.** The first version of "Also see" printed planted text. Run the attack test after changing `linked.py`.

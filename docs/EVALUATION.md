@@ -577,3 +577,21 @@ First asks only, from the three sets that were asked both ways. Each set was run
 
 The ten Star questions were asked with the agent only (8/10), so they are not in this table. Time per question has not been measured, because the free plan makes us
 wait between calls.
+
+## How often it searches again (28 December 2026)
+
+The 59 saved answers, replayed on the version in this folder. No model calls.
+
+| Search rounds | Questions |
+|---|---|
+| 1 | 55 |
+| 2 | 2 (T08, N06) |
+| 3 | 2 (H09, N01) |
+
+- **In none of the four did the answer cite a clause that only a later round found.** The second search settled the model's doubt. It didn't add the evidence.
+- **On N06 it was code that filled the gap.** The customer had a heart attack 80 days after buying. The first search missed the 90-day rule. Code saw that this wait was still
+  running and added the clause, and the answer is "not covered".
+- **It isn't fixed per question.** T08 searched twice in the saved run. Asked again on the live page on 28 December, it was settled after one search. The answer was the same.
+- The README used to call the cataract question a good test of a second search. The first round already looks in the benefits table, so it is settled in one.
+
+The commands to replay one of them are in [REQUIREMENTS.md](REQUIREMENTS.md).

@@ -488,7 +488,7 @@ An AI compared the app with the build plan, line by line. What we changed, each 
 - **`eval`** gave 0 of 0 for the two Star files, because their group had another name.
 - **Page numbers** say "PDF p.", because the number printed on the page can differ.
 
-**Left out:** time and tokens for each step, comparing policies, and chat that remembers. They are in the README under "Known limits".
+**Left out:** time and tokens for each step, comparing policies, and chat that remembers. They are in LIMITS.md.
 
 ## 61. Folder paths shortened in three locked result files (27 December 2026, decided by Saiteja)
 
@@ -522,3 +522,12 @@ An AI compared the app with the build plan, line by line. What we changed, each 
 - **Cost:** the insurers' three PDFs are now in a public repository. They are offered on the insurers' own sites, but the insurers own them. Making the repository
   private was the other choice.
 - The answering code in `policyqa/` did not change, so the scores still describe this version.
+
+## 64. A shorter README, and an honest line about the second search (28 December 2026, decided by Saiteja)
+
+- **Problem:** the README had no live link and no picture, the scores were near the end, and its first command failed on a fresh copy because `policies/` was empty.
+- **Decision:** the live link, screenshots and scores come first. The long list of limits moved to LIMITS.md. The screenshots are from the live page.
+- **Found while checking:** REQUIREMENTS.md told people to use the cataract question to see a second search. It no longer needs one. Only 4 of 59 questions do, and none of
+  those answers cites a clause that only the later search found (EVALUATION.md, "How often it searches again").
+- **What we did about it:** the documents now say so. The loop itself was not changed.
+- **Not changed:** the answering code. It stays frozen until the twelve sealed questions have been asked.

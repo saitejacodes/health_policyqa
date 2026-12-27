@@ -24,3 +24,8 @@ def test_every_source_file_is_on_the_wiki_map():
     on_map = (WIKI / "pages/system-map.md").read_text()
     missing = [f.name for f in Path("policyqa").glob("*.py") if not f.name.startswith("__") and f"`{f.name}`" not in on_map]
     assert not missing
+
+
+def test_readme_links_and_pictures_exist():
+    targets = [t for t in re.findall(r"\]\(([^)#\s]+)", Path("README.md").read_text(encoding="utf-8")) if not t.startswith("http")]
+    assert len(targets) > 10 and not [t for t in targets if not Path(t).exists()]
