@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":["ICICI Complete Health"],"sub_queries":[{"facet":"waiting period","query":"initial waiting period critical illness"},{"facet":"claim coverage","query":"hospitalization expenses heart attack"},{"facet":"critical illness benefit","query":"critical illness cover payout"}]}

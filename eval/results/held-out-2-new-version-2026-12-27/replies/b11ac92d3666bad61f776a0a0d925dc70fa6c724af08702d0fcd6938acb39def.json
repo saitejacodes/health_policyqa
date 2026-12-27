@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":[],"sub_queries":[{"facet":"waiting period","query":"waiting period for pre-existing diseases"},{"facet":"hypertension coverage","query":"coverage for hypertension and high blood pressure"},{"facet":"initial waiting period","query":"initial waiting period first 30 days"}]}

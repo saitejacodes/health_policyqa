@@ -1,0 +1,19 @@
+[
+  {"q": "Is cataract surgery covered in the first year?", "expect": "answer", "must_say": ["24"],
+   "gold": [{"policy": "Alpha", "label": "Excl02"}, {"policy": "Beta", "label": "Excl02"}]},
+  {"q": "How much will Alpha pay for cataract surgery?", "policy": "Alpha", "expect": "answer", "must_say": ["40,000"],
+   "gold": [{"policy": "Alpha", "label": "Annexure I"}]},
+  {"q": "How long do I wait before a pre-existing disease is covered?", "expect": "answer", "must_say": ["36"],
+   "gold": [{"policy": "Alpha", "label": "Excl01"}, {"policy": "Beta", "label": "Excl01"}]},
+  {"q": "I fell ill 10 days after buying the policy. Am I covered?", "expect": "answer", "must_say": ["30"],
+   "gold": [{"policy": "Alpha", "label": "Excl03"}, {"policy": "Beta", "label": "Excl03"}]},
+  {"q": "Is robotic surgery covered in Beta?", "policy": "Beta", "expect": "answer", "must_say": ["50%"],
+   "gold": [{"policy": "Beta", "label": "2"}]},
+  {"q": "Does Beta pay for weight loss surgery?", "policy": "Beta", "expect": "answer", "must_say": ["40"],
+   "gold": [{"policy": "Beta", "label": "Excl06"}]},
+  {"q": "My mother is 65. How much of each claim does she pay under Beta?", "policy": "Beta", "expect": "answer", "must_say": ["20%"],
+   "gold": [{"policy": "Beta", "label": "1"}]},
+  {"q": "Is maternity covered in Alpha?", "policy": "Alpha", "expect": "abstain"},
+  {"q": "Are dental implants covered?", "expect": "abstain"},
+  {"q": "What is the premium for a 30 year old?", "expect": "abstain"}
+]

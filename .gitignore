@@ -1,0 +1,13 @@
+.venv/
+.policyqa/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+__pycache__/
+.pytest_cache/
+policies/*.pdf
+.mypy_cache/
+.ruff_cache/
+.claude/

@@ -1,0 +1,31 @@
+# Runs on every push. Needs no API key: the tests use a scripted model and fictional policies.
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the key search below reads the whole history
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - name: No API key in any commit
+        run: |
+          if git log -p --all | grep -qE 'gsk_[A-Za-z0-9]{20,}|AIza[A-Za-z0-9_-]{30,}|AQ\.[A-Za-z0-9_-]{30,}'; then
+            echo "A key was found in the history. Replace the key with its provider, then remove it from the history."; exit 1
+          fi
+      - name: Held-out questions and results are unchanged
+        run: |
+          shasum -a 256 -c eval/held_out_2.sha256 eval/held_out_3.sha256 eval/star_held_out.sha256
+          for run in eval/results/*held-out*; do (cd "$run" && shasum -a 256 -c SHA256SUMS); done
+      - run: ruff check --select F policyqa tests eval app.py
+      - run: mypy policyqa
+      - run: python -m pytest -q

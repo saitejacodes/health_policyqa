@@ -1,0 +1,10 @@
+[
+  {"q": "Is cataract surgery covered in the first year?", "expect": "answer", "must_say": ["24"],
+   "gold": [{"policy": "Star Health Assure", "label": "Excl02"}, {"policy": "Bajaj My Health Care", "label": "Excl02"}]},
+  {"q": "How long is the waiting period for pre-existing diseases?", "expect": "answer", "must_say": ["36"],
+   "gold": [{"policy": "Star Health Assure", "label": "Excl01"}, {"policy": "Bajaj My Health Care", "label": "Excl01"}]},
+  {"q": "I fell ill 10 days after buying the policy. Am I covered?", "expect": "answer", "must_say": ["30"],
+   "gold": [{"policy": "Star Health Assure", "label": "Excl03"}, {"policy": "Bajaj My Health Care", "label": "Excl03"}]},
+  {"q": "What will my premium be next year?", "expect": "abstain"},
+  {"q": "Which hospital near me has the best eye surgeon?", "expect": "abstain"}
+]

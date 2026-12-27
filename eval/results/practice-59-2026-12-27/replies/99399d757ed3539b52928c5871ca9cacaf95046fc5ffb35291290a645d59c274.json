@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":[],"sub_queries":[{"facet":"waiting period","query":"initial waiting period"},{"facet":"exclusion","query":"hazardous sport accident exclusion"},{"facet":"hospitalization","query":"inpatient hospitalization expenses"}]}

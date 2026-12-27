@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":["Bajaj My Health Care"],"sub_queries":[{"facet":"post-hospitalization medical expenses","query":"post-hospitalization expenses duration"},{"facet":"medication coverage","query":"post hospitalization medical practitioner consultation and medication"}]}

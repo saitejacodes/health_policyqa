@@ -1,0 +1,21 @@
+# Risks
+
+What could go wrong, what stops it, and the test that shows it. The IDs are from the OWASP Top 10 for LLM applications, 2025 list.
+`tests/test_docs.py` fails if a test named here no longer exists.
+
+| Risk | What we do | Shown by | What is left |
+|---|---|---|---|
+| **A PDF gives orders to the model** (LLM01) | Text a person can't see is left out. A file that gives orders to AI tools is refused. Prompts mark all policy text as data | `test_text_a_person_cannot_see_is_left_out_and_reported`, `test_a_document_that_gives_the_model_orders_is_refused`, and 14 attacks on the real model (`python -m eval.hidden_instructions`) | A visible, normal-looking fake clause can't be detected. Use PDFs from the insurer's own site |
+| **A wrong answer stated with confidence** (LLM09) | Code checks every quote, number, clause and policy. A second model reads the meaning. A failed condition removes the verdict | `test_a_changed_word_number_or_not_is_refused`, `test_claim_on_wrong_policy_rejected`, `test_a_failed_citation_removes_any_verdict` | Meaning is judged by a model, which can be wrong. On ten new questions the app said yes twice when the policy says no. See `EVALUATION.md` |
+| **A wrong yes or no about a waiting period** (LLM09) | Code compares the time insured with the printed wait. It does nothing if the wait may not apply | `test_the_sum_settles_the_verdict`, `test_a_yes_that_skips_a_running_wait_is_sent_back`, `test_two_dates_do_not_say_how_long_the_customer_has_been_insured`, `test_a_wait_that_may_not_apply_settles_nothing`, `test_a_permanent_exclusion_is_never_turned_into_a_yes` | Renewals, breaks in cover, two dates in one question and family members who joined later are left to the model. It got both new questions with two dates wrong |
+| **Health details leak** (LLM02) | The run record holds no question, answer or policy name. The page asks visitors to leave out personal details | `test_a_run_is_recorded_without_the_question_or_the_answer` | The question goes to the model provider. Saved replies in `.policyqa/llm-cache` can repeat parts of a question. Check the provider's terms before real customers use it |
+| **An API key leaks** (LLM02) | Keys live only in `.env`, which git ignores. Errors never show them. Every push searches the whole history for keys | `test_rejected_key_says_what_to_fix_and_never_shows_the_key`, `test_rejected_key_names_the_setting_and_never_shows_the_key` | The search knows only Groq and Google key formats |
+| **One visitor sees another's upload** | Each visit searches only the files it uploaded. File names are never used as paths | `test_one_visitor_never_sees_another_visitors_policy`, `test_the_uploaded_name_is_never_used_as_a_path` | There is no login, so the page answers only on the computer it runs on |
+| **Endless cost or waiting** (LLM10) | 500 characters, 30 model calls and 180 seconds a question, 3 searches, 1 rewrite, 30 questions a visit | `test_the_model_is_not_called_again_once_the_allowance_is_used_up`, `test_a_wait_longer_than_the_time_left_ends_the_question_at_once`, `test_searching_stops_after_three_rounds` | One slow reply can run up to 60 seconds past the time limit. Reloading the page resets the visit limit |
+| **The model is down** | The best matching clauses are shown, marked "This is not an answer" | `test_when_the_model_is_down_the_page_shows_clauses_and_no_verdict` | The nearest clauses can miss the right one |
+| **Unsafe text on the page** (LLM05) | Policy and model text is escaped. Stack traces are switched off | `test_a_long_question_is_refused_and_a_fault_shows_no_internal_details` | |
+| **The agent does more than it should** (LLM06) | It can only search the loaded policies. It has no tool that writes, sends or browses | The fixed graph in `policyqa/graph.py` | |
+| **A model or prompt change goes unnoticed** (LLM03) | Versions are pinned. Each run records the model, the code and the prompts | `test_a_run_is_recorded_without_the_question_or_the_answer` | A provider can change a model behind the same name. Rerun the practice questions to notice |
+
+Not relevant here: LLM04 (we train nothing), and LLM07 (the prompts hold no secrets). LLM08 (search by meaning): the vectors are made on this
+computer, only from the loaded policies, and each visitor's upload has its own.

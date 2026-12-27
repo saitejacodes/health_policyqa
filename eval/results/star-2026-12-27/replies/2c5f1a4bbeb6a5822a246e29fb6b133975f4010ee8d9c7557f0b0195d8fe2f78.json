@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":["Star Health Assure"],"sub_queries":[{"facet":"waiting period","query":"waiting period pre-existing disease diabetes"},{"facet":"continuous coverage","query":"continuous renewal pre-existing disease coverage"}]}

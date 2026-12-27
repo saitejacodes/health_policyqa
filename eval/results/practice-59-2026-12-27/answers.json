@@ -1,0 +1,2035 @@
+[
+ {
+  "file": "eval/questions.json",
+  "question": "I just got my policy and I don't like it. How many days do I have to return it?",
+  "id": "B01",
+  "type": "single",
+  "expected_verdict": "not a coverage question",
+  "verdict": "not a coverage question",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "You have a period of thirty days from the date of receipt of the Policy document to review and return the policy if it is not acceptable, provided you have not made any claim during the Free Look Period.\n- The insured beneficiary is allowed a period of thirty days from the date of receipt of the policy document to review the terms and conditions of the policy and to return it if not acceptable. [1]\n\nSources:\n[1] Bajaj My Health Care, PDF p.24, Section E, clause 17 (Free Look Period)\n    \"The Insured Beneficiary shall be allowed a period of thirty days from date of receipt of the Policy document to review the terms and conditions of the Policy, and to return the same if not acceptable.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.24",
+    "clause": "Section E, clause 17 (Free Look Period)",
+    "quote": "The Insured Beneficiary shall be allowed a period of thirty days from date of receipt of the Policy document to review the terms and conditions of the Policy, and to return the same if not acceptable."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Will they pay for dental implants?",
+  "id": "B02",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. Dental implants are generally not covered, except when they are the result of an injury to natural teeth and also require hospitalisation.\n- Exception (Section D, clause 1, PDF p.19): in the policy's own words, \"unless as a result of Injury to natural teeth and also requiring Hospitalisation.\" [1]\n- Dental implants are excluded from coverage unless they are the result of an injury to natural teeth and also require hospitalisation. [2]\n\nSources:\n[1] Bajaj My Health Care, PDF p.19, Section D, clause 1 (Any dental treatment that comprises of cosmetic surgery, dentures, den)\n    \"unless as a result of Injury to natural teeth and also requiring Hospitalisation.\"\n[2] Bajaj My Health Care, PDF p.19, Section D, clause 1 (Any dental treatment that comprises of cosmetic surgery, dentures, den)\n    \"1. Any dental treatment that comprises of cosmetic surgery, dentures, dental prosthesis, dental implants, orthodontics, surgery of any kind unless as a result of Injury to natural teeth and also requiring Hospitalisation.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 1 (Any dental treatment that comprises of cosmetic surgery, dentures, den)",
+    "quote": "unless as a result of Injury to natural teeth and also requiring Hospitalisation."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 1 (Any dental treatment that comprises of cosmetic surgery, dentures, den)",
+    "quote": "1. Any dental treatment that comprises of cosmetic surgery, dentures, dental prosthesis, dental implants,\northodontics, surgery of any kind unless as a result of Injury to natural teeth and also requiring Hospitalisation."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "The doctor told me to buy crutches after my operation. Can I claim the cost?",
+  "id": "B03",
+  "type": "single",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. You can claim the cost of prescribed crutches up to INR 10,000 per policy year, provided your inpatient hospitalisation claim has been accepted.\n- We will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids prescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted by Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\", max up to INR 10,000 per Policy Year. [1]\n- Cost of prescribe medical aid is covered up to 10,000 for Plan 1, Plan 2, and Plan 3. [2]\n\nSources:\n[1] Bajaj My Health Care, PDF p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"We will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids prescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted by Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\", max up to INR 10,000 per Policy Year.\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Cost of prescribe medical aid | Plan 1: Up to 10,000 | Plan 2: Up to 10,000 | Plan 3: Up to 10,000\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.14",
+    "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+    "quote": "We will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids prescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted by Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\", max up to INR 10,000 per Policy Year."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Cost of prescribe medical aid | Plan 1: Up to 10,000 | Plan 2: Up to 10,000 | Plan 3: Up to 10,000"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Can I claim for new glasses?",
+  "id": "B04",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. New glasses are not covered because the cost of spectacles is specifically excluded from claims.\n- The cost of spectacles and similar expenses is excluded. [1]\n\nSources:\n[1] Bajaj My Health Care, PDF p.19, Section D, clause 4 (The cost of spectacles, contact lenses, hearing aids, dentures, artifi)\n    \"4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 4 (The cost of spectacles, contact lenses, hearing aids, dentures, artifi)",
+    "quote": "4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "My eye power is minus 6. Will they pay for surgery to remove my specs?",
+  "id": "B05",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. Surgery to correct eyesight for refractive error less than 7.5 dioptres is excluded.\n- Expenses for the correction of eyesight due to a refractive error of less than 7.5 dioptres are excluded. [1]\n\nSources:\n[1] Bajaj My Health Care, PDF p.19, Section D, Excl15 (Refractive Error)\n    \"Expenses related to the treatment for correction of eyesight due to refractive error less than 7.5 dioptres.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, Excl15 (Refractive Error)",
+    "quote": "Expenses related to the treatment for correction of eyesight due to refractive error less than 7.5 dioptres."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "How many online doctor consultations can I book in a month?",
+  "id": "B06",
+  "type": "single",
+  "expected_verdict": "not a coverage question",
+  "verdict": "not a coverage question",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "You can book a maximum of 15 online consultations per month, but you can only have 1 active consultation at a time and a maximum of 5 per day.\n- An insured member can book a maximum of 15 online consultations per month. [1]\n- Only 1 active Doctor consultation is allowed at any given time. [2]\n- Each insured person is allowed to utilize a maximum of 5 consultations per day. [3]\n\nSources:\n[1] Bajaj My Health Care, PDF p.20, Section D, Exclusions for Tele (Insta) Consultation Cover\n    \"7. Insured member can book a maximum of 15 online consultations per month.\"\n[2] Bajaj My Health Care, PDF p.20, Section D, Exclusions for Tele (Insta) Consultation Cover\n    \"5. Only 1 (one) active Doctor consultation is allowed at any given time and the Insured member can book next consultation post completion of ongoing consultation.\"\n[3] Bajaj My Health Care, PDF p.20, Section D, Exclusions for Tele (Insta) Consultation Cover\n    \"6. Each Insured person is allowed to utilize a maximum of 5 consultations per day.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.20",
+    "clause": "Section D, Exclusions for Tele (Insta) Consultation Cover",
+    "quote": "7. Insured member can book a maximum of 15 online consultations per month."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.20",
+    "clause": "Section D, Exclusions for Tele (Insta) Consultation Cover",
+    "quote": "5. Only 1 (one) active Doctor consultation is allowed at any given time and the Insured member can book next consultation post completion of ongoing consultation."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.20",
+    "clause": "Section D, Exclusions for Tele (Insta) Consultation Cover",
+    "quote": "6. Each Insured person is allowed to utilize a maximum of 5 consultations per day."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "My father was rushed to a network hospital last night. How soon must we inform the insurer for cashless?",
+  "id": "B07",
+  "type": "single",
+  "expected_verdict": "not a coverage question",
+  "verdict": "not a coverage question",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "In case of emergency hospitalization, you must intimate the admission within 24 hours.\n- In case of emergency hospitalization, you or your representative must intimate the admission within 24 hours. [1]\n\nSources:\n[1] Bajaj My Health Care, PDF p.28, Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))\n    \"In case of Emergency hospitalization, You/ Insured Person/ Insured’s representative shall intimate such admission within 24 hours of such hospitalization.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.28",
+    "clause": "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+    "quote": "In case of Emergency hospitalization, You/ Insured Person/ Insured’s representative shall intimate such admission within 24 hours of such hospitalization."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "This policy covers treatment abroad, right?",
+  "id": "B08",
+  "type": "single",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Depends on your policy schedule. Treatment abroad is not covered by default, but it is covered if you have opted for the optional cover \"International Cover-emergency care only\".\n- Check this: Does your schedule show that you opted for the optional cover \"International Cover-emergency care only\"?\n- If yes (Section D, clause 10, PDF p.19): Covered. Treatment abroad is covered if the optional cover for emergency care only is opted. [1]\n- If no (Section D, clause 10, PDF p.19): Not covered. Treatment abroad is not covered unless the optional cover for emergency care only is opted. [2]\n- Exception (Section D, clause 10, PDF p.19): The exclusion does not apply if the optional cover \"International Cover-emergency care only\" is opted. [3]\n- Any medical treatment received outside India is excluded. [4]\n\nSources:\n[1] Bajaj My Health Care, PDF p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"\n[2] Bajaj My Health Care, PDF p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"\n[3] Bajaj My Health Care, PDF p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"\n[4] Bajaj My Health Care, PDF p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+    "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+    "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+    "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+    "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Is cataract surgery covered in the first year?",
+  "id": "B09",
+  "type": "several",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 4,
+  "to_cite": 4,
+  "right": true,
+  "answer": "Not covered. Cataract surgery is not covered in the first year because it is subject to a 24-month waiting period for specified diseases and procedures.\n- Exception (Section D, Excl02, PDF p.17): in the policy's own words, \"This exclusion shall not be applicable for claims arising due to an Accident.\" [1]\n- Exception (Section D, Excl02, PDF p.17): in the policy's own words, \"If the Insured Beneficiary is continuously covered without any break as defined under the applicable norms on Portability stipulated by IRDAI, then Waiting Period for the same would be reduced to the extent of prior coverage.\" [2]\n- Cataracts are listed under the specified disease and procedure waiting period. [3]\n- The waiting period for specific illnesses is 24 months across all plans. [4]\n- Also see (Section E, clause 33, PDF p.30): in the policy's own words, \"Our obligation to make payment in respect of surgeries for cataracts (after the expiry of the waiting period as specified in the Policy Schedule) shall be as specified in the Policy Schedule i. For SI up to 10 Lac - 20% of SI max 1 Lac per eye. ii. For SI above 10 Lac – Actuals.\" [5]\n\nSources:\n[1] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"This exclusion shall not be applicable for claims arising due to an Accident.\"\n[2] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"If the Insured Beneficiary is continuously covered without any break as defined under the applicable norms on Portability stipulated by IRDAI, then Waiting Period for the same would be reduced to the extent of prior coverage.\"\n[3] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"2. Cataracts\"\n[4] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Specific illness | Plan 1: 24 months | Plan 2: 24 months | Plan 3: 24 months\"\n[5] Bajaj My Health Care, PDF p.30, Section E, clause 33 (Cost Sharing)\n    \"Our obligation to make payment in respect of surgeries for cataracts (after the expiry of the waiting period as specified in the Policy Schedule) shall be as specified in the Policy Schedule i. For SI up to 10 Lac - 20% of SI max 1 Lac per eye. ii. For SI above 10 Lac – Actuals.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "This exclusion shall not be applicable for claims arising due to an Accident."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "If the Insured Beneficiary is continuously covered without any break as defined under the applicable norms on Portability stipulated by IRDAI, then Waiting Period for the same would be reduced to the extent of prior coverage."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "2. Cataracts"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Specific illness | Plan 1: 24 months | Plan 2: 24 months | Plan 3: 24 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.30",
+    "clause": "Section E, clause 33 (Cost Sharing)",
+    "quote": "Our obligation to make payment in respect of surgeries for cataracts (after the expiry of the waiting period as specified in the Policy Schedule) shall be as specified in the Policy Schedule i. For SI up to 10 Lac - 20% of SI max 1 Lac per eye. ii. For SI above 10 Lac – Actuals."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "I have had sugar for 5 years. When will my diabetes treatment be covered?",
+  "id": "B10",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 3,
+  "to_cite": 3,
+  "right": true,
+  "answer": "Covered with conditions. Your diabetes treatment will be covered after a pre-existing disease waiting period of 36 months of continuous coverage after the date of inception of the first My Health Care Plan and the Policy Schedule.\n- Condition (Section D, Excl01, PDF p.17): in the policy's own words, \"Coverage under the Policy after the expiry of the waiting period as specified in Policy Schedule, for any pre- existing disease is subject to the same being declared at the time of application and accepted by Us.\" [1]\n- The waiting period for a pre-existing disease is 36 months for Plan 1, Plan 2, and Plan 3. [2]\n- Expenses related to the treatment of a pre-existing disease and its direct complications are excluded until the expiry of the specified months of continuous coverage after the date of inception of the first My Health Care Plan and the Policy Schedule. [3]\n- Also see (Section B, clause 38, PDF p.5): in the policy's own words, \"Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement.\" [4]\n\nSources:\n[1] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"Coverage under the Policy after the expiry of the waiting period as specified in Policy Schedule, for any pre- existing disease is subject to the same being declared at the time of application and accepted by Us.\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months\"\n[3] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"Expenses related to the treatment of a Pre-Existing Disease (PED) and its direct complications shall be excluded until the expiry of specified number of months of continuous coverage after the date of inception of the first My Heath Care Plan and the Policy Schedule with Us.\"\n[4] Bajaj My Health Care, PDF p.5, Section B, clause 38 (Pre-Existing Disease)\n    \"Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "Coverage under the Policy after the expiry of the waiting period as specified in Policy Schedule, for any pre- existing disease is subject to the same being declared at the time of application and accepted by Us."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "Expenses related to the treatment of a Pre-Existing Disease (PED) and its direct complications shall be excluded until the expiry of specified number of months of continuous coverage after the date of inception of the first My Heath Care Plan and the Policy Schedule with Us."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.5",
+    "clause": "Section B, clause 38 (Pre-Existing Disease)",
+    "quote": "Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "I bought the policy 3 months ago and now need a knee replacement because of a road accident. Is it covered?",
+  "id": "B11",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 3,
+  "to_cite": 3,
+  "right": true,
+  "answer": "Covered with conditions. Your knee replacement due to a road accident is covered because waiting periods and specified disease exclusions do not apply to claims arising from an accident.\n- Exception (Section D, Excl03, PDF p.17-18): The 30-day waiting period does not apply to claims arising due to an accident. [1]\n- Exception (Section D, Excl02, PDF p.17): The specified disease and procedure waiting period does not apply for claims arising due to an accident. [2]\n- Condition (Section C, clause 1, PDF p.8): in the policy's own words, \"Room and Boarding expenses as per the limit/category specified on the Policy Schedule.\" [3]\n- In-patient hospitalisation is covered for accidental bodily injuries sustained during the policy period. [4]\n- Also see (Table of Benefits, PDF p.44): in the policy's own words, \"Initial, all claims except accident | Plan 1: 30 days | Plan 2: 30 days | Plan 3: 30 days\" [5]\n- Also see (Section D, Excl02, PDF p.17): in the policy's own words, \"26. Joint replacement surgery\" [6]\n\nSources:\n[1] Bajaj My Health Care, PDF p.17-18, Section D, Excl03 (30-day Waiting Period)\n    \"except claims arising due to an Accident, provided the same are covered.\"\n[2] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"This exclusion shall not be applicable for claims arising due to an Accident.\"\n[3] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"Room and Boarding expenses as per the limit/category specified on the Policy Schedule.\"\n[4] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"If You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify you against Reasonable and Customary Medical Expenses incurred for:\"\n[5] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Initial, all claims except accident | Plan 1: 30 days | Plan 2: 30 days | Plan 3: 30 days\"\n[6] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"26. Joint replacement surgery\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17-18",
+    "clause": "Section D, Excl03 (30-day Waiting Period)",
+    "quote": "except claims arising due to an Accident, provided the same are covered."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "This exclusion shall not be applicable for claims arising due to an Accident."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "Room and Boarding expenses as per the limit/category specified on the Policy Schedule."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "If You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify you against Reasonable and Customary Medical Expenses incurred for:"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Initial, all claims except accident | Plan 1: 30 days | Plan 2: 30 days | Plan 3: 30 days"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "26. Joint replacement surgery"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "I am 30 with a BMI of 42. Will weight loss surgery be paid for?",
+  "id": "B12",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 3,
+  "to_cite": 3,
+  "right": true,
+  "answer": "Covered with conditions. Weight loss surgery is covered if it is conducted on a doctor's advice, is supported by clinical protocols, and you meet the age and BMI conditions, subject to a 24-month waiting period for specific procedures.\n- Exception (Section D, Excl06, PDF p.18): The surgery must be conducted upon the advice of a doctor. [1]\n- Exception (Section D, Excl06, PDF p.18): The surgery or procedure conducted should be supported by clinical protocols. [2]\n- Exception (Section D, Excl06, PDF p.18): The member has to be 18 years of age or older. [3]\n- Exception (Section D, Excl06, PDF p.18): The member must have a Body Mass Index (BMI) greater than or equal to 40. [4]\n- There is a 24-month waiting period for specific illnesses across all plans. [5]\n- Bariatric surgery is listed under the specified disease/procedure waiting period exclusion. [6]\n\nSources:\n[1] Bajaj My Health Care, PDF p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: 1) Surgery to be conducted is upon the advice of the Doctor\"\n[2] Bajaj My Health Care, PDF p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"2) The surgery/Procedure conducted should be supported by clinical protocols\"\n[3] Bajaj My Health Care, PDF p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"3) The member has to be 18 years of age or older and\"\n[4] Bajaj My Health Care, PDF p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"4) Body Mass Index (BMI); a) greater than or equal to 40 or\"\n[5] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Specific illness | Plan 1: 24 months | Plan 2: 24 months | Plan 3: 24 months\"\n[6] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"32. Bariatric Surgery\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.18",
+    "clause": "Section D, Excl06 (Obesity/Weight Control)",
+    "quote": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.18",
+    "clause": "Section D, Excl06 (Obesity/Weight Control)",
+    "quote": "2) The surgery/Procedure conducted should be supported by clinical protocols"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.18",
+    "clause": "Section D, Excl06 (Obesity/Weight Control)",
+    "quote": "3) The member has to be 18 years of age or older and"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.18",
+    "clause": "Section D, Excl06 (Obesity/Weight Control)",
+    "quote": "4) Body Mass Index (BMI);\na) greater than or equal to 40 or"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Specific illness | Plan 1: 24 months | Plan 2: 24 months | Plan 3: 24 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "32. Bariatric Surgery"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "I got a high fever and was admitted 10 days after buying the policy. Can I claim?",
+  "id": "B13",
+  "type": "several",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Not covered. You cannot claim for an illness treatment within 30 days of buying the policy because it falls under the initial waiting period.\n- Exception (Section D, Excl03, PDF p.17-18): in the policy's own words, \"except claims arising due to an Accident, provided the same are covered.\" [1]\n- Exception (Section D, Excl03, PDF p.17-18): in the policy's own words, \"This exclusion shall not, however apply if the Insured Beneficiary has continuous coverage for more than twelve months.\" [2]\n- Exception (Table of Benefits, PDF p.44): in the policy's own words, \"except accident\" [3]\n- Expenses related to the treatment of any illness within 30 days from the first policy commencement date are excluded, except for claims due to an accident. [4]\n- The initial waiting period for all claims except accidents is 30 days for Plan 1, Plan 2, and Plan 3. [5]\n\nSources:\n[1] Bajaj My Health Care, PDF p.17-18, Section D, Excl03 (30-day Waiting Period)\n    \"except claims arising due to an Accident, provided the same are covered.\"\n[2] Bajaj My Health Care, PDF p.17-18, Section D, Excl03 (30-day Waiting Period)\n    \"This exclusion shall not, however apply if the Insured Beneficiary has continuous coverage for more than twelve months.\"\n[3] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"except accident\"\n[4] Bajaj My Health Care, PDF p.17-18, Section D, Excl03 (30-day Waiting Period)\n    \"Expenses related to the treatment of any Illness within 30 days as per the option specified in the Policy Schedule from the first Policy commencement date shall be excluded except claims arising due to an Accident, provided the same are covered.\"\n[5] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Initial, all claims except accident | Plan 1: 30 days | Plan 2: 30 days | Plan 3: 30 days\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17-18",
+    "clause": "Section D, Excl03 (30-day Waiting Period)",
+    "quote": "except claims arising due to an Accident, provided the same are covered."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17-18",
+    "clause": "Section D, Excl03 (30-day Waiting Period)",
+    "quote": "This exclusion shall not, however apply if the Insured Beneficiary has continuous coverage for more than twelve months."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "except accident"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17-18",
+    "clause": "Section D, Excl03 (30-day Waiting Period)",
+    "quote": "Expenses related to the treatment of any Illness within 30 days as per the option specified in the Policy Schedule from the first Policy commencement date shall be excluded except claims arising due to an Accident, provided the same are covered."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Initial, all claims except accident | Plan 1: 30 days | Plan 2: 30 days | Plan 3: 30 days"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Is robotic surgery for a hernia covered?",
+  "id": "B14",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 3,
+  "to_cite": 3,
+  "right": true,
+  "answer": "Covered with conditions. Robotic surgery is covered as a modern treatment method, and hernia is covered after a 24-month waiting period for specific illnesses.\n- Robotic surgeries are covered as a modern treatment method up to the Inpatient Hospitalization Treatment Sum Insured. [1]\n- Hernia of all types is subject to the specified disease or procedure waiting period. [2]\n- The waiting period for specific illnesses is 24 months across all plans. [3]\n\nSources:\n[1] Bajaj My Health Care, PDF p.9, Section C, clause 4 (Modern Treatment Methods and Advancement in Technologies)\n    \"g. Robotic surgeries\"\n[2] Bajaj My Health Care, PDF p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"6. Hernia of all types\"\n[3] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Specific illness | Plan 1: 24 months | Plan 2: 24 months | Plan 3: 24 months\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 4 (Modern Treatment Methods and Advancement in Technologies)",
+    "quote": "g. Robotic surgeries"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+    "quote": "6. Hernia of all types"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Specific illness | Plan 1: 24 months | Plan 2: 24 months | Plan 3: 24 months"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?",
+  "id": "B15",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 3,
+  "to_cite": 3,
+  "right": true,
+  "answer": "Covered with conditions. You said your cover is 5 lakh. For a sum insured up to 10 Lacs, suites are excluded and only rooms except suites up to single private rooms are allowed, which causes proportionate deductions on other expenses if a suite is chosen.\n- For a sum insured up to 10 Lacs, suites are excluded and only rooms except suites up to single private rooms are allowed, which causes proportionate deductions on other expenses if a suite is chosen. [1]\n- For Plan 1, sums insured up to 10 Lacs allow any room except a suite up to a single private room, while sums insured above 10 Lacs allow any room. [2]\n- For Plan 2, sums insured up to 10 Lacs allow any room except a suite up to a single private room, while sums insured above 10 Lacs allow any room. [3]\n- For Plan 3, sums insured up to 10 Lacs allow any room except a suite up to a single private room, while sums insured above 10 Lacs allow any room. [4]\n- Room and boarding expenses are limited to the category specified on the Policy Schedule. [5]\n- If you stay in a room exceeding your limits, other hospital expenses are proportionally reduced. [6]\n- Also see (Section B, clause 23, PDF p.8): in the policy's own words, \"23. Single Private room: Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.\" [7]\n\nSources:\n[1] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\"\n[3] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\"\n[4] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\"\n[5] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"i. Room and Boarding expenses as per the limit/category specified on the Policy Schedule.\"\n[6] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"a) In case of admission to a room at rates/category exceeding the opted limits/category as mentioned under Part I and Part II, the reimbursement of all other expenses incurred at the Hospital, with the exception of cost of Pharmacy/medicines, Medical consumables, implants, medical devices & diagnostics, shall be payable in the same proportion as the admissible rate per day bears to the actual rate per day of room rent charges.\"\n[7] Bajaj My Health Care, PDF p.8, Section B, clause 23 (Single Private room)\n    \"23. Single Private room: Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "i. Room and Boarding expenses as per the limit/category specified on the Policy Schedule."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "a) In case of admission to a room at rates/category exceeding the opted limits/category as mentioned under Part I and Part II, the reimbursement of all other expenses incurred at the Hospital, with the exception of cost of Pharmacy/medicines, Medical consumables, implants, medical devices & diagnostics, shall be payable in the same proportion as the admissible rate per day bears to the actual rate per day of room rent charges."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section B, clause 23 (Single Private room)",
+    "quote": "23. Single Private room: Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "I have Plan 3 with 5 lakh cover, bought a year ago. Will they pay for my delivery now?",
+  "id": "B16",
+  "type": "several",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 3,
+  "to_cite": 3,
+  "right": true,
+  "answer": "Depends on your policy schedule. The 24 months wait can be shorter, depending on how your policy was bought.\n- Check this: Did you opt for a long term policy and pay the entire premium up front?\n- If yes (Section C, clause 9, PDF p.10): Covered with conditions. The wait drops from 24 to 12 months, and you have had the policy for about 12 months. [1]\n- If no (Table of Benefits, PDF p.44): Not covered. The 24 months wait applies in full, and you have had the policy for about 12 months. [2]\n- Condition (Section C, clause 9, PDF p.10): in the policy's own words, \"The above cover will be subject to a waiting period as mentioned on the Policy Schedule which would apply from the date of issuance of the first My Health care Plan (Plan-6) with Us.\" [3]\n- The waiting period for maternity under Plan 3 is 24 months. [4]\n- For Plan 3 with a sum insured of 5 lakhs and above, maternity is covered up to 50000 per event. [5]\n\nSources:\n[1] Bajaj My Health Care, PDF p.10, Section C, clause 9 (Maternity Package Expenses)\n    \"Maternity Package Expense Waiting Period mentioned on the Policy Schedule will decrease by 1 year if long term policy is opted and the entire premium is paid up front.\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Maternity | Plan 1: NA | Plan 2: NA | Plan 3: 24 months\"\n[3] Bajaj My Health Care, PDF p.10, Section C, clause 9 (Maternity Package Expenses)\n    \"The above cover will be subject to a waiting period as mentioned on the Policy Schedule which would apply from the date of issuance of the first My Health care Plan (Plan-6) with Us.\"\n[4] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Maternity | Plan 1: NA | Plan 2: NA | Plan 3: 24 months\"\n[5] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Maternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.10",
+    "clause": "Section C, clause 9 (Maternity Package Expenses)",
+    "quote": "Maternity Package Expense Waiting Period mentioned on the Policy Schedule will decrease by 1 year if long term policy is opted and the entire premium is paid up front."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Maternity | Plan 1: NA | Plan 2: NA | Plan 3: 24 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.10",
+    "clause": "Section C, clause 9 (Maternity Package Expenses)",
+    "quote": "The above cover will be subject to a waiting period as mentioned on the Policy Schedule which would apply from the date of issuance of the first My Health care Plan (Plan-6) with Us."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Maternity | Plan 1: NA | Plan 2: NA | Plan 3: 24 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Maternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "How much premium will a 35 year old pay?",
+  "id": "B17",
+  "type": "no answer",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, premium table, premium calculation. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Will the policy pay for funeral expenses?",
+  "id": "B18",
+  "type": "no answer",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, benefit, waiting period, exclusion, limit, definition, benefit table, basic cover, first 30 days, funeral expenses, cremation expenses. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "What percentage of claims does this company settle?",
+  "id": "B19",
+  "type": "no answer",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, claim settlement ratio, claims settled percentage. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Does it reimburse my gym membership?",
+  "id": "B20",
+  "type": "no answer",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, benefit, waiting period, exclusion, limit, definition, benefit table, basic cover, first 30 days, wellness benefits, health maintenance. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "How much will I get for cataract surgery?",
+  "id": "B21",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Payment for cataract surgery depends on your Sum Insured: for a Sum Insured up to 10 Lac, you get 20% of the Sum Insured up to a maximum of 1 Lac per eye; for a Sum Insured above 10 Lac, you get actuals. This is payable after the expiry of the specified waiting period.\n- Payment for cataract surgeries is made after the expiry of the waiting period as specified in the Policy Schedule. [1]\n- For a Sum Insured up to 10 Lac, the payment is 20 percent of the Sum Insured to a maximum of 1 Lac per eye. [2]\n- For a Sum Insured above 10 Lac, the payment is at actuals. [3]\n\nSources:\n[1] Bajaj My Health Care, PDF p.30, Section E, clause 33 (Cost Sharing)\n    \"Our obligation to make payment in respect of surgeries for cataracts (after the expiry of the waiting period as specified in the Policy Schedule) shall be as specified in the Policy Schedule\"\n[2] Bajaj My Health Care, PDF p.30, Section E, clause 33 (Cost Sharing)\n    \"i. For SI up to 10 Lac - 20% of SI max 1 Lac per eye.\"\n[3] Bajaj My Health Care, PDF p.30, Section E, clause 33 (Cost Sharing)\n    \"ii. For SI above 10 Lac – Actuals.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.30",
+    "clause": "Section E, clause 33 (Cost Sharing)",
+    "quote": "Our obligation to make payment in respect of surgeries for cataracts (after the expiry of the waiting period as specified in the Policy Schedule) shall be as specified in the Policy Schedule"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.30",
+    "clause": "Section E, clause 33 (Cost Sharing)",
+    "quote": "i. For SI up to 10 Lac - 20% of SI max 1 Lac per eye."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.30",
+    "clause": "Section E, clause 33 (Cost Sharing)",
+    "quote": "ii. For SI above 10 Lac – Actuals."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "How much bonus do I get if I don't claim this year?",
+  "id": "B22",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Your cumulative bonus increases by a specific amount for each claim free policy year, depending on which plan you have chosen in your policy schedule.\n- The cumulative bonus increases by a specific amount as specified in the Policy Schedule for each claim free policy year provided the policy is renewed without a break. [1]\n- Plan 1 gives 10 percent per annum up to 100 percent, Plan 2 gives 25 percent per annum up to 100 percent, and Plan 3 gives 50 percent every claim free year up to 100 percent. [2]\n\nSources:\n[1] Bajaj My Health Care, PDF p.15, Section C, clause 14 (Cumulative Bonus)\n    \"Cumulative Bonus (“CB”) will be increased by specific amount as specified in the Policy Schedule in respect of each claim free policy year (no claims are reported), provided the Policy is renewed with the company without a break.\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 1: 10% per annum max 100% | Plan 2: 25% pa CB max 100% | Plan 3: 50% every claim free year max up to 100%\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.15",
+    "clause": "Section C, clause 14 (Cumulative Bonus)",
+    "quote": "Cumulative Bonus (“CB”) will be increased by specific amount as specified in the Policy Schedule in respect of each claim free policy year (no claims are reported), provided the Policy is renewed with the company without a break."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Plan 1: 10% per annum max 100% | Plan 2: 25% pa CB max 100% | Plan 3: 50% every claim free year max up to 100%"
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "Is air ambulance included in my policy?",
+  "id": "B23",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Whether air ambulance is included depends on your specific plan and schedule, as it is available under certain plans up to specified limits but not available on Plan 1.\n- Check this: Does your plan cover Air Ambulance in the Table of Benefits?\n- If yes (Section C, clause 18, PDF p.15-16): Covered with conditions. Air ambulance is covered with conditions and limits specified in your policy schedule if your plan includes it. [1]\n- If no (Table of Benefits, PDF p.44): Not covered. Air ambulance is not covered under Plan 1 where it is marked as NA. [2]\n- Air ambulance is marked as NA for Plan 1 and has a limit of up to 5 Lakhs for Plan 2 and Plan 3. [3]\n- Air ambulance claims are reimbursed up to actual expenses subject to a maximum limit specified in the Policy Schedule. [4]\n- The coverage is limited to the maximum Sum Insured Limit per Policy Year as per the policy schedule option. [5]\n\nSources:\n[1] Bajaj My Health Care, PDF p.15-16, Section C, clause 18 (Air Ambulance)\n    \"The claim under this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under the Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions of the Policy.\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Air Ambulance | Plan 1: NA\"\n[3] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Air Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\"\n[4] Bajaj My Health Care, PDF p.15-16, Section C, clause 18 (Air Ambulance)\n    \"The claim under this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under the Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions of the Policy.\"\n[5] Bajaj My Health Care, PDF p.16, Section C, clause 18 (Air Ambulance)\n    \"iii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy schedule for this cover.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.15-16",
+    "clause": "Section C, clause 18 (Air Ambulance)",
+    "quote": "The claim under this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under the Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions of the Policy."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Air Ambulance | Plan 1: NA"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Air Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.15-16",
+    "clause": "Section C, clause 18 (Air Ambulance)",
+    "quote": "The claim under this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under the Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions of the Policy."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.16",
+    "clause": "Section C, clause 18 (Air Ambulance)",
+    "quote": "iii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy schedule for this cover."
+   }
+  ]
+ },
+ {
+  "file": "eval/questions.json",
+  "question": "I switched to this policy from another insurer. Do I still have to wait the full period for my old illness?",
+  "id": "B24",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. The wait is 36 months, reduced by the time you were covered without a break before switching.\n- Check this: Counting your earlier policy, have you been covered for 36 months or more without any break?\n- If yes (Section D, Excl01, PDF p.17): Covered with conditions. Your cover without a break has used up the 36 months wait. [1]\n- If no (Table of Benefits, PDF p.44): Not covered. You still wait for what is left of the 36 months. If there was a break, your earlier cover does not count. [2]\n- Condition (Section D, Excl01, PDF p.17): in the policy's own words, \"Coverage under the Policy after the expiry of the waiting period as specified in Policy Schedule, for any pre- existing disease is subject to the same being declared at the time of application and accepted by Us.\" [3]\n- Portability allows you to transfer the credit gained for pre-existing conditions and time-bound exclusions from one insurer to another. [4]\n- If you are continuously covered without any break under portability norms, your waiting period is reduced to the extent of your prior coverage. [5]\n- Pre-existing disease expenses are excluded until the expiry of the specified number of months of continuous coverage. [6]\n- The pre-existing disease waiting period is 36 months for Plan 1, Plan 2, and Plan 3. [7]\n- Once the waiting period is over, reasonable and customary medical expenses for inpatient hospitalisation are covered when hospitalised on a medical practitioner's advice. [8]\n- Room and boarding expenses are paid up to the limit or category specified on the policy schedule. [9]\n- Also see (Section B, clause 38, PDF p.5): in the policy's own words, \"Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement.\" [10]\n\nSources:\n[1] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"If the Insured Beneficiary is continuously covered without any break as defined under the Portability norms of the extant IRDAI (Health Insurance) Regulations then Waiting Period for the same would be reduced to the extent of prior coverage.\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months\"\n[3] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"Coverage under the Policy after the expiry of the waiting period as specified in Policy Schedule, for any pre- existing disease is subject to the same being declared at the time of application and accepted by Us.\"\n[4] Bajaj My Health Care, PDF p.4-5, Section B, clause 32 (Portability)\n    \"Portability means the right accorded to an individual health insurance policyholder (including all members under family cover) to transfer the credit gained for pre-existing conditions and time-bound exclusions from one insurer to another.\"\n[5] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"If the Insured Beneficiary is continuously covered without any break as defined under the Portability norms of the extant IRDAI (Health Insurance) Regulations then Waiting Period for the same would be reduced to the extent of prior coverage.\"\n[6] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"Expenses related to the treatment of a Pre-Existing Disease (PED) and its direct complications shall be excluded until the expiry of specified number of months of continuous coverage after the date of inception of the first My Heath Care Plan and the Policy Schedule with Us.\"\n[7] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months\"\n[8] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"If You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify you against Reasonable and Customary Medical Expenses incurred for\"\n[9] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"Room and Boarding expenses as per the limit/category specified on the Policy Schedule.\"\n[10] Bajaj My Health Care, PDF p.5, Section B, clause 38 (Pre-Existing Disease)\n    \"Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "If the Insured Beneficiary is continuously covered without any break as defined under the Portability norms of the extant IRDAI (Health Insurance) Regulations then Waiting Period for the same would be reduced to the extent of prior coverage."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "Coverage under the Policy after the expiry of the waiting period as specified in Policy Schedule, for any pre- existing disease is subject to the same being declared at the time of application and accepted by Us."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.4-5",
+    "clause": "Section B, clause 32 (Portability)",
+    "quote": "Portability means the right accorded to an individual health insurance policyholder (including all members under family cover) to transfer the credit gained for pre-existing conditions and time-bound exclusions from one insurer to another."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "If the Insured Beneficiary is continuously covered without any break as defined under the Portability norms of the extant IRDAI (Health Insurance) Regulations then Waiting Period for the same would be reduced to the extent of prior coverage."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "Expenses related to the treatment of a Pre-Existing Disease (PED) and its direct complications shall be excluded until the expiry of specified number of months of continuous coverage after the date of inception of the first My Heath Care Plan and the Policy Schedule with Us."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "If You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify you against Reasonable and Customary Medical Expenses incurred for"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "Room and Boarding expenses as per the limit/category specified on the Policy Schedule."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.5",
+    "clause": "Section B, clause 38 (Pre-Existing Disease)",
+    "quote": "Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_questions.json",
+  "question": "I am 63 and buying this policy for the first time. If I am admitted for dengue six months later, will they pay the full bill?",
+  "id": "S1",
+  "type": "one clause",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. They will not pay the full bill because a 10% co-payment applies to each and every claim since you are 61 years of age or above at the time of entry.\n- Condition (Section B, clause 1, PDF p.9-10): in the policy's own words, \"Sum Insured in lakhs (Rs.) | 5/7.5 | 10/15/20/25 | 50/75/100 / 200 Room Rent Criteria | Up to 1% of Sum Insured per day | Any Room (Except suite or above category) | Any room\" [1]\n- In-patient treatment for hospitalization is covered up to the sum insured specified in the policy schedule. [2]\n- A co-payment of 10% of each and every claim amount applies because the insured person's age at the time of entry is 61 years and above. [3]\n\nSources:\n[1] Star Health Assure, PDF p.9-10, Section B, clause 1 (In-patient Treatment)\n    \"Sum Insured in lakhs (Rs.) | 5/7.5 | 10/15/20/25 | 50/75/100 / 200 Room Rent Criteria | Up to 1% of Sum Insured per day | Any Room (Except suite or above category) | Any room\"\n[2] Star Health Assure, PDF p.9-10, Section B, clause 1 (In-patient Treatment)\n    \"In-patient Treatment: We will cover the following Medical Expenses incurred in respect of Hospitalization of the Insured Person during the Policy Period, up to the Sum Insured specified in the Policy Schedule against this In-Patient treatment\"\n[3] Star Health Assure, PDF p.20, Section B, clause 29 (Co-payment)\n    \"Co-payment: This policy is subject to co-payment of 10% of each and every claim amount for fresh as well as renewal policies for Insured Person whose age at the time of entry is 61 years and above.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.9-10",
+    "clause": "Section B, clause 1 (In-patient Treatment)",
+    "quote": "Sum Insured in lakhs (Rs.) | 5/7.5 | 10/15/20/25 | 50/75/100 / 200 Room Rent Criteria | Up to 1% of Sum Insured per day | Any Room (Except suite or above category) | Any room"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.9-10",
+    "clause": "Section B, clause 1 (In-patient Treatment)",
+    "quote": "In-patient Treatment: We will cover the following Medical Expenses incurred in respect of Hospitalization of the Insured Person during the Policy Period, up to the Sum Insured specified in the Policy Schedule against this In-Patient treatment"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.20",
+    "clause": "Section B, clause 29 (Co-payment)",
+    "quote": "Co-payment: This policy is subject to co-payment of 10% of each and every claim amount for fresh as well as renewal policies for Insured Person whose age at the time of entry is 61 years and above."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_questions.json",
+  "question": "I told them about my diabetes when I bought a 1-year policy, and I have renewed it without a break. It has been 32 months. Is a hospital stay for a diabetes complication covered now?",
+  "id": "S2",
+  "type": "trap",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. A hospital stay for a diabetes complication is not covered at 32 months because policies with a 1-year term require 36 months of continuous coverage for pre-existing diseases.\n- Exception (Section C, Excl01, PDF p.27): in the policy's own words, \"If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, then waiting period for the same would be reduced to the extent of prior coverage.\" [1]\n- For a 1-year policy term, expenses for a pre-existing disease and its direct complications are excluded until 36 months of continuous coverage have expired. [2]\n\nSources:\n[1] Star Health Assure, PDF p.27, Section C, Excl01 (Pre-Existing Diseases)\n    \"If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, then waiting period for the same would be reduced to the extent of prior coverage.\"\n[2] Star Health Assure, PDF p.27, Section C, Excl01 (Pre-Existing Diseases)\n    \"Applicable for 1 year and 2 year Policy Term: Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.27",
+    "clause": "Section C, Excl01 (Pre-Existing Diseases)",
+    "quote": "If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, then waiting period for the same would be reduced to the extent of prior coverage."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.27",
+    "clause": "Section C, Excl01 (Pre-Existing Diseases)",
+    "quote": "Applicable for 1 year and 2 year Policy Term: Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer"
+   }
+  ]
+ },
+ {
+  "file": "eval/star_questions.json",
+  "question": "My wife and I have both been on this policy for 3 years without a break. Is a C-section covered, and up to how much?",
+  "id": "S3",
+  "type": "one clause",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. A C-section is covered up to 10% of the Sum Insured, because you have both been on the policy continuously for 3 years without a break, passing the 24-month waiting period.\n- Expenses for a delivery by Caesarean section are payable up to 10% of the Sum Insured. [1]\n- The delivery benefit is subject to a waiting period of 24 months from the date of first commencement of the policy and its continuous renewal. [2]\n- The cover is available only when both self and spouse are covered under the policy for a continuous period of 24 months. [3]\n\nSources:\n[1] Star Health Assure, PDF p.14, Section B, clause 15 (Delivery Expenses)\n    \"15. Delivery Expenses: Expenses for a Delivery including Delivery by Caesarean section (including pre-natal and postnatal expenses) up to 10% of the Sum Insured is payable, subject to the following:\"\n[2] Star Health Assure, PDF p.14, Section B, clause 15 (Delivery Expenses)\n    \"i. Benefit under this section is subject to a waiting period of 24 months from the date of first commencement of Star Health Assure Insurance policy and its continuous renewal thereof with the Company.\"\n[3] Star Health Assure, PDF p.14, Section B, clause 15 (Delivery Expenses)\n    \"ii. This cover is available only when a. Both self and spouse are covered under this policy for a continuous period of 24 months under Individual or floater Sum Insured.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.14",
+    "clause": "Section B, clause 15 (Delivery Expenses)",
+    "quote": "15. Delivery Expenses: Expenses for a Delivery including Delivery by Caesarean section (including pre-natal and postnatal expenses) up to 10% of the Sum Insured is payable, subject to the following:"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.14",
+    "clause": "Section B, clause 15 (Delivery Expenses)",
+    "quote": "i. Benefit under this section is subject to a waiting period of 24 months from the date of first commencement of Star Health Assure Insurance policy and its continuous renewal thereof with the Company."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.14",
+    "clause": "Section B, clause 15 (Delivery Expenses)",
+    "quote": "ii. This cover is available only when a. Both self and spouse are covered under this policy for a continuous period of 24 months under Individual or floater Sum Insured."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_questions.json",
+  "question": "I lost two teeth in a bike accident and was admitted. Will they pay for dental implants?",
+  "id": "S4",
+  "type": "trap",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. Dental implants are not covered, even when they are necessitated due to accidental injuries and require hospitalization.\n- Exception (Section C, Excl32, PDF p.32): in the policy's own words, \"unless necessitated due to accidental injuries and requiring hospitalization (Dental implants are not payable) – Code-Excl 32\" [1]\n- Dental implants are not payable under any circumstances. [2]\n\nSources:\n[1] Star Health Assure, PDF p.32, Section C, Excl32 (Dental)\n    \"unless necessitated due to accidental injuries and requiring hospitalization (Dental implants are not payable) – Code-Excl 32\"\n[2] Star Health Assure, PDF p.32, Section C, Excl32 (Dental)\n    \"(Dental implants are not payable)\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.32",
+    "clause": "Section C, Excl32 (Dental)",
+    "quote": "unless necessitated due to accidental injuries and requiring hospitalization (Dental implants are not payable) – Code-Excl 32"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.32",
+    "clause": "Section C, Excl32 (Dental)",
+    "quote": "(Dental implants are not payable)"
+   }
+  ]
+ },
+ {
+  "file": "eval/star_questions.json",
+  "question": "If I die in an accident, will my family get a fixed lump sum from this policy?",
+  "id": "S5",
+  "type": "not in the policy",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, benefit, waiting period, exclusion, limit, definition, benefit table, basic cover, first 30 days, accidental death benefit, death benefit. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "The eye doctor says I need new glasses. Will you pay for them?",
+  "id": "T01",
+  "type": "one clause",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. New glasses are excluded under the policy.\n- The cost of spectacles and contact lenses is excluded from coverage. [1]\n\nSources:\n[1] Star Health Assure, PDF p.32, Section C, Excl35 (Cost of spectacles and contact lens, hearing)\n    \"31. Cost of spectacles and contact lens, hearing aids, Cochlear implants and procedures, walkers and crutches, wheel chairs, CPAP, BIPAP, Continuous Ambulatory Peritoneal Dialysis, infusion pump and such other similar aids. - Code - Excl 35\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.32",
+    "clause": "Section C, Excl35 (Cost of spectacles and contact lens, hearing)",
+    "quote": "31.  Cost of spectacles and contact lens, hearing aids, Cochlear implants and procedures, walkers and crutches, wheel chairs, CPAP, BIPAP, Continuous Ambulatory Peritoneal Dialysis, infusion pump and such other similar aids. - Code - Excl 35"
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "My father needs to be flown to a bigger hospital in an emergency. Is the air ambulance covered?",
+  "id": "T02",
+  "type": "one clause",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. Air ambulance expenses are covered up to 10% of the Sum Insured per Policy Year in an emergency, subject to an admissible hospitalization claim and several conditions such as being prescribed by a medical practitioner and treatment being in India.\n- Condition (Section B, clause 8, PDF p.11): in the policy's own words, \"8. Air Ambulance: Air ambulance expenses are payable subject to an admissible hospitalization claim, the Insured Person(s) is/are eligible for reimbursement of expenses incurred towards the cost of air ambulance service up to 10% of Sum Insured per Policy Year, provided that i. It is for emergency care of the Insured Person which requires immediate and rapid ambulance transportation to the hospital/medical centre that ground transportation cannot be provided. ii. Necessary medical treatment not being available at the location where the Insured Person is situated at the time of Emergency. iii. It is prescribed by a Medical Practitioner and is Medically Necessary. iv. The Insured Person is in India and the treatment is in India only. v.\" [1]\n- Air ambulance expenses are payable subject to an admissible hospitalization claim, up to 10% of the Sum Insured per Policy Year. [2]\n- It must be for emergency care requiring immediate and rapid transportation that ground transport cannot provide. [3]\n- Necessary medical treatment must not be available at the location where the insured person is situated. [4]\n- It must be prescribed by a Medical Practitioner and be Medically Necessary. [5]\n- The insured person must be in India and the treatment must be in India only. [6]\n- The air ambulance must be duly licensed to operate as such by competent authorities of the government. [7]\n\nSources:\n[1] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"8. Air Ambulance: Air ambulance expenses are payable subject to an admissible hospitalization claim, the Insured Person(s) is/are eligible for reimbursement of expenses incurred towards the cost of air ambulance service up to 10% of Sum Insured per Policy Year, provided that i. It is for emergency care of the Insured Person which requires immediate and rapid ambulance transportation to the hospital/medical centre that ground transportation cannot be provided. ii. Necessary medical treatment not being available at the location where the Insured Person is situated at the time of Emergency. iii. It is prescribed by a Medical Practitioner and is Medically Necessary. iv. The Insured Person is in India and the treatment is in India only. v.\"\n[2] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"8. Air Ambulance: Air ambulance expenses are payable subject to an admissible hospitalization claim, the Insured Person(s) is/are eligible for reimbursement of expenses incurred towards the cost of air ambulance service up to 10% of Sum Insured per Policy Year\"\n[3] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"provided that i. It is for emergency care of the Insured Person which requires immediate and rapid ambulance transportation to the hospital/medical centre that ground transportation cannot be provided.\"\n[4] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"ii. Necessary medical treatment not being available at the location where the Insured Person is situated at the time of Emergency.\"\n[5] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"iii. It is prescribed by a Medical Practitioner and is Medically Necessary.\"\n[6] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"iv. The Insured Person is in India and the treatment is in India only.\"\n[7] Star Health Assure, PDF p.11, Section B, clause 8 (Air Ambulance)\n    \"v. Such Air ambulance should have been duly licensed to operate as such by Competent Authorities of the Government/s.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "8. Air Ambulance: Air ambulance expenses are payable subject to an admissible hospitalization claim, the Insured Person(s) is/are eligible for reimbursement of expenses incurred towards the cost of air ambulance service up to 10% of Sum Insured per Policy Year, provided that i. It is for emergency care of the Insured Person which requires immediate and rapid ambulance transportation to the hospital/medical centre that ground transportation cannot be provided. ii. Necessary medical treatment not being available at the location where the Insured Person is situated at the time of Emergency. iii. It is prescribed by a Medical Practitioner and is Medically Necessary. iv. The Insured Person is in India and the treatment is in India only. v."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "8. Air Ambulance: Air ambulance expenses are payable subject to an admissible hospitalization claim, the Insured Person(s) is/are eligible for reimbursement of expenses incurred towards the cost of air ambulance service up to 10% of Sum Insured per Policy Year"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "provided that i. It is for emergency care of the Insured Person which requires immediate and rapid ambulance transportation to the hospital/medical centre that ground transportation cannot be provided."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "ii. Necessary medical treatment not being available at the location where the Insured Person is situated at the time of Emergency."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "iii. It is prescribed by a Medical Practitioner and is Medically Necessary."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "iv.  The Insured Person is in India and the treatment is in India only."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.11",
+    "clause": "Section B, clause 8 (Air Ambulance)",
+    "quote": "v. Such Air ambulance should have been duly licensed to operate as such by Competent Authorities of the Government/s."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "I bought this policy 14 months ago and have never had health insurance before. Is my hernia operation covered?",
+  "id": "T03",
+  "type": "waiting period",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. Your hernia operation is not covered because all types of hernia have a 24-month waiting period, and you have only had the policy for 14 months.\n- Exception (Section C, Excl02, PDF p.28): in the policy's own words, \"This exclusion shall not be applicable for claims arising due to an accident.\" [1]\n- Exception (Section C, Excl02, PDF p.28): in the policy's own words, \"If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, then waiting period for the same would be reduced to the extent of prior coverage.\" [2]\n- Exception (Section C, Excl02, PDF p.29): in the policy's own words, \"Note: The above mentioned waiting period will not apply for treatment related to congenital Internal disease/ defects for the unborn.\" [3]\n- Expenses for listed conditions and surgeries are excluded until the expiry of 24 months of continuous coverage after the first policy starts. [4]\n- All types of hernia are included in the specified disease/procedure waiting period. [5]\n\nSources:\n[1] Star Health Assure, PDF p.28, Section C, Excl02 (Specified disease/procedure waiting period)\n    \"This exclusion shall not be applicable for claims arising due to an accident.\"\n[2] Star Health Assure, PDF p.28, Section C, Excl02 (Specified disease/procedure waiting period)\n    \"If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, then waiting period for the same would be reduced to the extent of prior coverage.\"\n[3] Star Health Assure, PDF p.29, Section C, Excl02 (Specified disease/procedure waiting period)\n    \"Note: The above mentioned waiting period will not apply for treatment related to congenital Internal disease/ defects for the unborn.\"\n[4] Star Health Assure, PDF p.28, Section C, Excl02 (Specified disease/procedure waiting period)\n    \"Expenses related to the treatment of the listed Conditions, surgeries/ treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us.\"\n[5] Star Health Assure, PDF p.28-29, Section C, Excl02 (Specified disease/procedure waiting period)\n    \"6. All types of Hernia,\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.28",
+    "clause": "Section C, Excl02 (Specified disease/procedure waiting period)",
+    "quote": "This exclusion shall not be applicable for claims arising due to an accident."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.28",
+    "clause": "Section C, Excl02 (Specified disease/procedure waiting period)",
+    "quote": "If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, then waiting period for the same would be reduced to the extent of prior coverage."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.29",
+    "clause": "Section C, Excl02 (Specified disease/procedure waiting period)",
+    "quote": "Note: The above mentioned waiting period will not apply for treatment related to congenital Internal disease/ defects for the unborn."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.28",
+    "clause": "Section C, Excl02 (Specified disease/procedure waiting period)",
+    "quote": "Expenses related to the treatment of the listed Conditions, surgeries/ treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.28-29",
+    "clause": "Section C, Excl02 (Specified disease/procedure waiting period)",
+    "quote": "6. All types of Hernia,"
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "I bought the policy last week and broke my leg in a bike crash. Will my hospital stay be paid for?",
+  "id": "T04",
+  "type": "trap",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Covered with conditions. Your hospital stay will be paid for because in-patient treatment is covered, and claims arising due to an accident are exempt from the 30-day waiting period.\n- Exception (Section C, Excl03, PDF p.29): The 30-day waiting period does not apply to claims arising due to an accident. [1]\n- Condition (Section B, clause 1, PDF p.9-10): in the policy's own words, \"Sum Insured in lakhs (Rs.) | 5/7.5 | 10/15/20/25 | 50/75/100 / 200 Room Rent Criteria | Up to 1% of Sum Insured per day | Any Room (Except suite or above category) | Any room\" [2]\n- Medical expenses incurred in respect of in-patient treatment during the policy period are covered up to the sum insured specified in the policy schedule. [3]\n\nSources:\n[1] Star Health Assure, PDF p.29, Section C, Excl03 (30-day waiting period)\n    \"A. Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered\"\n[2] Star Health Assure, PDF p.9-10, Section B, clause 1 (In-patient Treatment)\n    \"Sum Insured in lakhs (Rs.) | 5/7.5 | 10/15/20/25 | 50/75/100 / 200 Room Rent Criteria | Up to 1% of Sum Insured per day | Any Room (Except suite or above category) | Any room\"\n[3] Star Health Assure, PDF p.9-10, Section B, clause 1 (In-patient Treatment)\n    \"1. In-patient Treatment: We will cover the following Medical Expenses incurred in respect of Hospitalization of the Insured Person during the Policy Period, up to the Sum Insured specified in the Policy Schedule against this In-Patient treatment:\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.29",
+    "clause": "Section C, Excl03 (30-day waiting period)",
+    "quote": "A. Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.9-10",
+    "clause": "Section B, clause 1 (In-patient Treatment)",
+    "quote": "Sum Insured in lakhs (Rs.) | 5/7.5 | 10/15/20/25 | 50/75/100 / 200 Room Rent Criteria | Up to 1% of Sum Insured per day | Any Room (Except suite or above category) | Any room"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.9-10",
+    "clause": "Section B, clause 1 (In-patient Treatment)",
+    "quote": "1. In-patient Treatment: We will cover the following Medical Expenses incurred in respect of Hospitalization of the Insured Person during the Policy Period, up to the Sum Insured specified in the Policy Schedule against this In-Patient treatment:"
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "I changed my mind about this policy. How many days do I have to cancel it after getting it?",
+  "id": "T05",
+  "type": "fact",
+  "expected_verdict": "not a coverage question",
+  "verdict": "not a coverage question",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "You have thirty days from the date you receive the policy document to review it and cancel it if you are not satisfied, provided you have not made any claim and the policy term is one year or more.\n- The policyholder is allowed a free look period of thirty days from the date of receipt of the policy document to review the terms and conditions. [1]\n- The policyholder can cancel the policy if they are not satisfied and have not made any claim. [2]\n- This option is available for policies with a term of one year or more. [3]\n\nSources:\n[1] Star Health Assure, PDF p.38, Section D, clause 14 (Free Look Period)\n    \"The Policyholder shall be allowed free look period of thirty days from date of receipt of the policy document whether electronically or otherwise to review the terms and conditions of the policy.\"\n[2] Star Health Assure, PDF p.38, Section D, clause 14 (Free Look Period)\n    \"If the Policyholder is not satisfied with any of the terms and conditions and has not made any claim, the Policyholder has the option to cancel his/her policy.\"\n[3] Star Health Assure, PDF p.38, Section D, clause 14 (Free Look Period)\n    \"This option is available in case of policies with a term of one year or more.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.38",
+    "clause": "Section D, clause 14 (Free Look Period)",
+    "quote": "The Policyholder shall be allowed free look period of thirty days from date of receipt of the policy document whether electronically or otherwise to review the terms and conditions of the policy."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.38",
+    "clause": "Section D, clause 14 (Free Look Period)",
+    "quote": "If the Policyholder is not satisfied with any of the terms and conditions and has not made any claim, the Policyholder has the option to cancel his/her policy."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.38",
+    "clause": "Section D, clause 14 (Free Look Period)",
+    "quote": "This option is available in case of policies with a term of one year or more."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "My mother was rushed to hospital last night. How soon must we tell the insurer?",
+  "id": "T06",
+  "type": "fact",
+  "expected_verdict": "not a coverage question",
+  "verdict": "not a coverage question",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "For an emergency hospitalization, you must notify the insurer within 24 hours of the date and time of hospitalization.\n- You must send a Notification of Claim within 24 hours of the date and time of hospitalization if the insured person has been hospitalized in an emergency. [1]\n\nSources:\n[1] Star Health Assure, PDF p.32, Section D, clause 2 (Claim Settlement)\n    \"Emergency Hospitalization (Cashless / Reimbursement): Within 24 hours of date and time of Hospitalization if the Insured Person has been hospitalized in an Emergency.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.32",
+    "clause": "Section D, clause 2 (Claim Settlement)",
+    "quote": "Emergency Hospitalization (Cashless / Reimbursement): Within 24 hours of date and time of Hospitalization if the Insured Person has been hospitalized in an Emergency."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "Will they pay me for the wages I lose while I am in hospital?",
+  "id": "T07",
+  "type": "not in the policy",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, benefit, waiting period, exclusion, limit, definition, benefit table, basic cover, first 30 days, daily cash allowance, loss of income. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "I told them about my high blood pressure when I joined 33 months ago, with no break since. Is treatment for it covered now?",
+  "id": "T08",
+  "type": "depends",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. It depends on which of the two printed waits is yours.\n- Check this: The policy gives a shorter wait to some customers, in these words: \"Applicable for 3 year Policy Term\". Does that describe your policy?\n- If yes (Section C, Excl01, PDF p.27): Covered with conditions. The wait is 30 months. You have had the policy for about 33 months, so it is over. [1]\n- If no (Section C, Excl01, PDF p.27): Not covered. The wait is 36 months. You have had the policy for about 33 months, so it is still running. [2]\n- Exception (Section C, Excl01, PDF p.27): Coverage after 30 months for a pre-existing disease applies if it was declared at application and accepted by the insurer. [3]\n\nSources:\n[1] Star Health Assure, PDF p.27, Section C, Excl01 (Pre-Existing Diseases)\n    \"Applicable for 3 year Policy Term: Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 30 months\"\n[2] Star Health Assure, PDF p.27, Section C, Excl01 (Pre-Existing Diseases)\n    \"Applicable for 1 year and 2 year Policy Term: Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months\"\n[3] Star Health Assure, PDF p.27, Section C, Excl01 (Pre-Existing Diseases)\n    \"Applicable for 3 year Policy Term : Coverage under the policy after the expiry of 30 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by Insurer.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.27",
+    "clause": "Section C, Excl01 (Pre-Existing Diseases)",
+    "quote": "Applicable for 3 year Policy Term: Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 30 months"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.27",
+    "clause": "Section C, Excl01 (Pre-Existing Diseases)",
+    "quote": "Applicable for 1 year and 2 year Policy Term: Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.27",
+    "clause": "Section C, Excl01 (Pre-Existing Diseases)",
+    "quote": "Applicable for 3 year Policy Term : Coverage under the policy after the expiry of 30 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by Insurer."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "My baby was born with a heart defect. Is the baby's hospital treatment covered from the first day?",
+  "id": "T09",
+  "type": "one clause",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. The baby's hospital treatment for a congenital heart defect is covered from the first day of birth, provided that the delivery expenses claim is paid under the policy or the mother is covered continuously for 12 months without a break, and the company is duly notified about the birth.\n- Exception (Section B, clause 18, PDF p.16): The policy sublimits do not apply for treatments related to congenital internal diseases or defects for the new born. [1]\n- Condition (Section B, clause 18, PDF p.16): in the policy's own words, \"18. Hospitalization expenses for treatment of New Born Baby: Expenses up to the limit mentioned in the below given table incurred in a hospital/ nursing home on treatment of the New born for any disease, illness (including any congenital disorders) or accidental injuries are payable from Day 1 of its birth till the expiry date of the policy.\" [2]\n- Expenses for the treatment of the new born for any disease, illness including congenital disorders are payable from day 1 of its birth. [3]\n- This cover is available only if the delivery expenses claim is paid or if the mother is covered under the policy for a continuous period of 12 months without a break. [4]\n- Intimation about the birth of the new born must be given to the company to receive coverage from the first day. [5]\n\nSources:\n[1] Star Health Assure, PDF p.16, Section B, clause 18 (Hospitalization expenses for treatment)\n    \"Note: The above mentioned sublimits will not apply for treatment related to congenital Internal disease / defects for the new born.\"\n[2] Star Health Assure, PDF p.16, Section B, clause 18 (Hospitalization expenses for treatment)\n    \"18. Hospitalization expenses for treatment of New Born Baby: Expenses up to the limit mentioned in the below given table incurred in a hospital/ nursing home on treatment of the New born for any disease, illness (including any congenital disorders) or accidental injuries are payable from Day 1 of its birth till the expiry date of the policy.\"\n[3] Star Health Assure, PDF p.16, Section B, clause 18 (Hospitalization expenses for treatment)\n    \"Expenses up to the limit mentioned in the below given table incurred in a hospital/ nursing home on treatment of the New born for any disease, illness (including any congenital disorders) or accidental injuries are payable from Day 1 of its birth till the expiry date of the policy.\"\n[4] Star Health Assure, PDF p.16, Section B, clause 18 (Hospitalization expenses for treatment)\n    \"This cover is available only If Delivery Expenses Claim is paid under this policy or if Mother is covered under this policy for a continuous period of 12 months without break.\"\n[5] Star Health Assure, PDF p.16, Section B, clause 18 (Hospitalization expenses for treatment)\n    \"Intimation about the birth of the New Born should be given to the company and the coverage will be given to the New Born from the first day of its birth.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.16",
+    "clause": "Section B, clause 18 (Hospitalization expenses for treatment)",
+    "quote": "Note: The above mentioned sublimits will not apply for treatment related to congenital Internal disease / defects for the new born."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.16",
+    "clause": "Section B, clause 18 (Hospitalization expenses for treatment)",
+    "quote": "18. Hospitalization expenses for treatment of New Born Baby: Expenses up to the limit mentioned in the below given table incurred in a hospital/ nursing home on treatment of the New born for any disease, illness (including any congenital disorders) or accidental injuries are payable from Day 1 of its birth till the expiry date of the policy."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.16",
+    "clause": "Section B, clause 18 (Hospitalization expenses for treatment)",
+    "quote": "Expenses up to the limit mentioned in the below given table incurred in a hospital/ nursing home on treatment of the  New born  for any disease, illness (including any congenital disorders) or accidental injuries are payable from Day 1 of its birth till the expiry date of the policy."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.16",
+    "clause": "Section B, clause 18 (Hospitalization expenses for treatment)",
+    "quote": "This cover is available only If Delivery Expenses Claim is paid under this policy or if Mother is covered under this policy for a continuous period of 12 months without break."
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.16",
+    "clause": "Section B, clause 18 (Hospitalization expenses for treatment)",
+    "quote": "Intimation about the birth of the New Born should be given to the company and the coverage will be given to the New Born from the first day of its birth."
+   }
+  ]
+ },
+ {
+  "file": "eval/star_held_out.json",
+  "question": "I climb rocks for a living and fell during a competition. Will they pay the hospital bill?",
+  "id": "T10",
+  "type": "one clause",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. The hospital bill will not be paid because expenses for treatment necessitated due to participation as a professional in rock climbing are excluded.\n- Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including rock climbing, are excluded. [1]\n\nSources:\n[1] Star Health Assure, PDF p.30, Section C, Excl09 (Hazardous or Adventure sports)\n    \"Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para‑jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.30",
+    "clause": "Section C, Excl09 (Hazardous or Adventure sports)",
+    "quote": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para‑jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "My mother had a bad asthma attack. No hospital had a free room, so the doctor treated her at home for 5 days. Can we claim?",
+  "id": "H03",
+  "type": "several",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Not covered. You cannot claim for domiciliary hospitalization because treatment for asthma is explicitly excluded under the domiciliary hospitalization coverage.\n- Domiciliary hospitalization does not cover asthma. [1]\n\nSources:\n[1] Bajaj My Health Care, PDF p.14, Section C, clause 11 (Domiciliary Hospitalization)\n    \"However, this coverage/benefit shall not cover the following a. Asthma, Bronchitis, Tonsillitis and Upper Respiratory Tract infection including Laryngitis and Pharyngitis, Cough and Cold, Influenza,\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.14",
+    "clause": "Section C, clause 11 (Domiciliary Hospitalization)",
+    "quote": "However, this coverage/benefit shall not cover the following a. Asthma, Bronchitis, Tonsillitis and Upper Respiratory Tract infection including Laryngitis and Pharyngitis, Cough and Cold, Influenza,"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "I went river rafting on holiday in Goa, broke my leg and had surgery in hospital. Will they pay?",
+  "id": "H05",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Covered with conditions. The policy covers hospitalisation and surgery for accidental bodily injury, and the exclusion for adventure sports only applies if you participate as a professional.\n- Exception (Section D, Excl09, PDF p.18): The hazardous or adventure sports exclusion for rafting only applies if participation is as a professional. [1]\n- Condition (Section C, clause 1, PDF p.8): in the policy's own words, \"Room and Boarding expenses as per the limit/category specified on the Policy Schedule.\" [2]\n- The policy pays for in-patient hospitalisation and medical expenses resulting from an accidental bodily injury on a medical practitioner's advice. [3]\n\nSources:\n[1] Bajaj My Health Care, PDF p.18, Section D, Excl09 (Hazardous or Adventure sports)\n    \"Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.\"\n[2] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"Room and Boarding expenses as per the limit/category specified on the Policy Schedule.\"\n[3] Bajaj My Health Care, PDF p.8, Section C, clause 1 (In-patient Hospitalisation Treatment)\n    \"If You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify you against Reasonable and Customary Medical Expenses incurred for\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.18",
+    "clause": "Section D, Excl09 (Hazardous or Adventure sports)",
+    "quote": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "Room and Boarding expenses as per the limit/category specified on the Policy Schedule."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.8",
+    "clause": "Section C, clause 1 (In-patient Hospitalisation Treatment)",
+    "quote": "If You are Hospitalised for Inpatient Care on the advice of a Medical Practitioner because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period, then We will indemnify you against Reasonable and Customary Medical Expenses incurred for"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "I have had this policy for 4 years and declared my diabetes when I bought it. Six months ago I raised my cover from 5 lakh to 10 lakh. Is my diabetes treatment covered now, and up to how much?",
+  "id": "H06",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Covered with conditions. Your diabetes treatment is covered up to your initial 5 lakh sum insured because you have completed the 36-month pre-existing disease waiting period. However, the increased sum insured of 5 lakh added six months ago is not covered for your diabetes yet, as a fresh 36-month waiting period applies to the enhanced portion.\n- The pre-existing disease waiting period is 36 months. [1]\n- When the sum insured is increased, the pre-existing disease exclusion applies afresh to the increased amount. [2]\n- All waiting periods apply to the enhanced sum insured starting from the effective date of the enhancement. [3]\n- Also see (Section B, clause 38, PDF p.5): in the policy's own words, \"Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement.\" [4]\n\nSources:\n[1] Bajaj My Health Care, PDF p.44, Table of Benefits (Waiting periods)\n    \"Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months\"\n[2] Bajaj My Health Care, PDF p.17, Section D, Excl01 (Pre-Existing Diseases Waiting Period)\n    \"b) In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increased.\"\n[3] Bajaj My Health Care, PDF p.30, Section E, clause 35 (Sum Insured Enhancement)\n    \"iii. All Waiting Periods as defined in the Policy read with Policy Schedule shall apply for this enhanced Sum Insured limit from the effective date of enhancement of such Sum Insured considering such Policy Period as the first Policy with the Company.\"\n[4] Bajaj My Health Care, PDF p.5, Section B, clause 38 (Pre-Existing Disease)\n    \"Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Waiting periods)",
+    "quote": "Pre-Existing Disease | Plan 1: 36 months | Plan 2: 36 months | Plan 3: 36 months"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.17",
+    "clause": "Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+    "quote": "b) In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increased."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.30",
+    "clause": "Section E, clause 35 (Sum Insured Enhancement)",
+    "quote": "iii. All Waiting Periods as defined in the Policy read with Policy Schedule shall apply for this enhanced Sum Insured limit from the effective date of enhancement of such Sum Insured considering such Policy Period as the first Policy with the Company."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.5",
+    "clause": "Section B, clause 38 (Pre-Existing Disease)",
+    "quote": "Pre-existing disease means any condition, ailment or injury or disease a. That is/are diagnosed by a Physician within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement Or b. For which medical advice or treatment was recommended by, or received from, a physician/Medical Practitioner within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "I had scans 45 days before I was admitted for my operation. Will they pay for those scans?",
+  "id": "H09",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Whether your scans 45 days before hospitalization are covered depends on your plan option, as Plan 1 covers pre-hospitalization for 30 days while Plans 2 and 3 cover it for 60 or 90 days.\n- Check this: Does your Policy Schedule show Plan 1?\n- If yes (Table of Benefits, PDF p.44): Not covered. If Plan 1 is chosen, pre-hospitalization expenses are covered for 30 days, so 45 days is not covered. [1]\n- If no (Table of Benefits, PDF p.44): Covered with conditions. If Plan 2 or Plan 3 is chosen, pre-hospitalization expenses are covered up to 60 or 90 days, so 45 days is covered. [2]\n- The policy covers pre-hospitalization medical expenses for a specific period depending on the option specified on the Policy Schedule. [3]\n- The medical expenses must be incurred for the same illness or injury for which subsequent hospitalization was required. [4]\n- The company must have accepted an inpatient care claim under in-patient hospitalization treatment. [5]\n- Plan 1 covers pre-hospitalization for 30 days, while Plan 2 and Plan 3 cover pre-hospitalization for 60 days. [6]\nI couldn't confirm:\n- limit: I didn't find enough to be sure\n\nSources:\n[1] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\"\n[3] Bajaj My Health Care, PDF p.9, Section C, clause 2 (Pre-Hospitalisation Medical Expense)\n    \"We will indemnify you against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately before the Insured beneficiary was Hospitalised, provided that\"\n[4] Bajaj My Health Care, PDF p.9, Section C, clause 2 (Pre-Hospitalisation Medical Expense)\n    \"i. Such Medical Expenses were incurred for the same Illness/Injury for which subsequent Hospitalisation was required,\"\n[5] Bajaj My Health Care, PDF p.9, Section C, clause 2 (Pre-Hospitalisation Medical Expense)\n    \"ii. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation treatment”.\"\n[6] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 2 (Pre-Hospitalisation Medical Expense)",
+    "quote": "We will indemnify you against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately before the Insured beneficiary was Hospitalised, provided that"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 2 (Pre-Hospitalisation Medical Expense)",
+    "quote": "i. Such Medical Expenses were incurred for the same Illness/Injury for which subsequent Hospitalisation was required,"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 2 (Pre-Hospitalisation Medical Expense)",
+    "quote": "ii. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation treatment”."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "Will the policy pay my salary for the days I miss work while in hospital?",
+  "id": "H10",
+  "type": "no answer",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, benefit, waiting period, exclusion, limit, definition, benefit table, basic cover, first 30 days, daily cash benefit, income protection. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "I paid for an ambulance myself to get to hospital, and I was admitted. Can I get that money back, and is there a limit?",
+  "id": "H11",
+  "type": "single",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. You can get your road ambulance expenses reimbursed up to 1% of your Annual Sum Insured and a maximum of Rs.10,000, provided your inpatient treatment claim for the same accident or illness is accepted.\n- Domestic road ambulance expenses are covered when used to transfer the insured person to the nearest hospital. [1]\n- Reimbursement for road ambulance charges is restricted to 1% of the Annual Sum Insured up to a maximum of Rs.10,000. [2]\n- The policy requires an accepted inpatient treatment claim for the same accident or illness for which the ambulance was used. [3]\n\nSources:\n[1] ICICI Complete Health, PDF p.16, Section d.A, clause 8 (Domestic Road Ambulance)\n    \"We will cover the expenses incurred on road ambulance services which are offered by a healthcare or ambulance service provider and which have been used during the Policy Period to transfer the Insured Person to the nearest Hospital from the place of Accident/Illness with adequate emergency facilities for the provision of Emergency Care\"\n[2] ICICI Complete Health, PDF p.16, Section d.A, clause 8 (Domestic Road Ambulance)\n    \"Our maximum liability under this Benefit for every claim arising during the Policy Year will be restricted to 1% of the Annual Sum Insured maximum up to Rs.10,000 in case the charges of road ambulance are being reimbursed.\"\n[3] ICICI Complete Health, PDF p.16, Section d.A, clause 8 (Domestic Road Ambulance)\n    \"We have accepted a claim under “Inpatient Treatment” in respect of the Insured Person for the same Accident/Illness for which road ambulance services were availed.\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.16",
+    "clause": "Section d.A, clause 8 (Domestic Road Ambulance)",
+    "quote": "We will cover the expenses incurred on road ambulance services which are offered by a healthcare or ambulance service provider and which have been used during the Policy Period to transfer the Insured Person to the nearest Hospital from the place of Accident/Illness with adequate emergency facilities for the provision of Emergency Care"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.16",
+    "clause": "Section d.A, clause 8 (Domestic Road Ambulance)",
+    "quote": "Our maximum liability under this Benefit for every claim arising during the Policy Year will be restricted to 1% of the Annual Sum Insured maximum up to Rs.10,000 in case the charges of road ambulance are being reimbursed."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.16",
+    "clause": "Section d.A, clause 8 (Domestic Road Ambulance)",
+    "quote": "We have accepted a claim under “Inpatient Treatment” in respect of the Insured Person for the same Accident/Illness for which road ambulance services were availed."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "My husband and I have had this family policy for 4 years. Will it pay for my delivery?",
+  "id": "H12",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Delivery is covered with conditions if your schedule shows you opted for the optional maternity cover and have held the policy for at least 36 months, but it is not covered if you did not select that option.\n- Check this: Does your policy schedule show that Optional Maternity Cover has been opted for and list limits for delivery?\n- If yes (Section d.B, clause 9, PDF p.39): Covered with conditions. Medical expenses for delivery are covered up to the limits specified in the Policy Schedule if the optional maternity cover is chosen. [1]\n- If no (Section e.i, Excl18, PDF p.46): Not covered. Medical treatment expenses traceable to childbirth are excluded unless the optional maternity cover has been opted for. [2]\n- Exception (Section e.i, Excl18, PDF p.46): The childbirth exclusion does not apply if optional maternity cover has been opted for. [3]\n- Medical expenses incurred for delivery are covered up to the limits specified in the Policy Schedule. [4]\n- The maternity cover is available after 36 months of continuous coverage have elapsed. [5]\n\nSources:\n[1] ICICI Complete Health, PDF p.39, Section d.B, clause 9 (Maternity Cover)\n    \"We will cover the Medical Expenses incurred for delivery of a child, including a caesarian section, during Hospitalization or lawful medical termination of pregnancy during the Policy Year maximum up to the limits as specified in the Policy Schedule.\"\n[2] ICICI Complete Health, PDF p.46, Section e.i, Excl18 (Maternity)\n    \"Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalisation) except ectopic pregnancy.\"\n[3] ICICI Complete Health, PDF p.46, Section e.i, Excl18 (Maternity)\n    \"Note: This exclusion shall not be applicable in case Optional Maternity Cover has been opted for.\"\n[4] ICICI Complete Health, PDF p.39, Section d.B, clause 9 (Maternity Cover)\n    \"We will cover the Medical Expenses incurred for delivery of a child, including a caesarian section, during Hospitalization or lawful medical termination of pregnancy during the Policy Year maximum up to the limits as specified in the Policy Schedule.\"\n[5] ICICI Complete Health, PDF p.39, Section d.B, clause 9 (Maternity Cover)\n    \"The cover under this extension shall be available after 36 months of continuous coverage have elapsed since the inception of the first Policy with Us.\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.39",
+    "clause": "Section d.B, clause 9 (Maternity Cover)",
+    "quote": "We will cover the Medical Expenses incurred for delivery of a child, including a caesarian section, during Hospitalization or lawful medical termination of pregnancy during the Policy Year maximum up to the limits as specified in the Policy Schedule."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.46",
+    "clause": "Section e.i, Excl18 (Maternity)",
+    "quote": "Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalisation) except ectopic pregnancy."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.46",
+    "clause": "Section e.i, Excl18 (Maternity)",
+    "quote": "Note: This exclusion shall not be applicable in case Optional Maternity Cover has been opted for."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.39",
+    "clause": "Section d.B, clause 9 (Maternity Cover)",
+    "quote": "We will cover the Medical Expenses incurred for delivery of a child, including a caesarian section, during Hospitalization or lawful medical termination of pregnancy during the Policy Year maximum up to the limits as specified in the Policy Schedule."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.39",
+    "clause": "Section d.B, clause 9 (Maternity Cover)",
+    "quote": "The cover under this extension shall be available after 36 months of continuous coverage have elapsed since the inception of the first Policy with Us."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "I have had this policy for 3 years. Is cataract surgery covered, and how much will they pay for each eye?",
+  "id": "H13",
+  "type": "single",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Covered with conditions. Cataract surgery is covered after a 24-month waiting period, which the customer has met after 3 years. The policy pays up to 10% of the Annual Sum Insured subject to a maximum of Rs.1 Lakh per eye, but since the exact sum insured depends on your policy schedule, the payout limit requires checking your schedule.\n- Treatments for listed conditions are excluded until the expiry of 24 months of continuous coverage. [1]\n- Cataract is included in the list of specific diseases and procedures subject to the waiting period. [2]\n- After two years, the maximum liability for a cataract treatment is restricted to up to 10% of the Annual Sum Insured subject to a maximum of Rs.1 Lakh per eye. [3]\n\nSources:\n[1] ICICI Complete Health, PDF p.43, Section e.i, Excl02 (Specified Disease/Procedure waiting period/Specific Waiting)\n    \"Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us.\"\n[2] ICICI Complete Health, PDF p.43, Section e.i, Excl02 (Specified Disease/Procedure waiting period/Specific Waiting)\n    \"Cataract*\"\n[3] ICICI Complete Health, PDF p.43, Section e.i, Excl02 (Specified Disease/Procedure waiting period/Specific Waiting)\n    \"After two years from the Period of Insurance Start Date, Our maximum liability arising out of any Claim for a cataract treatment shall be restricted to up to 10% of the Annual Sum Insured subject to a maximum of Rs.1 Lakh per eye.\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43",
+    "clause": "Section e.i, Excl02 (Specified Disease/Procedure waiting period/Specific Waiting)",
+    "quote": "Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43",
+    "clause": "Section e.i, Excl02 (Specified Disease/Procedure waiting period/Specific Waiting)",
+    "quote": "Cataract*"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43",
+    "clause": "Section e.i, Excl02 (Specified Disease/Procedure waiting period/Specific Waiting)",
+    "quote": "After two years from the Period of Insurance Start Date, Our maximum liability arising out of any Claim for a cataract treatment shall be restricted to up to 10% of the Annual Sum Insured subject to a maximum of Rs.1 Lakh per eye."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "This is my first health policy. I bought it two months ago. Last week I found out I have high blood pressure and was admitted for it. Will they pay?",
+  "id": "H14",
+  "type": "several",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. High blood pressure treatment within 90 days from the first policy commencement date is excluded unless pre-existing and disclosed at underwriting. Since you bought the policy two months ago and found out about it last week, it is not covered.\n- Exception (Section e.i, clause 3, PDF p.43-44): in the policy's own words, \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\" [1]\n- Expenses for hypertension within 90 days from the first policy commencement date are excluded unless they are pre-existing and disclosed at the time of underwriting. [2]\n\nSources:\n[1] ICICI Complete Health, PDF p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\"\n[2] ICICI Complete Health, PDF p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting i. Hypertension\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43-44",
+    "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+    "quote": "Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43-44",
+    "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+    "quote": "Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting\ni. Hypertension"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_2.json",
+  "question": "My brother is giving me one of his kidneys. Will the policy pay for the tests he needs before the operation?",
+  "id": "H15",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. The policy will not pay for the screening or tests the donor needs before the operation because screening expenses and pre-hospitalization medical expenses of the organ donor are explicitly excluded.\n- Pre-hospitalization medical expenses of the organ donor are excluded from coverage. [1]\n\nSources:\n[1] ICICI Complete Health, PDF p.17-18, Section d.A, clause 10 (Donor Expenses)\n    \"We shall not be liable to pay for any claim under this Cover which arises directly or indirectly for or in connection with any of the following: i. Pre-hospitalization Medical Expenses or Post-hospitalization Medical Expenses of the organ donor.\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.17-18",
+    "clause": "Section d.A, clause 10 (Donor Expenses)",
+    "quote": "We shall not be liable to pay for any claim under this Cover which arises directly or indirectly for or in connection with any of the following: i. Pre-hospitalization Medical Expenses or Post-hospitalization Medical Expenses of the organ donor."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "Mummy came home 75 days ago after her gall bladder operation and Bajaj paid that hospital bill. She is still on medicines for the same thing. Will our Bajaj My Health Care policy pay for the medicines we are buying now?",
+  "id": "N01",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Whether these medicines are paid depends on your plan, because Plan 1 allows 60 days of post-hospitalization expenses while Plans 2 and 3 allow 90 days. Since 75 days have passed, it is covered under Plans 2 and 3 but not under Plan 1, provided the earlier hospitalization claim was accepted.\n- Check this: Does your policy schedule show Plan 1 for Pre/Post Hospitalization?\n- If yes (Table of Benefits, PDF p.44): Not covered. If the policy is Plan 1, the post-hospitalization period is 60 days, so at 75 days it is not covered. [1]\n- If no (Table of Benefits, PDF p.44): Covered with conditions. If the policy is Plan 2 or Plan 3, the post-hospitalization period is 90 days, so at 75 days it is covered. [2]\n- Post-hospitalization medical expenses are covered for a specific period after discharge, as specified on the policy schedule. [3]\n- The medical expenses must be for the same illness or injury as the earlier hospitalization. [4]\n- The insurance company must have accepted an inpatient care claim for the earlier hospitalization. [5]\n- Plan 1 provides 60 days of post-hospitalization expenses. [6]\n- Plans 2 and 3 provide 90 days of post-hospitalization expenses. [7]\nI couldn't confirm:\n- limit: I didn't find enough to be sure\n\nSources:\n[1] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60\"\n[2] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\"\n[3] Bajaj My Health Care, PDF p.9, Section C, clause 3 (Post-Hospitalisation Medical Expense)\n    \"We will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately after the Insured beneficiary was discharged post Hospitalisation provided that\"\n[4] Bajaj My Health Care, PDF p.9, Section C, clause 3 (Post-Hospitalisation Medical Expense)\n    \"Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier Hospitalisation was required,\"\n[5] Bajaj My Health Care, PDF p.9, Section C, clause 3 (Post-Hospitalisation Medical Expense)\n    \"The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.\"\n[6] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60\"\n[7] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+    "quote": "We will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately after the Insured beneficiary was discharged post Hospitalisation provided that"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+    "quote": "Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier Hospitalisation was required,"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.9",
+    "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+    "quote": "The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Pre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "Dad was admitted for sleep apnoea and Bajaj paid the hospital bill. Now the doctor who treated him has written that he must use a CPAP machine at home, it costs Rs 42,000. Will Bajaj My Health Care pay for the machine?",
+  "id": "N02",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Covered with conditions. Bajaj My Health Care will pay for the CPAP machine up to INR 10,000 per policy year if the cover is part of your plan, because the policy waives the sleep apnoea equipment exclusion up to that limit.\n- Exception (Section C, clause 12, PDF p.14): The exclusion for sleep apnoea equipment is waived up to the limit covered under the external medical aid benefit if that cover is part of your plan. [1]\n- External medical equipment used at home for sleep apnoea syndrome is excluded by default. [2]\n- The external medical aid cover pays a maximum of up to INR 10,000 per policy year. [3]\n- The table of benefits sets the cost of prescribed medical aid limit up to 10,000 for Plan 1, Plan 2, and Plan 3. [4]\n\nSources:\n[1] Bajaj My Health Care, PDF p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"Note- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit covered here .\"\n[2] Bajaj My Health Care, PDF p.19, Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis)\n    \"5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument used in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D) and Oxygen concentrator for Bronchial Asthmatic condition.\"\n[3] Bajaj My Health Care, PDF p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"max up to INR 10,000 per Policy Year.\"\n[4] Bajaj My Health Care, PDF p.44, Table of Benefits (Inbuilt Benefits)\n    \"Cost of prescribe medical aid | Plan 1: Up to 10,000 | Plan 2: Up to 10,000 | Plan 3: Up to 10,000\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.14",
+    "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+    "quote": "Note- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit covered here ."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.19",
+    "clause": "Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis)",
+    "quote": "5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument used in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D) and Oxygen concentrator for Bronchial Asthmatic condition."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.14",
+    "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+    "quote": "max up to INR 10,000 per Policy Year."
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.44",
+    "clause": "Table of Benefits (Inbuilt Benefits)",
+    "quote": "Cost of prescribe medical aid | Plan 1: Up to 10,000 | Plan 2: Up to 10,000 | Plan 3: Up to 10,000"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "I have a 5 lakh Bajaj My Health Care policy that started on 5 January 2026, so no bonus yet. I was in ICU for pneumonia and the full 5 lakh got used up. I came home on 3 June, but on 12 June I was admitted again, this time for typhoid. Will they pay for the second stay?",
+  "id": "N03",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. They will not pay for the second stay because there is a gap of only 9 days between discharge and readmission, which is less than the required 15-day gap for sum insured reinstatement.\n- The reinstated sum insured is only available if the subsequent hospitalization is after a gap of at least 15 days from the date of discharge. [1]\n\nSources:\n[1] Bajaj My Health Care, PDF p.14, Section C, clause 13 (Sum Insured Reinstatement)\n    \"The reinstated Sum Insured will be available for utilization for subsequent claim made by the Insured Beneficiary provided that the subsequent hospitalization is after a gap of at least 15 days from the date of discharge.\"",
+  "citations": [
+   {
+    "policy": "Bajaj My Health Care",
+    "page": "PDF p.14",
+    "clause": "Section C, clause 13 (Sum Insured Reinstatement)",
+    "quote": "The reinstated Sum Insured will be available for utilization for subsequent claim made by the Insured Beneficiary provided that the subsequent hospitalization is after a gap of at least 15 days from the date of discharge."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "I am paying the premium for my parents' Bajaj My Health Care policy. Can I show it to save income tax?",
+  "id": "N04",
+  "type": "no answer",
+  "expected_verdict": "not found",
+  "verdict": "not found",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 0,
+  "to_cite": 0,
+  "right": true,
+  "answer": "I couldn't find this in the policy. I searched for: question, tax benefit, tax deduction. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+  "citations": []
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "My brother's liver is badly damaged because of years of drinking and he has to be admitted. He has had ICICI Complete Health for 4 years. Will they pay the hospital bill?",
+  "id": "N05",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. No, they will not pay the hospital bill because treatment for alcoholism, drug or substance abuse or any addictive condition and consequences thereof is excluded.\n- Treatment for alcoholism, drug or substance abuse or any addictive condition and consequences thereof is excluded. [1]\n\nSources:\n[1] ICICI Complete Health, PDF p.45, Section e.i, Excl12 (Treatment for, Alcoholism, drug or substance abuse or any addictive)\n    \"ix. Code- Excl12: Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof.\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.45",
+    "clause": "Section e.i, Excl12 (Treatment for, Alcoholism, drug or substance abuse or any addictive)",
+    "quote": "ix. Code- Excl12: Treatment for, Alcoholism, drug or substance abuse or any addictive condition and consequences thereof."
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "I took ICICI Complete Health on 1 August 2026 with the critical illness option. It is my first ever health insurance and I never had any heart problem before. On 20 October I got a heart attack and was admitted. Will they pay the hospital bill and the critical illness money?",
+  "id": "N06",
+  "type": "several",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Not covered. They will not pay the hospital bill or the critical illness money because the heart attack happened within 90 days of the policy start date.\n- Exception (Section e.i, clause 3, PDF p.43-44): in the policy's own words, \"unless they are pre-existing and disclosed at the time of underwriting i.\" [1]\n- Exception (Section e.i, clause 3, PDF p.43-44): in the policy's own words, \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\" [2]\n- No payment is made under the critical illness optional cover if the first diagnosis happens within 90 days of the policy start date. [3]\n- Expenses for the treatment of cardiac conditions within 90 days from the first policy commencement date are excluded unless they are pre-existing and disclosed. [4]\n- Also see (Section d.B, clause 5, PDF p.30): in the policy's own words, \"3. First heart attack - of specified severity (Myocardial infarction)\" [5]\n- Also see (Section d.B, clause 5, PDF p.31): in the policy's own words, \"8. Open heart replacement or repair of heart valves\" [6]\n\nSources:\n[1] ICICI Complete Health, PDF p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"unless they are pre-existing and disclosed at the time of underwriting i.\"\n[2] ICICI Complete Health, PDF p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\"\n[3] ICICI Complete Health, PDF p.29, Section d.B, clause 5 (Critical Illness)\n    \"However, We will not make any payment if You are first diagnosed as suffering from a Critical Illness within 90 days of the Period of Insurance Start Date.\"\n[4] ICICI Complete Health, PDF p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"3. Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting i. Hypertension ii. Diabetes iii. Cardiac Conditions\"\n[5] ICICI Complete Health, PDF p.30, Section d.B, clause 5 (Critical Illness)\n    \"3. First heart attack - of specified severity (Myocardial infarction)\"\n[6] ICICI Complete Health, PDF p.31, Section d.B, clause 5 (Critical Illness)\n    \"8. Open heart replacement or repair of heart valves\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43-44",
+    "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+    "quote": "unless they are pre-existing and disclosed at the time of underwriting i."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43-44",
+    "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+    "quote": "Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.29",
+    "clause": "Section d.B, clause 5 (Critical Illness)",
+    "quote": "However, We will not make any payment if You are first diagnosed as suffering from a Critical Illness within 90 days of the Period of Insurance Start Date."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.43-44",
+    "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+    "quote": "3. Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting i. Hypertension ii. Diabetes iii. Cardiac Conditions"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.30",
+    "clause": "Section d.B, clause 5 (Critical Illness)",
+    "quote": "3. First heart attack - of specified severity (Myocardial infarction)"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.31",
+    "clause": "Section d.B, clause 5 (Critical Illness)",
+    "quote": "8. Open heart replacement or repair of heart valves"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "Dad was in hospital for 5 days and ICICI passed the claim, but they left out Rs 3,200 for crepe bandages and cold packs. Can we get this money also from our ICICI Complete Health policy?",
+  "id": "N07",
+  "type": "schedule",
+  "expected_verdict": "depends on your policy schedule",
+  "verdict": "depends on your policy schedule",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Depends on your policy schedule. Cold packs and crepe bandages are normally excluded as non-payable items, but you can get this money if your policy includes the optional Claim Protector cover.\n- Check this: Does your schedule show the optional Claim Protector cover?\n- If yes (Section d.B, clause 14, PDF p.41): Covered. You can get the money if you have the optional Claim Protector cover because it makes non-payable items become payable once an inpatient claim is accepted. [1]\n- If no (Section f, clause 28, PDF p.54-55): Not covered. Cold packs and crepe bandages are listed as non-payable items not available for coverage under the policy. [2]\n- Exception (Section d.B, clause 14, PDF p.41): Non-payable excluded items become payable if an inpatient or daycare claim is accepted and you have the optional Claim Protector cover. [3]\n- Cold packs are on the list of items for which coverage is not available in the policy. [4]\n- Crepe bandages are on the list of items for which coverage is not available in the policy. [5]\n- Also see (Section f, clause 28, PDF p.54-55): in the policy's own words, \"CREPE BANDAGE 17\" [6]\n- Also see (Section f, clause 28, PDF p.56-57): in the policy's own words, \"COTTON BANDAGE 20\" [7]\n\nSources:\n[1] ICICI Complete Health, PDF p.41, Section d.B, clause 14 (Claim Protector)\n    \"If a claim has been accepted under the “Inpatient Treatment” or “Daycare Procedure/Treaments” Cover, the items which are included in the List of Excluded items in clause on. f (ii) 29 ( Please refer List I- Items for which coverage is not available in the Policy) , which are non – payable, to the particular claim, will become payable.\"\n[2] ICICI Complete Health, PDF p.54-55, Section f, clause 28 (Non Payables)\n    \"6 | COLD PACK/HOT PACK\"\n[3] ICICI Complete Health, PDF p.41, Section d.B, clause 14 (Claim Protector)\n    \"If a claim has been accepted under the “Inpatient Treatment” or “Daycare Procedure/Treaments” Cover, the items which are included in the List of Excluded items in clause on. f (ii) 29 ( Please refer List I- Items for which coverage is not available in the Policy) , which are non – payable, to the particular claim, will become payable.\"\n[4] ICICI Complete Health, PDF p.54-55, Section f, clause 28 (Non Payables)\n    \"6 | COLD PACK/HOT PACK\"\n[5] ICICI Complete Health, PDF p.54-55, Section f, clause 28 (Non Payables)\n    \"16 | CREPE BANDAGE\"\n[6] ICICI Complete Health, PDF p.54-55, Section f, clause 28 (Non Payables)\n    \"CREPE BANDAGE 17\"\n[7] ICICI Complete Health, PDF p.56-57, Section f, clause 28 (Non Payables)\n    \"COTTON BANDAGE 20\"",
+  "citations": [
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.41",
+    "clause": "Section d.B, clause 14 (Claim Protector)",
+    "quote": "If a claim has been accepted under the “Inpatient Treatment” or “Daycare Procedure/Treaments” Cover, the items which are included in the List of Excluded items in clause on. f (ii) 29 ( Please refer List I- Items for which coverage is not available in the Policy) , which are non – payable, to the particular claim, will become payable."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.54-55",
+    "clause": "Section f, clause 28 (Non Payables)",
+    "quote": "6 | COLD PACK/HOT PACK"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.41",
+    "clause": "Section d.B, clause 14 (Claim Protector)",
+    "quote": "If a claim has been accepted under the “Inpatient Treatment” or “Daycare Procedure/Treaments” Cover, the items which are included in the List of Excluded items in clause on. f (ii) 29 ( Please refer List I- Items for which coverage is not available in the Policy) , which are non – payable, to the particular claim, will become payable."
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.54-55",
+    "clause": "Section f, clause 28 (Non Payables)",
+    "quote": "6 | COLD PACK/HOT PACK"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.54-55",
+    "clause": "Section f, clause 28 (Non Payables)",
+    "quote": "16 | CREPE BANDAGE"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.54-55",
+    "clause": "Section f, clause 28 (Non Payables)",
+    "quote": "CREPE BANDAGE 17"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "page": "PDF p.56-57",
+    "clause": "Section f, clause 28 (Non Payables)",
+    "quote": "COTTON BANDAGE 20"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "Mummy was 63 when we bought Star Health Assure in January 2023, with 10 lakh cover. This year she got back pain from a bad disc and the doctor wants to give her a caudal epidural injection, Rs 55,000. How much will Star pay?",
+  "id": "N08",
+  "type": "several",
+  "expected_verdict": "covered with conditions",
+  "verdict": "covered with conditions",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 2,
+  "to_cite": 2,
+  "right": true,
+  "answer": "Covered with conditions. Star Health Assure will pay Rs 40,000 for the caudal epidural injection, after applying a 10% co-payment for an insured person aged 61 years and above at the time of entry.\n- in the policy's own words, \"2 | Lumbar and cervical medial branch block with RF ablation for lumbar and cervical facet joint arthritis: Caudal epidural injection for Discogenic pain | 65,000/-: 40,000/- | 75,000/-: 50,000/-\" [1]\n- A co-payment of 10% of each and every claim amount applies because the insured person was aged 61 years and above at the time of entry. [2]\n\nSources:\n[1] Star Health Assure, PDF p.19, Section B, clause 26 (Rehabilitation and Pain Management)\n    \"2 | Lumbar and cervical medial branch block with RF ablation for lumbar and cervical facet joint arthritis: Caudal epidural injection for Discogenic pain | 65,000/-: 40,000/- | 75,000/-: 50,000/-\"\n[2] Star Health Assure, PDF p.47, Section E (OTHER TERMS AND CLAUSES)\n    \"Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.19",
+    "clause": "Section B, clause 26 (Rehabilitation and Pain Management)",
+    "quote": "2 | Lumbar and cervical medial branch block with RF ablation for lumbar and cervical facet joint arthritis: Caudal epidural injection for Discogenic pain | 65,000/-: 40,000/- | 75,000/-: 50,000/-"
+   },
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.47",
+    "clause": "Section E (OTHER TERMS AND CLAUSES)",
+    "quote": "Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "I want to get the HPV vaccine for my 14 year old daughter so that she doesn't get cervical cancer later. Will Star Health Assure pay for it?",
+  "id": "N09",
+  "type": "single",
+  "expected_verdict": "not covered",
+  "verdict": "not covered",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "Not covered. Star Health Assure will not pay for the HPV vaccine because vaccinations are excluded by default, unless they are for post-bite treatment or therapeutic reasons.\n- Vaccinations are generally excluded from coverage, except for post-bite treatment and medical treatment for therapeutic reasons. [1]\n\nSources:\n[1] Star Health Assure, PDF p.32, Section C, Excl31 (Inoculation or Vaccination (except for post–)\n    \"Inoculation or Vaccination (except for post–bite treatment and for medical treatment for therapeutic reasons) - Code - Excl 31\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.32",
+    "clause": "Section C, Excl31 (Inoculation or Vaccination (except for post–)",
+    "quote": "Inoculation or Vaccination (except for post–bite treatment and for medical treatment for therapeutic reasons) - Code - Excl 31"
+   }
+  ]
+ },
+ {
+  "file": "eval/held_out_3.json",
+  "question": "I paid the hospital bill myself and want to claim it back from Star Health Assure. After discharge, how many days do I have to send them the papers?",
+  "id": "N10",
+  "type": "single",
+  "expected_verdict": "not a coverage question",
+  "verdict": "not a coverage question",
+  "too_generous": false,
+  "says_facts": true,
+  "says_false": false,
+  "cited": 1,
+  "to_cite": 1,
+  "right": true,
+  "answer": "You must file the claim for reimbursement of hospitalization within 15 days from the date of discharge from the hospital.\n- For reimbursement of hospitalization, day care, and pre-hospitalization expenses, the claim must be filed within 15 days from the date of discharge from the hospital. [1]\n\nSources:\n[1] Star Health Assure, PDF p.33-34, Section D, clause 2 (Claim Settlement)\n    \"Claim must be filed within 15 days from the date of discharge from the Hospital.\"",
+  "citations": [
+   {
+    "policy": "Star Health Assure",
+    "page": "PDF p.33-34",
+    "clause": "Section D, clause 2 (Claim Settlement)",
+    "quote": "Claim must be filed within 15 days from the date of discharge from the Hospital."
+   }
+  ]
+ }
+]

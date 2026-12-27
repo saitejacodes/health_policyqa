@@ -1,0 +1,61 @@
+"""new_locked_run.py agent|one. Ten new questions, once each. Refuses to run twice, or if the code or questions differ from what was locked.
+
+Every raw reply is saved. If a call fails, only that call is sent again. A wrong answer is never asked again.
+"""
+import datetime, hashlib, importlib.metadata as md, json, sys, time
+from dataclasses import asdict
+from pathlib import Path
+from dotenv import load_dotenv; load_dotenv('.env')
+sys.path.insert(0, str(Path(__file__).parent)); import shared_calls
+from policyqa import llm
+from policyqa.backends import get_backend, get_embeddings
+from policyqa.evaluate import score_answer
+from policyqa.graph import build_graph, run
+from policyqa.index import PolicyIndex
+way = sys.argv[1]; assert way in ('agent', 'one')
+OUT = Path('eval/results/held-out-3-2026-12-27'); DONE = OUT / f'answers-{way}.json'
+if DONE.exists(): sys.exit('ALREADY RUN: each question is asked once')
+def prints():
+    h = lambda ps: hashlib.sha256(b''.join(p.read_bytes() for p in ps)).hexdigest()[:12]
+    return {'code': h(sorted(Path('policyqa').glob('*.py'))), 'questions': h([Path('eval/held_out_3.json')]), 'policy text': h([Path('.policyqa/chunks.jsonl')])}
+FROZEN = {'code': 'ec40ffaf02f0', 'questions': Path('eval/held_out_3.sha256').read_text()[:12], 'policy text': 'bef9c8876967'}
+assert prints() == FROZEN, prints()
+Q = json.load(open('eval/held_out_3.json')); assert len(Q) == 10
+if shared_calls.sent() + 40 > shared_calls.LIMIT: sys.exit('NOT STARTED: not enough calls left')
+OUT.mkdir(parents=True, exist_ok=True); raw = open(OUT / f'raw_replies-{way}.jsonl', 'a'); where, notes, answers, used = {}, [], [], 0
+class Recorder:
+    """Passes the call through unchanged, and saves what came back."""
+    def __init__(self, chain): self.chain = chain
+    def invoke(self, messages):
+        global used
+        shared_calls.take(f'new unseen {way}', llm.LLMError); used += 1
+        row = {**where, 'request': used, 'at': datetime.datetime.now().isoformat(timespec='seconds'), 'prompt_sha': hashlib.sha256(json.dumps(messages).encode()).hexdigest()[:12]}
+        try: out = self.chain.invoke(messages)
+        except Exception as e:
+            row['failed'] = {'type': type(e).__name__, 'status': llm.read_refusal(e).status}; notes.append(row); raw.write(json.dumps(row) + '\n'); raw.flush(); raise
+        row['raw'] = out['raw'].model_dump(mode='json'); raw.write(json.dumps(row, ensure_ascii=False) + '\n'); raw.flush(); return out
+ix = PolicyIndex.load(Path('.policyqa'), get_embeddings())
+b = get_backend(cache_dir=OUT / 'replies' / way); assert b.llm.spec == 'google_genai:gemini-3.5-flash-lite'
+make = b.llm.model.with_structured_output
+class Model:
+    def with_structured_output(self, *a, **k): return Recorder(make(*a, **k))
+b.llm.model = Model(); g = build_graph(ix, b, one_search=way == 'one')
+for q in Q:
+    where.update(version=way, question=q['id'])
+    for attempt in range(6):
+        try: r = run(g, q['question'], q['policies']); break
+        except llm.LLMError as e:  # finished calls replay from this run's own saved replies, so only the failed one is sent again
+            print(way, q['id'], 'call failed, sending only that call again:', str(e)[:80], flush=True)
+            if 'daily' in str(e): raise
+            time.sleep(65)
+    else: sys.exit('STOPPED')
+    s = score_answer(q, r['final'], ix); b.llm.take_calls()
+    answers.append({'version': way, 'id': q['id'], 'question': q['question'], 'score': asdict(s), 'final': r['final'], 'trace': r['trace']})
+    print(way, q['id'], 'right' if s.right else 'WRONG', s.verdict or '(withheld)', '| expected', s.expected_verdict, '| facts', s.says_facts, '| clauses', s.cited, '/', s.to_cite, flush=True)
+assert prints() == FROZEN, 'something changed during the run'
+meta = {'model': b.llm.spec, 'settings': llm.SETTINGS, 'commit': None, 'fingerprints': FROZEN, 'requests': used, 'failed_requests': len(notes),
+        'finished': datetime.datetime.now().isoformat(timespec='seconds'), 'packages': {p: md.version(p) for p in ('langchain', 'langgraph', 'langchain-google-genai', 'pymupdf')}}
+text = json.dumps(answers, indent=1, ensure_ascii=False, default=str)
+import re; text = re.sub(r'"[^"]*/policies/(\w+\.pdf)"', r'"policies/\1"', text)  # no folder names from this computer
+DONE.write_text(text); (OUT / f'run-{way}.json').write_text(json.dumps(meta, indent=1)); print(json.dumps(meta))
+print(f"{sum(a['score']['right'] for a in answers)}/10")

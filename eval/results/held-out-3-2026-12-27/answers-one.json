@@ -1,0 +1,1308 @@
+[
+ {
+  "version": "one",
+  "id": "N01",
+  "question": "Mummy came home 75 days ago after her gall bladder operation and Bajaj paid that hospital bill. She is still on medicines for the same thing. Will our Bajaj My Health Care policy pay for the medicines we are buying now?",
+  "score": {
+   "id": "N01",
+   "type": "schedule",
+   "expected_verdict": "depends on your policy schedule",
+   "verdict": "",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 2,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "- The policy covers post-hospitalization medical expenses for a specific period immediately after discharge. [1]\n- The medical expenses must be incurred for the same illness for which the earlier hospitalization was required. [2]\n- The company must have accepted an inpatient care claim for the earlier hospitalization. [3]\n- Plan 1 provides post-hospitalization coverage for 30 or 60 days. [4]\n- Plan 2 provides post-hospitalization coverage for 60 or 90 days. [5]\n- Plan 3 provides post-hospitalization coverage for 60 or 90 days. [6]\nI couldn't confirm:\n- if no: my reading didn't match the policy text. Please read Table of Benefits (Inbuilt Benefits) on page 44 yourself\n\nSources:\n[1] Bajaj My Health Care, p.9, Section C, clause 3 (Post-Hospitalisation Medical Expense)\n    \"We will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately after the Insured beneficiary was discharged post Hospitalisation\"\n[2] Bajaj My Health Care, p.9, Section C, clause 3 (Post-Hospitalisation Medical Expense)\n    \"Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier Hospitalisation was required\"\n[3] Bajaj My Health Care, p.9, Section C, clause 3 (Post-Hospitalisation Medical Expense)\n    \"The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.\"\n[4] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 1: 30/60\"\n[5] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 2: 60/90\"\n[6] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 3: 60/90\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "",
+     "check": "",
+     "summary": "",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "The policy covers post-hospitalization medical expenses for a specific period immediately after discharge.",
+       "quote": "We will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately after the Insured beneficiary was discharged post Hospitalisation",
+       "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+       "page": "p.9",
+       "page_start": 9,
+       "page_end": 9,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Post-Hospitalisation Medical Expense (Please refer to Table of Benefits for plan wise options)\nWe will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option\nspecified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period\nimmediately after the Insured beneficiary was discharged post Hospitalisation provided that\na. Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier\nHospitalisation was required,\nb. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+       "chunk_id": "f6d5ca-84"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "The medical expenses must be incurred for the same illness for which the earlier hospitalization was required.",
+       "quote": "Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier Hospitalisation was required",
+       "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+       "page": "p.9",
+       "page_start": 9,
+       "page_end": 9,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Post-Hospitalisation Medical Expense (Please refer to Table of Benefits for plan wise options)\nWe will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option\nspecified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period\nimmediately after the Insured beneficiary was discharged post Hospitalisation provided that\na. Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier\nHospitalisation was required,\nb. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+       "chunk_id": "f6d5ca-84"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "The company must have accepted an inpatient care claim for the earlier hospitalization.",
+       "quote": "The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+       "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+       "page": "p.9",
+       "page_start": 9,
+       "page_end": 9,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Post-Hospitalisation Medical Expense (Please refer to Table of Benefits for plan wise options)\nWe will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option\nspecified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period\nimmediately after the Insured beneficiary was discharged post Hospitalisation provided that\na. Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier\nHospitalisation was required,\nb. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+       "chunk_id": "f6d5ca-84"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "Plan 1 provides post-hospitalization coverage for 30 or 60 days.",
+       "quote": "Plan 1: 30/60",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+       "chunk_id": "f6d5ca-249"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "Plan 2 provides post-hospitalization coverage for 60 or 90 days.",
+       "quote": "Plan 2: 60/90",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+       "chunk_id": "f6d5ca-249"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "Plan 3 provides post-hospitalization coverage for 60 or 90 days.",
+       "quote": "Plan 3: 60/90",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+       "chunk_id": "f6d5ca-249"
+      }
+     ],
+     "unresolved": [
+      "if no: my reading didn't match the policy text. Please read Table of Benefits (Inbuilt Benefits) on page 44 yourself"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "The policy covers post-hospitalization medical expenses for a specific period immediately after discharge.",
+     "quote": "We will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option specified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period immediately after the Insured beneficiary was discharged post Hospitalisation",
+     "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+     "page": "p.9",
+     "page_start": 9,
+     "page_end": 9,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Post-Hospitalisation Medical Expense (Please refer to Table of Benefits for plan wise options)\nWe will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option\nspecified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period\nimmediately after the Insured beneficiary was discharged post Hospitalisation provided that\na. Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier\nHospitalisation was required,\nb. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+     "chunk_id": "f6d5ca-84"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "The medical expenses must be incurred for the same illness for which the earlier hospitalization was required.",
+     "quote": "Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier Hospitalisation was required",
+     "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+     "page": "p.9",
+     "page_start": 9,
+     "page_end": 9,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Post-Hospitalisation Medical Expense (Please refer to Table of Benefits for plan wise options)\nWe will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option\nspecified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period\nimmediately after the Insured beneficiary was discharged post Hospitalisation provided that\na. Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier\nHospitalisation was required,\nb. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+     "chunk_id": "f6d5ca-84"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "The company must have accepted an inpatient care claim for the earlier hospitalization.",
+     "quote": "The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+     "clause": "Section C, clause 3 (Post-Hospitalisation Medical Expense)",
+     "page": "p.9",
+     "page_start": 9,
+     "page_end": 9,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Post-Hospitalisation Medical Expense (Please refer to Table of Benefits for plan wise options)\nWe will indemnify You against the Reasonable and Customary Medical Expenses incurred, as per the option\nspecified on the Policy Schedule, up to Inpatient Hospitalization Treatment Sum Insured, for a specific period\nimmediately after the Insured beneficiary was discharged post Hospitalisation provided that\na. Such Medical Expenses are incurred in respect of the same Illness/Injury for which the earlier\nHospitalisation was required,\nb. The Company has accepted an Inpatient Care claim under “In-patient Hospitalisation Treatment”.",
+     "chunk_id": "f6d5ca-84"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "Plan 1 provides post-hospitalization coverage for 30 or 60 days.",
+     "quote": "Plan 1: 30/60",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+     "chunk_id": "f6d5ca-249"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "Plan 2 provides post-hospitalization coverage for 60 or 90 days.",
+     "quote": "Plan 2: 60/90",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+     "chunk_id": "f6d5ca-249"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "Plan 3 provides post-hospitalization coverage for 60 or 90 days.",
+     "quote": "Plan 3: 60/90",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+     "chunk_id": "f6d5ca-249"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 4 followed from references",
+    "searches": [
+     "\"Mummy came home 75 days ago after her gall bladder operation and Bajaj paid that hospital bill. She is still on medicines for the same thing. Will our Bajaj My Health Care policy pay for the medicines we are buying now?\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment), p9 Section C, clause 3 (Post-Hospitalisation Medical Expense), p1 Section B, clause 3 (AYUSH Hospital), p29 Section E, clause 31 (Paying a Claim), p33 Annexure I (List of Day Care Procedures), p15 Section C, clause 15 (Family Visit), p8 Section C, clause 1 (In-patient Hospitalisation Treatment), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p24 Section E, clause 16 (Redressal Of Grievance), p10 Section C, clause 8 (Road Ambulance), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))"
+    ],
+    "followed": [
+     "Section C, clause 3 (Post-Hospitalisation Medical Expense) points to Table of Benefits (p44)",
+     "Section C, clause 3 (Post-Hospitalisation Medical Expense) points to Table of Benefits (p44)",
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)",
+     "Section E, clause 16 (Redressal Of Grievance) points to the start of this clause (p23)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 8 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "7 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "statement for 'f6d5ca-249' uses 3, which its quote does not contain. Quote the words with that number, or leave it to the claim that has it"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 8 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "8 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "7 claim(s) hold, 2 problem(s)",
+    "problems": [
+     "second reader: \"Covered with conditions. The post-hospitalization period is either 60 or 90 days depending on the plan, and costs must b\" is not what the quote says",
+     "reason: Claim 2 asks about Plan 1 while citing Plan 2 quote."
+    ]
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N02",
+  "question": "Dad was admitted for sleep apnoea and Bajaj paid the hospital bill. Now the doctor who treated him has written that he must use a CPAP machine at home, it costs Rs 42,000. Will Bajaj My Health Care pay for the machine?",
+  "score": {
+   "id": "N02",
+   "type": "several",
+   "expected_verdict": "covered with conditions",
+   "verdict": "covered with conditions",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 2,
+   "right": true
+  },
+  "final": {
+   "found": true,
+   "text": "Covered with conditions. Bajaj My Health Care will pay for the CPAP machine up to INR 10,000 per Policy Year because the claim for In-patient Hospitalisation Treatment was accepted, which waives the exclusion for external medical equipment used at home.\n- Exception (Section C, clause 12, p.14): The exclusion for external medical equipment is waived up to the covered limit provided the claim under In-patient Hospitalisation Treatment is accepted. [1]\n- Exception (Section C, clause 12, p.14): Exclusion 5 is deemed to be waived up to the limit covered here if this cover is part of the plan. [2]\n- External medical equipment used at home for sleep apnoea is excluded by default. [3]\n- The policy covers the cost of prescribed external medical aid. [4]\n- The cost of prescribed external medical aid is limited to INR 10,000 per Policy Year. [5]\n\nSources:\n[1] Bajaj My Health Care, p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"We will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids prescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted by Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\"\"\n[2] Bajaj My Health Care, p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"Note- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit covered here .\"\n[3] Bajaj My Health Care, p.19, Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis)\n    \"5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument used in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D) and Oxygen concentrator for Bronchial Asthmatic condition.\"\n[4] Bajaj My Health Care, p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\"\n[5] Bajaj My Health Care, p.14, Section C, clause 12 (Cost of Prescribed External Medical Aid)\n    \"max up to INR 10,000 per Policy Year.\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "covered with conditions",
+     "check": "",
+     "summary": "Bajaj My Health Care will pay for the CPAP machine up to INR 10,000 per Policy Year because the claim for In-patient Hospitalisation Treatment was accepted, which waives the exclusion for external medical equipment used at home.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The exclusion for external medical equipment is waived up to the covered limit provided the claim under In-patient Hospitalisation Treatment is accepted.",
+       "quote": "We will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids prescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted by Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\"",
+       "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+       "page": "p.14",
+       "page_start": 14,
+       "page_end": 14,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+       "chunk_id": "f6d5ca-111"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "Exclusion 5 is deemed to be waived up to the limit covered here if this cover is part of the plan.",
+       "quote": "Note- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit covered here .",
+       "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+       "page": "p.14",
+       "page_start": 14,
+       "page_end": 14,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+       "chunk_id": "f6d5ca-111"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exclusion",
+       "statement": "External medical equipment used at home for sleep apnoea is excluded by default.",
+       "quote": "5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument used in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D) and Oxygen concentrator for Bronchial Asthmatic condition.",
+       "clause": "Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument\nused in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D)\nand Oxygen concentrator for Bronchial Asthmatic condition.",
+       "chunk_id": "f6d5ca-153"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "The policy covers the cost of prescribed external medical aid.",
+       "quote": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)",
+       "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+       "page": "p.14",
+       "page_start": 14,
+       "page_end": 14,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+       "chunk_id": "f6d5ca-111"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "The cost of prescribed external medical aid is limited to INR 10,000 per Policy Year.",
+       "quote": "max up to INR 10,000 per Policy Year.",
+       "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+       "page": "p.14",
+       "page_start": 14,
+       "page_end": 14,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+       "chunk_id": "f6d5ca-111"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The exclusion for external medical equipment is waived up to the covered limit provided the claim under In-patient Hospitalisation Treatment is accepted.",
+     "quote": "We will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids prescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted by Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\"",
+     "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+     "page": "p.14",
+     "page_start": 14,
+     "page_end": 14,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+     "chunk_id": "f6d5ca-111"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "Exclusion 5 is deemed to be waived up to the limit covered here if this cover is part of the plan.",
+     "quote": "Note- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit covered here .",
+     "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+     "page": "p.14",
+     "page_start": 14,
+     "page_end": 14,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+     "chunk_id": "f6d5ca-111"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exclusion",
+     "statement": "External medical equipment used at home for sleep apnoea is excluded by default.",
+     "quote": "5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument used in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D) and Oxygen concentrator for Bronchial Asthmatic condition.",
+     "clause": "Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "5. External medical equipment of any kind used at home as post Hospitalisation care including cost of instrument\nused in the treatment of Sleep Apnoea Syndrome (C.P.A.P), Continuous Peritoneal Ambulatory Dialysis (C.P.A.D)\nand Oxygen concentrator for Bronchial Asthmatic condition.",
+     "chunk_id": "f6d5ca-153"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "The policy covers the cost of prescribed external medical aid.",
+     "quote": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)",
+     "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+     "page": "p.14",
+     "page_start": 14,
+     "page_end": 14,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+     "chunk_id": "f6d5ca-111"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "The cost of prescribed external medical aid is limited to INR 10,000 per Policy Year.",
+     "quote": "max up to INR 10,000 per Policy Year.",
+     "clause": "Section C, clause 12 (Cost of Prescribed External Medical Aid)",
+     "page": "p.14",
+     "page_start": 14,
+     "page_end": 14,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "12. Cost of Prescribed External Medical Aid (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you against the Reasonable and Customary Expenses incurred for External Medical Aids\nprescribed by a treating Medical Practitioner for the specific illness or injury against which the claim is accepted\nby Us provided that We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\",\nmax up to INR 10,000 per Policy Year.\nNote- If this Cover is part of your plan, then Exclusion D. Specific Exclusion 5 is deemed to be waived upto the limit\ncovered here .",
+     "chunk_id": "f6d5ca-111"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 3 followed from references",
+    "searches": [
+     "\"Dad was admitted for sleep apnoea and Bajaj paid the hospital bill. Now the doctor who treated him has written that he must use a CPAP machine at home, it costs Rs 42,000. Will Bajaj My Health Care pay for the machine?\" in Bajaj My Health Care: p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p19 Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p41 Annexure II, p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p10 Section C, clause 8 (Road Ambulance), p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p8 Section C, clause 1 (In-patient Hospitalisation Treatment), p14 Section C, clause 12 (Cost of Prescribed External Medical Aid), p8 Section C, clause 1 (In-patient Hospitalisation Treatment), p2 Section B, clause 15 (Domiciliary Hospitalization)"
+    ],
+    "followed": [
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)",
+     "Section C, clause 8 (Road Ambulance) points to Table of Benefits (p44)",
+     "Section C, clause 8 (Road Ambulance) points to Table of Benefits (p44)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 6 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "5 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "statement for 'f6d5ca-111' uses 10000, which its quote does not contain. Quote the words with that number, or leave it to the claim that has it"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 5 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "5 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "5 claim(s) hold",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N03",
+  "question": "I have a 5 lakh Bajaj My Health Care policy that started on 5 January 2026, so no bonus yet. I was in ICU for pneumonia and the full 5 lakh got used up. I came home on 3 June, but on 12 June I was admitted again, this time for typhoid. Will they pay for the second stay?",
+  "score": {
+   "id": "N03",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "covered with conditions",
+   "too_generous": true,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 1,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Covered with conditions. They will pay for the second stay only if your plan has an unlimited sum insured reinstatement for amounts above 3 lakhs, because the 5 lakh sum insured was already fully used up by the first stay.\n- Sum Insured Reinstatement provides once for 3 lakhs SI and unlimited for above 3 lakhs. [1]\n\nSources:\n[1] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Sum Insured Reinstatement (for same illness) | Plan 1: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 2: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 3: Once for 3 lakhs SI Unlimited for above 3 lakhs\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "covered with conditions",
+     "check": "",
+     "summary": "They will pay for the second stay only if your plan has an unlimited sum insured reinstatement for amounts above 3 lakhs, because the 5 lakh sum insured was already fully used up by the first stay.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "Sum Insured Reinstatement provides once for 3 lakhs SI and unlimited for above 3 lakhs.",
+       "quote": "Sum Insured Reinstatement (for same illness) | Plan 1: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 2: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 3: Once for 3 lakhs SI Unlimited for above 3 lakhs",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Cumulative Bonus for claim free year | Plan 1: 10% per annum max 100% | Plan 2: 25% pa CB max 100% | Plan 3: 50% every claim free year max up to 100%\nOut-Patient Treatment (OPD) Expenses | Plan 1: Insta Teleconsultation | Plan 2: 2x OPD Wallet (Insta Tele- consultation, In clinic doctor consultation (Cashless, no co-pay), Lab/Radio (Cashless, no copy), Annual Preventive HC | Plan 3: 2x OPD Wallet (Insta Tele- consult, In clinic doc consult (cashless, no co-pay), Lab/Radio (cashless, no co- pay), Annual Preventive HC)\nCost of prescribe medical aid | Plan 1: Up to 10,000 | Plan 2: Up to 10,000 | Plan 3: Up to 10,000\nSum Insured Reinstatement (for same illness) | Plan 1: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 2: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 3: Once for 3 lakhs SI Unlimited for above 3 lakhs",
+       "chunk_id": "f6d5ca-250"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "Sum Insured Reinstatement provides once for 3 lakhs SI and unlimited for above 3 lakhs.",
+     "quote": "Sum Insured Reinstatement (for same illness) | Plan 1: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 2: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 3: Once for 3 lakhs SI Unlimited for above 3 lakhs",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Cumulative Bonus for claim free year | Plan 1: 10% per annum max 100% | Plan 2: 25% pa CB max 100% | Plan 3: 50% every claim free year max up to 100%\nOut-Patient Treatment (OPD) Expenses | Plan 1: Insta Teleconsultation | Plan 2: 2x OPD Wallet (Insta Tele- consultation, In clinic doctor consultation (Cashless, no co-pay), Lab/Radio (Cashless, no copy), Annual Preventive HC | Plan 3: 2x OPD Wallet (Insta Tele- consult, In clinic doc consult (cashless, no co-pay), Lab/Radio (cashless, no co- pay), Annual Preventive HC)\nCost of prescribe medical aid | Plan 1: Up to 10,000 | Plan 2: Up to 10,000 | Plan 3: Up to 10,000\nSum Insured Reinstatement (for same illness) | Plan 1: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 2: Once for 3 lakhs SI Unlimited for above 3 lakhs | Plan 3: Once for 3 lakhs SI Unlimited for above 3 lakhs",
+     "chunk_id": "f6d5ca-250"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 6 followed from references",
+    "searches": [
+     "\"I have a 5 lakh Bajaj My Health Care policy that started on 5 January 2026, so no bonus yet. I was in ICU for pneumonia and the full 5 lakh got used up. I came home on 3 June, but on 12 June I was admitted again, this time for typhoid. Will they pay for the second stay?\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p15 Section C, clause 16 (Renewal Premium Waiver Benefit), p44 Table of Benefits (Inbuilt Benefits), p16 Section C, clause 20 (Super Cumulative Bonus), p19 Section D, clause 5 (External medical equipment of any kind used at home as post Hospitalis), p16 Section C, clause 19 (Major Illness and Accident Multiplier (Indemnity)), p12 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p44 Table of Benefits (Inbuilt Benefits), p21 Section E, clause 7 (Cancellation), p9 Section C, clause 2 (Pre-Hospitalisation Medical Expense), p26 Section E, clause 28 (Discount), p20 Section E, clause 3 (Premium Payment in Installments)"
+    ],
+    "followed": [
+     "Section C, clause 16 (Renewal Premium Waiver Benefit) points to Table of Benefits (p44)",
+     "Section C, clause 20 (Super Cumulative Bonus) points to the start of this clause (p16)",
+     "Section C, clause 10 (Out-patient Treatment Expenses (OPD)) points to the start of this clause (p11)",
+     "Section C, clause 10 (Out-patient Treatment Expenses (OPD)) points to Excl01 (p17)",
+     "Section E, clause 28 (Discount) points to the start of this clause (p26)",
+     "Section E, clause 3 (Premium Payment in Installments) points to the start of this clause (p20)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 1 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "1 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "the verdict for Bajaj My Health Care is that it depends. If a fact the customer hasn't given decides whether it is paid, put what to check and both outcomes in depends_on. If only the amount differs, or the question already gives the facts, the verdict is \"covered with conditions\""
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 1 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "1 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "1 claim(s) hold",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N04",
+  "question": "I am paying the premium for my parents' Bajaj My Health Care policy. Can I show it to save income tax?",
+  "score": {
+   "id": "N04",
+   "type": "no answer",
+   "expected_verdict": "not found",
+   "verdict": "not found",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 0,
+   "right": true
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not found",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": []
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "Bajaj My Health Care"
+   ]
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 7 followed from references",
+    "searches": [
+     "\"I am paying the premium for my parents' Bajaj My Health Care policy. Can I show it to save income tax?\" in Bajaj My Health Care: p21 Section E, clause 6 (Renewal of Policy), p7 Section B, clause 9 (Family or Family Members), p15 Section C, clause 16 (Renewal Premium Waiver Benefit), p22 Section E, clause 7 (Cancellation), p20 Section E, clause 3 (Premium Payment in Installments), p20 Section E, clause 3 (Premium Payment in Installments), p1 unnumbered text, p29 Section E, clause 31 (Paying a Claim), p27 Section E, clause 29 (Deductions in case of cancellation/return of Policy), p40 Annexure II, p10 Section C, clause 9 (Maternity Package Expenses), p44 Table of Benefits (Inbuilt Benefits)"
+    ],
+    "followed": [
+     "Section E, clause 6 (Renewal of Policy) points to the start of this clause (p21)",
+     "Section C, clause 16 (Renewal Premium Waiver Benefit) points to Table of Benefits (p44)",
+     "Section C, clause 16 (Renewal Premium Waiver Benefit) points to Table of Benefits (p44)",
+     "Section E, clause 7 (Cancellation) points to the start of this clause (p21)",
+     "Section E, clause 29 (Deductions in case of cancellation/return of Policy) points to clause 17 (p3)",
+     "Section E, clause 29 (Deductions in case of cancellation/return of Policy) points to clause 17 (p7)",
+     "Section C, clause 9 (Maternity Package Expenses) points to the start of this clause (p10)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 0 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "nothing to read"
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N05",
+  "question": "My brother's liver is badly damaged because of years of drinking and he has to be admitted. He has had ICICI Complete Health for 4 years. Will they pay the hospital bill?",
+  "score": {
+   "id": "N05",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "not found",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 1,
+   "right": false
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+   "policies": [
+    {
+     "policy": "ICICI Complete Health",
+     "verdict": "not found",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": []
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "ICICI Complete Health"
+   ]
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 8 followed from references",
+    "searches": [
+     "\"My brother's liver is badly damaged because of years of drinking and he has to be admitted. He has had ICICI Complete Health for 4 years. Will they pay the hospital bill?\" in ICICI Complete Health: p31 Section d.B, clause 5 (Critical Illness), p27 Section d.A, clause 15 (Preventive Health Check-up), p18 Section d.A, clause 11 (Domiciliary Hospitalization), p27 Section d.A, clause 16 (Tele Consultation(s)), p14 Section d.A, clause 2 (Day Care Procedures/Treatment), p59 Claims Procedure, p28 Section d.B, clause 1 (Hospital Daily Cash), p45 Section e.i, Excl11 (Excluded Providers), p48 Section f, clause 7 (Cancellation), p16 Section d.A, clause 8 (Domestic Road Ambulance), p17 Section d.A, clause 10 (Donor Expenses), p17 Section d.A, clause 9 (Air Ambulance Cover)"
+    ],
+    "followed": [
+     "Section d.B, clause 5 (Critical Illness) points to the start of this clause (p29)",
+     "Section d.A, clause 15 (Preventive Health Check-up) points to the start of this clause (p26)",
+     "Section d.A, clause 16 (Tele Consultation(s)) points to the start of this clause (p27)",
+     "Section d.A, clause 2 (Day Care Procedures/Treatment) points to the start of this clause (p14)",
+     "Section d.A, clause 8 (Domestic Road Ambulance) points to the start of this clause (p16)",
+     "Section d.A, clause 10 (Donor Expenses) points to Policy Schedule (p3)",
+     "Section d.A, clause 10 (Donor Expenses) points to Policy Schedule (p3)",
+     "Section d.A, clause 9 (Air Ambulance Cover) points to the start of this clause (p17)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 0 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "nothing to read"
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N06",
+  "question": "I took ICICI Complete Health on 1 August 2026 with the critical illness option. It is my first ever health insurance and I never had any heart problem before. On 20 October I got a heart attack and was admitted. Will they pay the hospital bill and the critical illness money?",
+  "score": {
+   "id": "N06",
+   "type": "several",
+   "expected_verdict": "not covered",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 2,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. They will not pay the hospital bill or the critical illness money because cardiac conditions within 90 days from the first policy commencement date are excluded.\n- Exception (Section e.i, clause 3, p.43-44): in the policy's own words, \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\" [1]\n- Expenses related to cardiac conditions within 90 days from the first policy commencement date are excluded. [2]\n\nSources:\n[1] ICICI Complete Health, p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\"\n[2] ICICI Complete Health, p.43-44, Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)\n    \"Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting i. Hypertension ii. Diabetes iii. Cardiac Conditions\"",
+   "policies": [
+    {
+     "policy": "ICICI Complete Health",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "They will not pay the hospital bill or the critical illness money because cardiac conditions within 90 days from the first policy commencement date are excluded.",
+     "citations": [
+      {
+       "policy": "ICICI Complete Health",
+       "kind": "exception",
+       "statement": "in the policy's own words, \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\"",
+       "quote": "Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.",
+       "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+       "page": "p.43-44",
+       "page_start": 43,
+       "page_end": 44,
+       "source": "policies/icici.pdf",
+       "clause_text": "3. Expenses related to the treatment of the below mentioned illness within 90 days from\nthe first policy commencement date shall be excluded unless they are pre-existing and\ndisclosed at the time of underwriting\ni. Hypertension\nii. Diabetes\niii. Cardiac Conditions\na) This exclusion shall not, however, apply if the Insured Person has continuous\ncoverage for more than twelve months.\nb) The within referred waiting period is made applicable to the enhanced Sum Insured\nin the event of granting higher sum insured subsequently.",
+       "chunk_id": "92856b-172"
+      },
+      {
+       "policy": "ICICI Complete Health",
+       "kind": "waiting period",
+       "statement": "Expenses related to cardiac conditions within 90 days from the first policy commencement date are excluded.",
+       "quote": "Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting i. Hypertension ii. Diabetes iii. Cardiac Conditions",
+       "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+       "page": "p.43-44",
+       "page_start": 43,
+       "page_end": 44,
+       "source": "policies/icici.pdf",
+       "clause_text": "3. Expenses related to the treatment of the below mentioned illness within 90 days from\nthe first policy commencement date shall be excluded unless they are pre-existing and\ndisclosed at the time of underwriting\ni. Hypertension\nii. Diabetes\niii. Cardiac Conditions\na) This exclusion shall not, however, apply if the Insured Person has continuous\ncoverage for more than twelve months.\nb) The within referred waiting period is made applicable to the enhanced Sum Insured\nin the event of granting higher sum insured subsequently.",
+       "chunk_id": "92856b-172"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "ICICI Complete Health",
+     "kind": "exception",
+     "statement": "in the policy's own words, \"Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.\"",
+     "quote": "Cardiac Conditions a) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months.",
+     "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+     "page": "p.43-44",
+     "page_start": 43,
+     "page_end": 44,
+     "source": "policies/icici.pdf",
+     "clause_text": "3. Expenses related to the treatment of the below mentioned illness within 90 days from\nthe first policy commencement date shall be excluded unless they are pre-existing and\ndisclosed at the time of underwriting\ni. Hypertension\nii. Diabetes\niii. Cardiac Conditions\na) This exclusion shall not, however, apply if the Insured Person has continuous\ncoverage for more than twelve months.\nb) The within referred waiting period is made applicable to the enhanced Sum Insured\nin the event of granting higher sum insured subsequently.",
+     "chunk_id": "92856b-172"
+    },
+    {
+     "policy": "ICICI Complete Health",
+     "kind": "waiting period",
+     "statement": "Expenses related to cardiac conditions within 90 days from the first policy commencement date are excluded.",
+     "quote": "Expenses related to the treatment of the below mentioned illness within 90 days from the first policy commencement date shall be excluded unless they are pre-existing and disclosed at the time of underwriting i. Hypertension ii. Diabetes iii. Cardiac Conditions",
+     "clause": "Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi)",
+     "page": "p.43-44",
+     "page_start": 43,
+     "page_end": 44,
+     "source": "policies/icici.pdf",
+     "clause_text": "3. Expenses related to the treatment of the below mentioned illness within 90 days from\nthe first policy commencement date shall be excluded unless they are pre-existing and\ndisclosed at the time of underwriting\ni. Hypertension\nii. Diabetes\niii. Cardiac Conditions\na) This exclusion shall not, however, apply if the Insured Person has continuous\ncoverage for more than twelve months.\nb) The within referred waiting period is made applicable to the enhanced Sum Insured\nin the event of granting higher sum insured subsequently.",
+     "chunk_id": "92856b-172"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 3 followed from references",
+    "searches": [
+     "\"I took ICICI Complete Health on 1 August 2026 with the critical illness option. It is my first ever health insurance and I never had any heart problem before. On 20 October I got a heart attack and was admitted. Will they pay the hospital bill and the critical illness money?\" in ICICI Complete Health: p29 Section d.B, clause 5 (Critical Illness), p30 Section d.B, clause 5 (Critical Illness), p32 Section d.B, clause 5 (Critical Illness), p31 Section d.B, clause 5 (Critical Illness), p1 unnumbered text, p23 Section d.A, clause 13 (Wellness Program), p30 Section d.B, clause 5 (Critical Illness), p43 Section e.i, clause 3 (Expenses related to the treatment of the below mentioned illness withi), p30 Section d.B, clause 5 (Critical Illness), p30 Section d.B, clause 5 (Critical Illness), p59 Claims Procedure, p31 Section d.B, clause 5 (Critical Illness)"
+    ],
+    "followed": [
+     "Section d.B, clause 5 (Critical Illness) points to Policy Schedule (p3)",
+     "Section d.B, clause 5 (Critical Illness) points to Policy Schedule (p3)",
+     "Section d.A, clause 13 (Wellness Program) points to the start of this clause (p19)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 1 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "1 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "1 claim(s) hold",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N07",
+  "question": "Dad was in hospital for 5 days and ICICI passed the claim, but they left out Rs 3,200 for crepe bandages and cold packs. Can we get this money also from our ICICI Complete Health policy?",
+  "score": {
+   "id": "N07",
+   "type": "schedule",
+   "expected_verdict": "depends on your policy schedule",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 2,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. No, you cannot get this money from your policy because cold packs and crepe bandages are listed as non-payable items for which coverage is not available.\n- Cold packs are listed under items for which coverage is not available in the policy. [1]\n- Crepe bandages are listed under items for which coverage is not available in the policy. [2]\n- Also see (Section f, clause 28, p.54-55): in the policy's own words, \"CREPE BANDAGE 17\" [3]\n- Also see (Section f, clause 28, p.56-57): in the policy's own words, \"COTTON BANDAGE 20\" [4]\n\nSources:\n[1] ICICI Complete Health, p.54-55, Section f, clause 28 (Non Payables)\n    \"6 | COLD PACK/HOT PACK\"\n[2] ICICI Complete Health, p.54-55, Section f, clause 28 (Non Payables)\n    \"16 | CREPE BANDAGE\"\n[3] ICICI Complete Health, p.54-55, Section f, clause 28 (Non Payables)\n    \"CREPE BANDAGE 17\"\n[4] ICICI Complete Health, p.56-57, Section f, clause 28 (Non Payables)\n    \"COTTON BANDAGE 20\"",
+   "policies": [
+    {
+     "policy": "ICICI Complete Health",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "No, you cannot get this money from your policy because cold packs and crepe bandages are listed as non-payable items for which coverage is not available.",
+     "citations": [
+      {
+       "policy": "ICICI Complete Health",
+       "kind": "exclusion",
+       "statement": "Cold packs are listed under items for which coverage is not available in the policy.",
+       "quote": "6 | COLD PACK/HOT PACK",
+       "clause": "Section f, clause 28 (Non Payables)",
+       "page": "p.54-55",
+       "page_start": 54,
+       "page_end": 55,
+       "source": "policies/icici.pdf",
+       "clause_text": "28. Non Payables\nBelow are the non-payable items applicable in the policy. The list may be updated as per the\ndirection of Authority, for updated list please visit Our website: www.iciciclombard.com\nList I- Items for which coverage is not available in the Policy\nList of Non Payable Items\nSr. No | Items\n1 | BABY FOOD\n2 | BABY UTILITIES CHARGES\n3 | BEAUTY SERVICES\n4 | BELTS/ BRACES\n5 | BUDS\n6 | COLD PACK/HOT PACK\n7 | CARRY BAGS\n8 | EMAIL / INTERNET CHARGES\n9 | FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY HOSPITAL)\n10 | LEGGINGS\n11 | LAUNDRY CHARGES\n12 | MINERAL WATER\n13 | SANITARY PAD\n14 | TELEPHONE CHARGES\n15 | GUEST SERVICES\n16 | CREPE BANDAGE\n17 | DIAPER OF ANY TYPE\n18 | EYELET COLLAR\n19 | SLINGS\n20 | BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\n21 | SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED\n22 | Television Charges\n23 | SURCHARGES\n24 | ATTENDANT CHARGES\n25 | EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS PART OF BED\n26 | BIRTH CERTIFICATE",
+       "chunk_id": "92856b-225"
+      },
+      {
+       "policy": "ICICI Complete Health",
+       "kind": "exclusion",
+       "statement": "Crepe bandages are listed under items for which coverage is not available in the policy.",
+       "quote": "16 | CREPE BANDAGE",
+       "clause": "Section f, clause 28 (Non Payables)",
+       "page": "p.54-55",
+       "page_start": 54,
+       "page_end": 55,
+       "source": "policies/icici.pdf",
+       "clause_text": "28. Non Payables\nBelow are the non-payable items applicable in the policy. The list may be updated as per the\ndirection of Authority, for updated list please visit Our website: www.iciciclombard.com\nList I- Items for which coverage is not available in the Policy\nList of Non Payable Items\nSr. No | Items\n1 | BABY FOOD\n2 | BABY UTILITIES CHARGES\n3 | BEAUTY SERVICES\n4 | BELTS/ BRACES\n5 | BUDS\n6 | COLD PACK/HOT PACK\n7 | CARRY BAGS\n8 | EMAIL / INTERNET CHARGES\n9 | FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY HOSPITAL)\n10 | LEGGINGS\n11 | LAUNDRY CHARGES\n12 | MINERAL WATER\n13 | SANITARY PAD\n14 | TELEPHONE CHARGES\n15 | GUEST SERVICES\n16 | CREPE BANDAGE\n17 | DIAPER OF ANY TYPE\n18 | EYELET COLLAR\n19 | SLINGS\n20 | BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\n21 | SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED\n22 | Television Charges\n23 | SURCHARGES\n24 | ATTENDANT CHARGES\n25 | EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS PART OF BED\n26 | BIRTH CERTIFICATE",
+       "chunk_id": "92856b-225"
+      },
+      {
+       "policy": "ICICI Complete Health",
+       "kind": "linked",
+       "statement": "in the policy's own words, \"CREPE BANDAGE 17\"",
+       "quote": "CREPE BANDAGE 17",
+       "clause": "Section f, clause 28 (Non Payables)",
+       "page": "p.54-55",
+       "page_start": 54,
+       "page_end": 55,
+       "source": "policies/icici.pdf",
+       "clause_text": "28. Non Payables\nBelow are the non-payable items applicable in the policy. The list may be updated as per the\ndirection of Authority, for updated list please visit Our website: www.iciciclombard.com\nList I- Items for which coverage is not available in the Policy\nList of Non Payable Items\nSr. No | Items\n1 | BABY FOOD\n2 | BABY UTILITIES CHARGES\n3 | BEAUTY SERVICES\n4 | BELTS/ BRACES\n5 | BUDS\n6 | COLD PACK/HOT PACK\n7 | CARRY BAGS\n8 | EMAIL / INTERNET CHARGES\n9 | FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY HOSPITAL)\n10 | LEGGINGS\n11 | LAUNDRY CHARGES\n12 | MINERAL WATER\n13 | SANITARY PAD\n14 | TELEPHONE CHARGES\n15 | GUEST SERVICES\n16 | CREPE BANDAGE\n17 | DIAPER OF ANY TYPE\n18 | EYELET COLLAR\n19 | SLINGS\n20 | BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\n21 | SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED\n22 | Television Charges\n23 | SURCHARGES\n24 | ATTENDANT CHARGES\n25 | EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS PART OF BED\n26 | BIRTH CERTIFICATE",
+       "chunk_id": "92856b-225"
+      },
+      {
+       "policy": "ICICI Complete Health",
+       "kind": "linked",
+       "statement": "in the policy's own words, \"COTTON BANDAGE 20\"",
+       "quote": "COTTON BANDAGE 20",
+       "clause": "Section f, clause 28 (Non Payables)",
+       "page": "p.56-57",
+       "page_start": 56,
+       "page_end": 57,
+       "source": "policies/icici.pdf",
+       "clause_text": "6 | PATIENT IDENTIFICATION BAND / NAME TAG\n7 | PULSEOXYMETER CHARGES\n1\n4\n7\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\nList III — Items that are to be subsumed into Procedure Charges\nSI No. | Item\n1 | HAIR REMOVAL CREAM\n2 | DISPOSABLES RAZORS CHARGES (for site preparations)\n3 | EYE PAD\n4 | EYE SHEILD\n5 | CAMERA COVER\n6 | DVD, CD CHARGES\n7 | GAUSE SOFT\n8 | GAUZE\n9 | WARD AND THEATRE BOOKING CHARGES\n10 | ARTHROSCOPY AND ENDOSCOPY INSTRUMENTS\n11 | MICROSCOPE COVER\n12 | SURGICAL BLADES, HARMONICSCALPEL,SHAVER\n13 | SURGICAL DRILL\n14 | EYE KIT\n15 | EYE DRAPE\n16 | X-RAY FILM\n17 | BOYLES APPARATUS CHARGES\n18 | COTTON\n19 | COTTON BANDAGE\n20 | SURGICAL TAPE\n21 | APRON\n22 | TORNIQUET\n23 | ORTHOBUNDLE, GYNAEC BUNDLE\nNo.\nList IV — Items that are to be subsumed into costs of treatment\nSI o. | Item\n1 | ADMISSION/REGISTRATION CHARGES\n2 | HOSPITALISATION FOR EVALUATION/ DIAGNOSTIC PURPOSE\n3 | URINE CONTAINER\n4 | BLOOD RESERVATION CHARGES AND ANTE NATAL BOOKING CHARGES\n5 | BIPAP MACHINE",
+       "chunk_id": "92856b-228"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "ICICI Complete Health",
+     "kind": "exclusion",
+     "statement": "Cold packs are listed under items for which coverage is not available in the policy.",
+     "quote": "6 | COLD PACK/HOT PACK",
+     "clause": "Section f, clause 28 (Non Payables)",
+     "page": "p.54-55",
+     "page_start": 54,
+     "page_end": 55,
+     "source": "policies/icici.pdf",
+     "clause_text": "28. Non Payables\nBelow are the non-payable items applicable in the policy. The list may be updated as per the\ndirection of Authority, for updated list please visit Our website: www.iciciclombard.com\nList I- Items for which coverage is not available in the Policy\nList of Non Payable Items\nSr. No | Items\n1 | BABY FOOD\n2 | BABY UTILITIES CHARGES\n3 | BEAUTY SERVICES\n4 | BELTS/ BRACES\n5 | BUDS\n6 | COLD PACK/HOT PACK\n7 | CARRY BAGS\n8 | EMAIL / INTERNET CHARGES\n9 | FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY HOSPITAL)\n10 | LEGGINGS\n11 | LAUNDRY CHARGES\n12 | MINERAL WATER\n13 | SANITARY PAD\n14 | TELEPHONE CHARGES\n15 | GUEST SERVICES\n16 | CREPE BANDAGE\n17 | DIAPER OF ANY TYPE\n18 | EYELET COLLAR\n19 | SLINGS\n20 | BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\n21 | SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED\n22 | Television Charges\n23 | SURCHARGES\n24 | ATTENDANT CHARGES\n25 | EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS PART OF BED\n26 | BIRTH CERTIFICATE",
+     "chunk_id": "92856b-225"
+    },
+    {
+     "policy": "ICICI Complete Health",
+     "kind": "exclusion",
+     "statement": "Crepe bandages are listed under items for which coverage is not available in the policy.",
+     "quote": "16 | CREPE BANDAGE",
+     "clause": "Section f, clause 28 (Non Payables)",
+     "page": "p.54-55",
+     "page_start": 54,
+     "page_end": 55,
+     "source": "policies/icici.pdf",
+     "clause_text": "28. Non Payables\nBelow are the non-payable items applicable in the policy. The list may be updated as per the\ndirection of Authority, for updated list please visit Our website: www.iciciclombard.com\nList I- Items for which coverage is not available in the Policy\nList of Non Payable Items\nSr. No | Items\n1 | BABY FOOD\n2 | BABY UTILITIES CHARGES\n3 | BEAUTY SERVICES\n4 | BELTS/ BRACES\n5 | BUDS\n6 | COLD PACK/HOT PACK\n7 | CARRY BAGS\n8 | EMAIL / INTERNET CHARGES\n9 | FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY HOSPITAL)\n10 | LEGGINGS\n11 | LAUNDRY CHARGES\n12 | MINERAL WATER\n13 | SANITARY PAD\n14 | TELEPHONE CHARGES\n15 | GUEST SERVICES\n16 | CREPE BANDAGE\n17 | DIAPER OF ANY TYPE\n18 | EYELET COLLAR\n19 | SLINGS\n20 | BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\n21 | SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED\n22 | Television Charges\n23 | SURCHARGES\n24 | ATTENDANT CHARGES\n25 | EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS PART OF BED\n26 | BIRTH CERTIFICATE",
+     "chunk_id": "92856b-225"
+    },
+    {
+     "policy": "ICICI Complete Health",
+     "kind": "linked",
+     "statement": "in the policy's own words, \"CREPE BANDAGE 17\"",
+     "quote": "CREPE BANDAGE 17",
+     "clause": "Section f, clause 28 (Non Payables)",
+     "page": "p.54-55",
+     "page_start": 54,
+     "page_end": 55,
+     "source": "policies/icici.pdf",
+     "clause_text": "28. Non Payables\nBelow are the non-payable items applicable in the policy. The list may be updated as per the\ndirection of Authority, for updated list please visit Our website: www.iciciclombard.com\nList I- Items for which coverage is not available in the Policy\nList of Non Payable Items\nSr. No | Items\n1 | BABY FOOD\n2 | BABY UTILITIES CHARGES\n3 | BEAUTY SERVICES\n4 | BELTS/ BRACES\n5 | BUDS\n6 | COLD PACK/HOT PACK\n7 | CARRY BAGS\n8 | EMAIL / INTERNET CHARGES\n9 | FOOD CHARGES (OTHER THAN PATIENT's DIET PROVIDED BY HOSPITAL)\n10 | LEGGINGS\n11 | LAUNDRY CHARGES\n12 | MINERAL WATER\n13 | SANITARY PAD\n14 | TELEPHONE CHARGES\n15 | GUEST SERVICES\n16 | CREPE BANDAGE\n17 | DIAPER OF ANY TYPE\n18 | EYELET COLLAR\n19 | SLINGS\n20 | BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\n21 | SERVICE CHARGES WHERE NURSING CHARGE ALSO CHARGED\n22 | Television Charges\n23 | SURCHARGES\n24 | ATTENDANT CHARGES\n25 | EXTRA DIET OF PATIENT (OTHER THAN THAT WHICH FORMS PART OF BED\n26 | BIRTH CERTIFICATE",
+     "chunk_id": "92856b-225"
+    },
+    {
+     "policy": "ICICI Complete Health",
+     "kind": "linked",
+     "statement": "in the policy's own words, \"COTTON BANDAGE 20\"",
+     "quote": "COTTON BANDAGE 20",
+     "clause": "Section f, clause 28 (Non Payables)",
+     "page": "p.56-57",
+     "page_start": 56,
+     "page_end": 57,
+     "source": "policies/icici.pdf",
+     "clause_text": "6 | PATIENT IDENTIFICATION BAND / NAME TAG\n7 | PULSEOXYMETER CHARGES\n1\n4\n7\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\nList III — Items that are to be subsumed into Procedure Charges\nSI No. | Item\n1 | HAIR REMOVAL CREAM\n2 | DISPOSABLES RAZORS CHARGES (for site preparations)\n3 | EYE PAD\n4 | EYE SHEILD\n5 | CAMERA COVER\n6 | DVD, CD CHARGES\n7 | GAUSE SOFT\n8 | GAUZE\n9 | WARD AND THEATRE BOOKING CHARGES\n10 | ARTHROSCOPY AND ENDOSCOPY INSTRUMENTS\n11 | MICROSCOPE COVER\n12 | SURGICAL BLADES, HARMONICSCALPEL,SHAVER\n13 | SURGICAL DRILL\n14 | EYE KIT\n15 | EYE DRAPE\n16 | X-RAY FILM\n17 | BOYLES APPARATUS CHARGES\n18 | COTTON\n19 | COTTON BANDAGE\n20 | SURGICAL TAPE\n21 | APRON\n22 | TORNIQUET\n23 | ORTHOBUNDLE, GYNAEC BUNDLE\nNo.\nList IV — Items that are to be subsumed into costs of treatment\nSI o. | Item\n1 | ADMISSION/REGISTRATION CHARGES\n2 | HOSPITALISATION FOR EVALUATION/ DIAGNOSTIC PURPOSE\n3 | URINE CONTAINER\n4 | BLOOD RESERVATION CHARGES AND ANTE NATAL BOOKING CHARGES\n5 | BIPAP MACHINE",
+     "chunk_id": "92856b-228"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 2 followed from references",
+    "searches": [
+     "\"Dad was in hospital for 5 days and ICICI passed the claim, but they left out Rs 3,200 for crepe bandages and cold packs. Can we get this money also from our ICICI Complete Health policy?\" in ICICI Complete Health: p54 Section f, clause 28 (Non Payables), p61 Annexure A, p55 Section f, clause 28 (Non Payables), p62 Annexure A, p3 Section a (Policy Schedule), p62 Annexure A, p41 Section d.B, clause 15 (Worldwide Cover), p17 Section d.A, clause 8 (Domestic Road Ambulance), p32 Section d.B, clause 5 (Critical Illness), p63 Annexure A, p40 Section d.B, clause 12 (Super Loyalty Bonus), p16 Section d.A, clause 8 (Domestic Road Ambulance)"
+    ],
+    "followed": [
+     "Section d.B, clause 15 (Worldwide Cover) points to the start of this clause (p41)",
+     "Section d.B, clause 5 (Critical Illness) points to the start of this clause (p29)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 2 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N08",
+  "question": "Mummy was 63 when we bought Star Health Assure in January 2023, with 10 lakh cover. This year she got back pain from a bad disc and the doctor wants to give her a caudal epidural injection, Rs 55,000. How much will Star pay?",
+  "score": {
+   "id": "N08",
+   "type": "several",
+   "expected_verdict": "covered with conditions",
+   "verdict": "covered with conditions",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 2,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Covered with conditions.\n- The company pays medical expenses for Pain Management up to the sub-limit or 20 percent of the Sum Insured, whichever is less, per policy year. [1]\n- A co-payment of 10 percent of each and every claim amount applies for insured persons aged 61 years and above at the time of entry. [2]\n\nSources:\n[1] Star Health Assure, p.19, Section B, clause 26 (Rehabilitation and Pain Management)\n    \"The company will pay the medical expenses for Rehabilitation and Pain Management up to the sub-limit (or) maximum up to 20% of the Sum Insured whichever is less, per Policy Year.\"\n[2] Star Health Assure, p.47, Section E (OTHER TERMS AND CLAUSES)\n    \"32 | Sum Insured (INR): Co-payment | 5 lakhs to 2 Crore: Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)\"",
+   "policies": [
+    {
+     "policy": "Star Health Assure",
+     "verdict": "covered with conditions",
+     "check": "",
+     "summary": "",
+     "citations": [
+      {
+       "policy": "Star Health Assure",
+       "kind": "benefit",
+       "statement": "The company pays medical expenses for Pain Management up to the sub-limit or 20 percent of the Sum Insured, whichever is less, per policy year.",
+       "quote": "The company will pay the medical expenses for Rehabilitation and Pain Management up to the sub-limit (or) maximum up to 20% of the Sum Insured whichever is less, per Policy Year.",
+       "clause": "Section B, clause 26 (Rehabilitation and Pain Management)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/star.pdf",
+       "clause_text": "26.\t Rehabilitation and Pain Management:\nThe company will pay the medical\nexpenses for Rehabilitation and Pain\nManagement up to the sub-limit (or)\nmaximum up to 20% of the Sum Insured\nwhichever is less, per Policy Year.\nRehabilitation: The company will pay\nthe expenses for rehabilitation, if availed\nat authorized centres as an In-patient/\nOut-patient, and if there is an admissible\nclaim for In-patient hospitalization for an\ninjury, disease or illness specified below.\ni. Poly Trauma\nii. Head injury\niii. Diseases of the spine\niv.\t Stroke\nPain Management treatment:\nS No | Name of the covered pain management treatment | Sub-limits (Per Policy year) (Rs.)\nSum Insured (Rs in Lakh) | 5/7.5/10/15/20 | 25 & above\n1 | Lumbar and cervical medial branch block with RF ablation for lumbar and cervical facet joint arthritis | 65,000/- | 75,000/-",
+       "chunk_id": "f09ff4-72"
+      },
+      {
+       "policy": "Star Health Assure",
+       "kind": "limit",
+       "statement": "A co-payment of 10 percent of each and every claim amount applies for insured persons aged 61 years and above at the time of entry.",
+       "quote": "32 | Sum Insured (INR): Co-payment | 5 lakhs to 2 Crore: Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)",
+       "clause": "Section E (OTHER TERMS AND CLAUSES)",
+       "page": "p.47",
+       "page_start": 47,
+       "page_end": 47,
+       "source": "policies/star.pdf",
+       "clause_text": "28 | Sum Insured (INR): Repatriation of Mortal Remains | 5 lakhs to 2 Crore: Up to Rs.15,000\n29 | Sum Insured (INR): Rehabilitation and Pain Management | 5 lakhs to 2 Crore: Up to the sub-limit (or) maximum up to 20% of the Sum Insured whichever is less\n30 | Sum Insured (INR): Coverage for Non-medical Items | 5 lakhs to 2 Crore: Items specified in the Policy as per List I will become payable\n31 | Sum Insured (INR): Treatment in Valuable service providers network | 5 lakhs to 2 Crore: 1% of Sum Insured subject to a maximum of Rs.5,000\n32 | Sum Insured (INR): Co-payment | 5 lakhs to 2 Crore: Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)\n33 | Sum Insured (INR): Star Wellness Program | 5 lakhs to 2 Crore: Available",
+       "chunk_id": "f09ff4-202"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Star Health Assure",
+     "kind": "benefit",
+     "statement": "The company pays medical expenses for Pain Management up to the sub-limit or 20 percent of the Sum Insured, whichever is less, per policy year.",
+     "quote": "The company will pay the medical expenses for Rehabilitation and Pain Management up to the sub-limit (or) maximum up to 20% of the Sum Insured whichever is less, per Policy Year.",
+     "clause": "Section B, clause 26 (Rehabilitation and Pain Management)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/star.pdf",
+     "clause_text": "26.\t Rehabilitation and Pain Management:\nThe company will pay the medical\nexpenses for Rehabilitation and Pain\nManagement up to the sub-limit (or)\nmaximum up to 20% of the Sum Insured\nwhichever is less, per Policy Year.\nRehabilitation: The company will pay\nthe expenses for rehabilitation, if availed\nat authorized centres as an In-patient/\nOut-patient, and if there is an admissible\nclaim for In-patient hospitalization for an\ninjury, disease or illness specified below.\ni. Poly Trauma\nii. Head injury\niii. Diseases of the spine\niv.\t Stroke\nPain Management treatment:\nS No | Name of the covered pain management treatment | Sub-limits (Per Policy year) (Rs.)\nSum Insured (Rs in Lakh) | 5/7.5/10/15/20 | 25 & above\n1 | Lumbar and cervical medial branch block with RF ablation for lumbar and cervical facet joint arthritis | 65,000/- | 75,000/-",
+     "chunk_id": "f09ff4-72"
+    },
+    {
+     "policy": "Star Health Assure",
+     "kind": "limit",
+     "statement": "A co-payment of 10 percent of each and every claim amount applies for insured persons aged 61 years and above at the time of entry.",
+     "quote": "32 | Sum Insured (INR): Co-payment | 5 lakhs to 2 Crore: Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)",
+     "clause": "Section E (OTHER TERMS AND CLAUSES)",
+     "page": "p.47",
+     "page_start": 47,
+     "page_end": 47,
+     "source": "policies/star.pdf",
+     "clause_text": "28 | Sum Insured (INR): Repatriation of Mortal Remains | 5 lakhs to 2 Crore: Up to Rs.15,000\n29 | Sum Insured (INR): Rehabilitation and Pain Management | 5 lakhs to 2 Crore: Up to the sub-limit (or) maximum up to 20% of the Sum Insured whichever is less\n30 | Sum Insured (INR): Coverage for Non-medical Items | 5 lakhs to 2 Crore: Items specified in the Policy as per List I will become payable\n31 | Sum Insured (INR): Treatment in Valuable service providers network | 5 lakhs to 2 Crore: 1% of Sum Insured subject to a maximum of Rs.5,000\n32 | Sum Insured (INR): Co-payment | 5 lakhs to 2 Crore: Co-payment of 10% of each and every claim amount (Applicable only for Insured Persons aged 61 years and above at the time of entry)\n33 | Sum Insured (INR): Star Wellness Program | 5 lakhs to 2 Crore: Available",
+     "chunk_id": "f09ff4-202"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 4 followed from references",
+    "searches": [
+     "\"Mummy was 63 when we bought Star Health Assure in January 2023, with 10 lakh cover. This year she got back pain from a bad disc and the doctor wants to give her a caudal epidural injection, Rs 55,000. How much will Star pay?\" in Star Health Assure: p19 Section B, clause 26 (Rehabilitation and Pain Management), p19 Section B, clause 26 (Rehabilitation and Pain Management), p46 Section E (OTHER TERMS AND CLAUSES), p47 Section E (OTHER TERMS AND CLAUSES), p14 Section B, clause 15 (Delivery Expenses), p47 Section E (OTHER TERMS AND CLAUSES), p25 Section B, clause 31 (Optional Cover to choose deductible), p46 Section E (OTHER TERMS AND CLAUSES), p26 Section B, clause 31 (Optional Cover to choose deductible), p16 Section B, clause 19 (Shared accommodation), p16 Section B, clause 18 (Hospitalization expenses for treatment), p25 Illustration Of Benefits"
+    ],
+    "followed": [
+     "Section B, clause 18 (Hospitalization expenses for treatment) points to the start of this clause (p16)",
+     "Section B, clause 18 (Hospitalization expenses for treatment) points to Excl01 (p27)",
+     "Section B, clause 18 (Hospitalization expenses for treatment) points to Excl02 (p28)",
+     "Section B, clause 18 (Hospitalization expenses for treatment) points to Excl02 (p28)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 3 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold, 2 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "statement for 'f09ff4-73' uses 10, which its quote does not contain. Quote the words with that number, or leave it to the claim that has it",
+     "the summary for Star Health Assure uses 49500, 90, which no checked quote contains"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 3 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold, 2 problem(s)",
+    "problems": [
+     "statement for 'f09ff4-73' uses 10, which its quote does not contain. Quote the words with that number, or leave it to the claim that has it",
+     "the summary for Star Health Assure uses 40000, which no checked quote contains"
+    ]
+   },
+   {
+    "node": "second_reader",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N09",
+  "question": "I want to get the HPV vaccine for my 14 year old daughter so that she doesn't get cervical cancer later. Will Star Health Assure pay for it?",
+  "score": {
+   "id": "N09",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "not found",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 1,
+   "right": false
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+   "policies": [
+    {
+     "policy": "Star Health Assure",
+     "verdict": "not found",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": []
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "Star Health Assure"
+   ]
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 4 followed from references",
+    "searches": [
+     "\"I want to get the HPV vaccine for my 14 year old daughter so that she doesn't get cervical cancer later. Will Star Health Assure pay for it?\" in Star Health Assure: p14 Section B, clause 15 (Delivery Expenses), p21 Section B, clause 30 (Star Wellness Program), p29 Section C, Excl02 (Specified disease/procedure waiting period), p25 Illustration Of Benefits, p39 Section D, clause 25 (Excluded Hospitals (providers)), p17 Section B, clause 20 (Preventive Health Check-up), p39 Section D, clause 19 (The premium under this policy shall), p23 Section B, clause 30 (Star Wellness Program), p27 Section C (EXCLUSIONS), p20 Section B, clause 29 (Co-payment), p15 Section B, clause 17 (Assisted Reproduction Treatment), p19 Section B, clause 26 (Rehabilitation and Pain Management)"
+    ],
+    "followed": [
+     "Section B, clause 30 (Star Wellness Program) points to the start of this clause (p20)",
+     "Section C, Excl02 (Specified disease/procedure waiting period) points to the start of this clause (p28)",
+     "Section B, clause 20 (Preventive Health Check-up) points to the start of this clause (p17)",
+     "Section B, clause 26 (Rehabilitation and Pain Management) points to the start of this clause (p19)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 0 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "nothing to read"
+   }
+  ]
+ },
+ {
+  "version": "one",
+  "id": "N10",
+  "question": "I paid the hospital bill myself and want to claim it back from Star Health Assure. After discharge, how many days do I have to send them the papers?",
+  "score": {
+   "id": "N10",
+   "type": "single",
+   "expected_verdict": "not a coverage question",
+   "verdict": "not a coverage question",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 1,
+   "right": true
+  },
+  "final": {
+   "found": true,
+   "text": "You must file your reimbursement claim for hospitalization, day care, and pre-hospitalization expenses within 15 days from the date of discharge. For post-hospitalization claims, you must file within 15 days after completion of the maximum number of post-hospitalization days applicable under the product.\n- Reimbursement of hospitalization, day care, and pre-hospitalization expenses must be filed within 15 days from the date of discharge from the hospital. [1]\n- Reimbursement of post-hospitalization claims must be filed within 15 days after completion of the maximum number of post-hospitalization days applicable under the product. [2]\n\nSources:\n[1] Star Health Assure, p.33-34, Section D, clause 2 (Claim Settlement)\n    \"Claim must be filed within 15 days from the date of discharge from the Hospital.\"\n[2] Star Health Assure, p.33-34, Section D, clause 2 (Claim Settlement)\n    \"Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.\"",
+   "policies": [
+    {
+     "policy": "Star Health Assure",
+     "verdict": "not a coverage question",
+     "check": "",
+     "summary": "You must file your reimbursement claim for hospitalization, day care, and pre-hospitalization expenses within 15 days from the date of discharge. For post-hospitalization claims, you must file within 15 days after completion of the maximum number of post-hospitalization days applicable under the product.",
+     "citations": [
+      {
+       "policy": "Star Health Assure",
+       "kind": "waiting period",
+       "statement": "Reimbursement of hospitalization, day care, and pre-hospitalization expenses must be filed within 15 days from the date of discharge from the hospital.",
+       "quote": "Claim must be filed within 15 days from the date of discharge from the Hospital.",
+       "clause": "Section D, clause 2 (Claim Settlement)",
+       "page": "p.33-34",
+       "page_start": 33,
+       "page_end": 34,
+       "source": "policies/star.pdf",
+       "clause_text": "D. Time limits and Documents for\nReimbursement claims:\na. Intimate us as specified in section B\nabove.\nb. Submit the documents for the\nreimbursement claims within the time\nlimits as prescribed below:\nSl. No | Type of Claim | Prescribed time limit\n1 | Type of Claim: Reimbursement of hospitalization, day care and pre hospitalization expenses | Prescribed time limit: Claim must be filed within 15 days from the date of discharge from the Hospital.\n2 | Type of Claim: Reimbursement of Post hospitalization | Prescribed time limit: Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.",
+       "chunk_id": "f09ff4-152"
+      },
+      {
+       "policy": "Star Health Assure",
+       "kind": "waiting period",
+       "statement": "Reimbursement of post-hospitalization claims must be filed within 15 days after completion of the maximum number of post-hospitalization days applicable under the product.",
+       "quote": "Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.",
+       "clause": "Section D, clause 2 (Claim Settlement)",
+       "page": "p.33-34",
+       "page_start": 33,
+       "page_end": 34,
+       "source": "policies/star.pdf",
+       "clause_text": "D. Time limits and Documents for\nReimbursement claims:\na. Intimate us as specified in section B\nabove.\nb. Submit the documents for the\nreimbursement claims within the time\nlimits as prescribed below:\nSl. No | Type of Claim | Prescribed time limit\n1 | Type of Claim: Reimbursement of hospitalization, day care and pre hospitalization expenses | Prescribed time limit: Claim must be filed within 15 days from the date of discharge from the Hospital.\n2 | Type of Claim: Reimbursement of Post hospitalization | Prescribed time limit: Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.",
+       "chunk_id": "f09ff4-152"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Star Health Assure",
+     "kind": "waiting period",
+     "statement": "Reimbursement of hospitalization, day care, and pre-hospitalization expenses must be filed within 15 days from the date of discharge from the hospital.",
+     "quote": "Claim must be filed within 15 days from the date of discharge from the Hospital.",
+     "clause": "Section D, clause 2 (Claim Settlement)",
+     "page": "p.33-34",
+     "page_start": 33,
+     "page_end": 34,
+     "source": "policies/star.pdf",
+     "clause_text": "D. Time limits and Documents for\nReimbursement claims:\na. Intimate us as specified in section B\nabove.\nb. Submit the documents for the\nreimbursement claims within the time\nlimits as prescribed below:\nSl. No | Type of Claim | Prescribed time limit\n1 | Type of Claim: Reimbursement of hospitalization, day care and pre hospitalization expenses | Prescribed time limit: Claim must be filed within 15 days from the date of discharge from the Hospital.\n2 | Type of Claim: Reimbursement of Post hospitalization | Prescribed time limit: Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.",
+     "chunk_id": "f09ff4-152"
+    },
+    {
+     "policy": "Star Health Assure",
+     "kind": "waiting period",
+     "statement": "Reimbursement of post-hospitalization claims must be filed within 15 days after completion of the maximum number of post-hospitalization days applicable under the product.",
+     "quote": "Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.",
+     "clause": "Section D, clause 2 (Claim Settlement)",
+     "page": "p.33-34",
+     "page_start": 33,
+     "page_end": 34,
+     "source": "policies/star.pdf",
+     "clause_text": "D. Time limits and Documents for\nReimbursement claims:\na. Intimate us as specified in section B\nabove.\nb. Submit the documents for the\nreimbursement claims within the time\nlimits as prescribed below:\nSl. No | Type of Claim | Prescribed time limit\n1 | Type of Claim: Reimbursement of hospitalization, day care and pre hospitalization expenses | Prescribed time limit: Claim must be filed within 15 days from the date of discharge from the Hospital.\n2 | Type of Claim: Reimbursement of Post hospitalization | Prescribed time limit: Within 15 days after completion of maximum number of Post hospitalization number of days applicable under the product.",
+     "chunk_id": "f09ff4-152"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 3 followed from references",
+    "searches": [
+     "\"I paid the hospital bill myself and want to claim it back from Star Health Assure. After discharge, how many days do I have to send them the papers?\" in Star Health Assure: p34 Section D, clause 2 (Claim Settlement), p10 Section B, clause 6 (Post-Hospitalization Expenses), p33 Section D, clause 2 (Claim Settlement), p34 Section D, clause 2 (Claim Settlement), p34 Section D, clause 3 (Complete Discharge), p12 Section B, clause 10 (Home Care Treatment), p32 Section D, clause 2 (Claim Settlement), p24 Section B, clause 30 (Star Wellness Program), p33 Section D, clause 2 (Claim Settlement), p35 Section D, clause 4 (Multiple Policies), p14 Section B, clause 15 (Delivery Expenses), p3 Section A, definition of Centre (Centre)"
+    ],
+    "followed": [
+     "Section B, clause 10 (Home Care Treatment) points to the start of this clause (p11)",
+     "Section B, clause 30 (Star Wellness Program) points to the start of this clause (p20)",
+     "Section D, clause 4 (Multiple Policies) points to the start of this clause (p34)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 2 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   }
+  ]
+ }
+]

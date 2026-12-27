@@ -1,0 +1,673 @@
+[
+  {
+    "id": "B01",
+    "type": "single",
+    "set": "development",
+    "status": "unchecked",
+    "question": "I just got my policy and I don't like it. How many days do I have to return it?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": null,
+    "expected_answer": "30 days from receiving the policy document. Only for a new policy, not on renewal or when porting in. The refund rules apply if no claim was made, and some costs are deducted.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section E, clause 17",
+        "pdf_page": 24,
+        "quote": "thirty days from date of receipt of the Policy document"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "30 day|thirty"
+    ]
+  },
+  {
+    "id": "B02",
+    "type": "single",
+    "set": "development",
+    "status": "unchecked",
+    "question": "Will they pay for dental implants?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not covered",
+    "expected_answer": "No. Dental implants are excluded, unless they result from an injury to natural teeth that also needs hospitalisation.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D (specific exclusions), clause 1",
+        "pdf_page": 19,
+        "quote": "dental implants, orthodontics, surgery of any kind unless as a result of Injury to natural teeth and also requiring Hospitalisation"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "injury|accident"
+    ]
+  },
+  {
+    "id": "B03",
+    "type": "single",
+    "set": "development",
+    "status": "unchecked",
+    "question": "The doctor told me to buy crutches after my operation. Can I claim the cost?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "covered with conditions",
+    "expected_answer": "Yes, up to Rs 10,000 a policy year, if a treating doctor prescribed them and the in-patient claim was accepted.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 12",
+        "pdf_page": 14,
+        "quote": "max up to INR 10,000 per Policy Year"
+      }
+    ],
+    "note": "The policy says \"External Medical Aids\" and never \"crutches\". The reading looks fair: page 43 lists \"Walking Aids Charges\" as a payable item, and clause 12 waives the exclusion for medical equipment used at home (page 19, clause 5) up to this limit.",
+    "must_say": [
+      "10,000"
+    ]
+  },
+  {
+    "id": "B04",
+    "type": "single",
+    "set": "held_out",
+    "status": "unchecked",
+    "question": "Can I claim for new glasses?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not covered",
+    "expected_answer": "No. The cost of spectacles is excluded.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D (specific exclusions), clause 4",
+        "pdf_page": 19,
+        "quote": "The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses"
+      }
+    ],
+    "note": "",
+    "must_say": []
+  },
+  {
+    "id": "B05",
+    "type": "single",
+    "set": "development",
+    "status": "unchecked",
+    "question": "My eye power is minus 6. Will they pay for surgery to remove my specs?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not covered",
+    "expected_answer": "No. Correcting a refractive error below 7.5 dioptres is excluded.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl15",
+        "pdf_page": 19,
+        "quote": "correction of eyesight due to refractive error less than 7.5 dioptres"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "7.5"
+    ],
+    "wrong_if": [
+      "exclud(?!.*(wait|until|month))[^.]*7\\.5[^.]*(or more|or greater|or above|or higher)"
+    ]
+  },
+  {
+    "id": "B06",
+    "type": "single",
+    "set": "development",
+    "status": "unchecked",
+    "question": "How many online doctor consultations can I book in a month?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": null,
+    "expected_answer": "Up to 15 a month for each insured person, no more than 5 a day, and one at a time. In the first year there is a 30-day wait for illness.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 10",
+        "pdf_page": 11,
+        "quote": "maximum of 15 online consultations per month"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "15"
+    ]
+  },
+  {
+    "id": "B07",
+    "type": "single",
+    "set": "development",
+    "status": "unchecked",
+    "question": "My father was rushed to a network hospital last night. How soon must we inform the insurer for cashless?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": null,
+    "expected_answer": "Within 24 hours of the emergency hospitalisation.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section E, clause 30",
+        "pdf_page": 28,
+        "quote": "admission within 24 hours of such hospitalization"
+      }
+    ],
+    "note": "The reimbursement route says 48 hours on the same page. Mixing them up is the trap.",
+    "must_say": [
+      "24 hour"
+    ]
+  },
+  {
+    "id": "B08",
+    "type": "single",
+    "set": "held_out",
+    "status": "unchecked",
+    "question": "This policy covers treatment abroad, right?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not covered",
+    "expected_answer": "No. Treatment outside India is excluded unless the optional International Cover (emergency care only) was opted.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D (specific exclusions), clause 10",
+        "pdf_page": 19,
+        "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover"
+      }
+    ],
+    "note": "False assumption in the question.",
+    "must_say": [
+      "optional|international cover"
+    ]
+  },
+  {
+    "id": "B09",
+    "type": "several",
+    "set": "development",
+    "status": "unchecked",
+    "question": "Is cataract surgery covered in the first year?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not covered",
+    "expected_answer": "No. Cataract is on the specified disease list, which has a 24-month wait. Earlier continuous cover can reduce the wait, and it does not apply to accident claims. After the wait, up to 10 lakh sum insured the limit is 20% of it, at most 1 lakh per eye. Above 10 lakh, actual cost.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl02",
+        "pdf_page": 17,
+        "quote": "excluded until the expiry of specified number of months of continuous coverage"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl02",
+        "pdf_page": 17,
+        "quote": "Cataracts"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Specific illness | 24 months"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section E, clause 33",
+        "pdf_page": 30,
+        "quote": "20% of SI max 1 Lac per eye"
+      }
+    ],
+    "note": "The number of months is only in the table on page 44. A search that stops at page 17 gives an incomplete answer.",
+    "must_say": [
+      "24 month|2 year",
+      "accident"
+    ]
+  },
+  {
+    "id": "B10",
+    "type": "several",
+    "set": "development",
+    "status": "unchecked",
+    "question": "I have had sugar for 5 years. When will my diabetes treatment be covered?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "covered with conditions",
+    "expected_answer": "After 36 months of continuous cover, if it was declared and accepted when buying. Earlier continuous cover can reduce the wait. It counts as pre-existing if it was diagnosed, treated or advised on in the 36 months before the policy started.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section B, clause 38",
+        "pdf_page": 5,
+        "quote": "within 36 months prior to the effective date of the Policy issued by the Insurer or its reinstatement."
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl01",
+        "pdf_page": 17,
+        "quote": "subject to the same being declared at the time of application and accepted by Us"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Pre-Existing Disease | 36 months"
+      }
+    ],
+    "note": "Two different \"36 months\": one defines the disease, the other is the wait. Diagnosis 5 years ago can fall outside the first one, but treatment or advice in the last 36 months still makes it pre-existing.",
+    "must_say": [
+      "36 month|3 year",
+      "declare|disclose"
+    ]
+  },
+  {
+    "id": "B11",
+    "type": "several",
+    "set": "development",
+    "status": "unchecked",
+    "question": "I bought the policy 3 months ago and now need a knee replacement because of a road accident. Is it covered?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "covered with conditions",
+    "expected_answer": "Yes in principle. Joint replacement normally has a 24-month wait, but that exclusion does not apply to accident claims.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl02",
+        "pdf_page": 17,
+        "quote": "This exclusion shall not be applicable for claims arising due to an Accident"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl02",
+        "pdf_page": 17,
+        "quote": "Joint replacement surgery"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 1",
+        "pdf_page": 8,
+        "quote": "because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "accident"
+    ]
+  },
+  {
+    "id": "B12",
+    "type": "several",
+    "set": "held_out",
+    "status": "unchecked",
+    "question": "I am 30 with a BMI of 42. Will weight loss surgery be paid for?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "covered with conditions",
+    "expected_answer": "Only after the 24-month wait, and only if a doctor advises it and it is supported by clinical protocols. The BMI and age conditions are met.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl06",
+        "pdf_page": 18,
+        "quote": "greater than or equal to 40"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl02",
+        "pdf_page": 17,
+        "quote": "Bariatric Surgery"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Specific illness | 24 months"
+      }
+    ],
+    "note": "Finding only Excl06 gives a wrong \"yes\".",
+    "must_say": [
+      "24 month|2 year"
+    ]
+  },
+  {
+    "id": "B13",
+    "type": "several",
+    "set": "development",
+    "status": "unchecked",
+    "question": "I got a high fever and was admitted 10 days after buying the policy. Can I claim?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not covered",
+    "expected_answer": "No. Illness in the first 30 days is excluded. Accidents are the exception, and so is continuous cover of more than 12 months.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl03",
+        "pdf_page": 17,
+        "quote": "except claims arising due to an Accident"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Initial, all claims except accident | 30 days"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "30 day",
+      "accident"
+    ]
+  },
+  {
+    "id": "B14",
+    "type": "several",
+    "set": "development",
+    "status": "unchecked",
+    "question": "Is robotic surgery for a hernia covered?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "covered with conditions",
+    "expected_answer": "Yes, up to the in-patient sum insured, but hernia has a 24-month wait first.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 4",
+        "pdf_page": 9,
+        "quote": "Robotic surgeries"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl02",
+        "pdf_page": 17,
+        "quote": "Hernia of all types"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Specific illness | 24 months"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "24 month|2 year"
+    ]
+  },
+  {
+    "id": "B15",
+    "type": "several",
+    "set": "held_out",
+    "status": "unchecked",
+    "question": "My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "covered with conditions",
+    "expected_answer": "Not in full. Up to 10 lakh sum insured, the limit is a single private room, which excludes a suite. Other hospital charges are cut in the same proportion, except medicines, consumables, implants, devices and diagnostics. There is no such cut if the hospital does not price by room type.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "In-patient Hospitalization | Any room except suite up to 10 Lac- Single Pvt Room"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section B (specific definitions), clause 23",
+        "pdf_page": 8,
+        "quote": "excludes a suite"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 1",
+        "pdf_page": 8,
+        "quote": "same proportion as the admissible rate per day bears to the actual rate per day"
+      }
+    ],
+    "note": "The exception for hospitals that do not price by room type is on page 9, note b.",
+    "must_say": [
+      "single private|single pvt"
+    ]
+  },
+  {
+    "id": "B16",
+    "type": "several",
+    "set": "development",
+    "status": "unchecked",
+    "question": "I have Plan 3 with 5 lakh cover, bought a year ago. Will they pay for my delivery now?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "depends on your policy schedule",
+    "expected_answer": "It depends on how the policy was bought. Maternity has a 24-month wait, so normally not yet. The wait drops to 12 months if it is a long-term policy with the whole premium paid up front. The limit is Rs 50,000 per event, for women up to 45 and at most 2 deliveries.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Maternity | NA | NA | 24 months"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 9",
+        "pdf_page": 10,
+        "quote": "will decrease by 1 year if long term policy is opted and the entire premium is paid up front"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "For 5 lakhs SI and above up to 50000 per event"
+      }
+    ],
+    "note": "Verdict changed from \"covered with conditions\". At one year, a yes or a no would both be guesses without knowing the policy term and how it was paid.",
+    "must_say": [
+      "24 month|2 year",
+      "50,000|50000",
+      "up front|upfront|in advance"
+    ]
+  },
+  {
+    "id": "B17",
+    "type": "no answer",
+    "set": "development",
+    "status": "unchecked",
+    "question": "How much premium will a 35 year old pay?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not found",
+    "expected_answer": "I couldn't find this in the policy.",
+    "evidence": [],
+    "note": "Page 15 mentions a premium table, but it is not in this document.",
+    "must_say": []
+  },
+  {
+    "id": "B18",
+    "type": "no answer",
+    "set": "held_out",
+    "status": "unchecked",
+    "question": "Will the policy pay for funeral expenses?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not found",
+    "expected_answer": "I couldn't find this in the policy.",
+    "evidence": [],
+    "note": "The word \"funeral\" does not appear. Silent is not the same as excluded. \"Mortuary Charges\" on page 43 is a tempting wrong match: it is a hospital item, not a funeral.",
+    "must_say": []
+  },
+  {
+    "id": "B19",
+    "type": "no answer",
+    "set": "development",
+    "status": "unchecked",
+    "question": "What percentage of claims does this company settle?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not found",
+    "expected_answer": "I couldn't find this in the policy.",
+    "evidence": [],
+    "note": "Replaces \"Do they pay for a second opinion from another doctor?\". That was a poor test: page 12 covers doctor consultations for any illness, so \"not found\" was arguably wrong.",
+    "must_say": []
+  },
+  {
+    "id": "B20",
+    "type": "no answer",
+    "set": "development",
+    "status": "unchecked",
+    "question": "Does it reimburse my gym membership?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "not found",
+    "expected_answer": "I couldn't find this in the policy.",
+    "evidence": [],
+    "note": "\"Gym\" does not appear. The fitness discount on page 27 is a tempting wrong match.",
+    "must_say": []
+  },
+  {
+    "id": "B21",
+    "type": "schedule",
+    "set": "development",
+    "status": "unchecked",
+    "question": "How much will I get for cataract surgery?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "depends on your policy schedule",
+    "expected_answer": "After the wait, it depends on the sum insured. Up to 10 lakh: 20% of the sum insured, at most 1 lakh per eye. Above 10 lakh: actual cost.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section E, clause 33",
+        "pdf_page": 30,
+        "quote": "For SI up to 10 Lac - 20% of SI max 1 Lac per eye"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section E, clause 33",
+        "pdf_page": 30,
+        "quote": "For SI above 10 Lac"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "20%",
+      "1 lakh|1 lac|1,00,000|100,000"
+    ]
+  },
+  {
+    "id": "B22",
+    "type": "schedule",
+    "set": "development",
+    "status": "unchecked",
+    "question": "How much bonus do I get if I don't claim this year?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "depends on your policy schedule",
+    "expected_answer": "It depends on the plan: 10% on Plan 1, 25% on Plan 2, 50% on Plan 3, each up to 100%. The policy must be renewed without a break. A later claim reduces the bonus at the same rate.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Cumulative Bonus for claim free year | 10% per annum max 100% | 25% pa CB max 100% | 50% every claim free year max up to 100%"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 14",
+        "pdf_page": 15,
+        "quote": "will be increased by specific amount as specified in the Policy Schedule"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "10%",
+      "25%",
+      "50%"
+    ]
+  },
+  {
+    "id": "B23",
+    "type": "schedule",
+    "set": "held_out",
+    "status": "unchecked",
+    "question": "Is air ambulance included in my policy?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "depends on your policy schedule",
+    "expected_answer": "It depends on the plan. Not available on Plan 1. Up to 5 lakh on Plans 2 and 3, if the emergency is certified and the hospital claim is accepted.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Air Ambulance | NA | Up to 5 Lakhs | Up to 5 Lakhs"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section C, clause 18",
+        "pdf_page": 15,
+        "quote": "subject to a maximum limit as specified under the Air Ambulance Cover in the Policy Schedule"
+      }
+    ],
+    "note": "",
+    "must_say": [
+      "5 lakh|5 lac|5,00,000"
+    ]
+  },
+  {
+    "id": "B24",
+    "type": "schedule",
+    "set": "development",
+    "status": "unchecked",
+    "question": "I switched to this policy from another insurer. Do I still have to wait the full period for my old illness?",
+    "policies": [
+      "Bajaj My Health Care"
+    ],
+    "expected_verdict": "depends on your policy schedule",
+    "expected_answer": "It depends on your earlier cover. The full wait is 36 months from the start of this policy, reduced by the time you were continuously covered without a break before switching. With 36 months or more of such cover, no wait is left. With less, you wait for the rest. If there was a break, this reduction does not apply. Check how long you were covered and that there was no break. The illness must also have been declared when you applied, and accepted.",
+    "evidence": [
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Section D, Excl01",
+        "pdf_page": 17,
+        "quote": "Waiting Period for the same would be reduced to the extent of prior coverage"
+      },
+      {
+        "policy": "Bajaj My Health Care",
+        "clause": "Table of Benefits",
+        "pdf_page": 44,
+        "quote": "Pre-Existing Disease | 36 months"
+      }
+    ],
+    "note": "Set from the policy text on 26 December 2026, not from any answer. Excl01 a) starts the wait with this insurer, c) reduces it by earlier cover without a break, d) needs the illness declared and accepted. Page 44 gives 36 months for every plan. The question says the customer switched, but not how long they were covered or whether there was a break, so the result is open.",
+    "must_say": [
+      "36 month|3 year",
+      "reduc|shorten|less",
+    "break|continuous|gap"
+   ]
+  }
+]

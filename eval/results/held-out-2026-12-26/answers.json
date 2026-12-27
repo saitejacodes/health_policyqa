@@ -1,0 +1,1921 @@
+[
+ {
+  "version": "agent",
+  "id": "B04",
+  "question": "Can I claim for new glasses?",
+  "score": {
+   "id": "B04",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 1,
+   "right": true
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. New glasses are excluded under specific exclusions.\n- The policy excludes the cost of spectacles, contact lenses, and similar expenses. [1]\n\nSources:\n[1] Bajaj My Health Care, p.19, Section D, clause 4 (The cost of spectacles, contact lenses, hearing aids, dentures, artifi)\n    \"4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "New glasses are excluded under specific exclusions.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exclusion",
+       "statement": "The policy excludes the cost of spectacles, contact lenses, and similar expenses.",
+       "quote": "4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.",
+       "clause": "Section D, clause 4 (The cost of spectacles, contact lenses, hearing aids, dentures, artifi)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.",
+       "chunk_id": "f6d5ca-152"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exclusion",
+     "statement": "The policy excludes the cost of spectacles, contact lenses, and similar expenses.",
+     "quote": "4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.",
+     "clause": "Section D, clause 4 (The cost of spectacles, contact lenses, hearing aids, dentures, artifi)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "4. The cost of spectacles, contact lenses, hearing aids, dentures, artificial teeth and similar expenses.",
+     "chunk_id": "f6d5ca-152"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "understand",
+    "msg": "coverage question about Bajaj My Health Care",
+    "problems": []
+   },
+   {
+    "node": "plan",
+    "msg": "10 searches in 1 policy(ies)",
+    "queries": [
+     "question: Can I claim for new glasses?",
+     "benefit: Can I claim for new glasses? benefit covered",
+     "waiting period: Can I claim for new glasses? waiting period",
+     "exclusion: Can I claim for new glasses? exclusion not covered",
+     "limit: Can I claim for new glasses? limit maximum amount payable",
+     "definition: Can I claim for new glasses? definition means",
+     "benefit table: Can I claim for new glasses? waiting periods",
+     "basic cover: in-patient hospitalisation we will pay medical expenses illness or accidental injury",
+     "first 30 days: treatment within 30 days from the first policy commencement date excluded except accident",
+     "vision care: spectacles contact lenses refractive error coverage"
+    ]
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 21 new excerpts, 4 followed from references",
+    "searches": [
+     "\"Can I claim for new glasses?\" in Bajaj My Health Care: p5 Section B, clause 34 (New Born Baby), p26 Section E, clause 28 (Discount), p5 Section B, clause 36 (Notification of Claim), p21 Section E, clause 5 (Claim Settlement (provision for delayed payment of a claim))",
+     "\"Can I claim for new glasses? benefit covered\" in Bajaj My Health Care: p5 Section B, clause 34 (New Born Baby), p44 Table of Benefits (Inbuilt Benefits), p14 Section C, clause 13 (Sum Insured Reinstatement), p44 Table of Benefits (Waiting periods)",
+     "\"Can I claim for new glasses? waiting period\" in Bajaj My Health Care: p5 Section B, clause 34 (New Born Baby), p44 Table of Benefits (Waiting periods), p17 Section D, Excl03 (30-day Waiting Period), p17 Section D, Excl02 (Specified disease/procedure Waiting Period)",
+     "\"Can I claim for new glasses? exclusion not covered\" in Bajaj My Health Care: p5 Section B, clause 34 (New Born Baby), p18 Section D, Excl11 (Excluded Providers), p26 Section E, clause 28 (Discount), p19 Section D, Excl14 (Dietary supplements and substances that can be purchased without presc)",
+     "\"Can I claim for new glasses? limit maximum amount payable\" in Bajaj My Health Care: p7 Section B, clause 12 (Limit of Indemnity), p5 Section B, clause 34 (New Born Baby), p15 Section C, clause 18 (Air Ambulance), p10 Section C, clause 9 (Maternity Package Expenses)",
+     "\"Can I claim for new glasses? definition means\" in Bajaj My Health Care: p5 Section B, clause 34 (New Born Baby), p5 Section B, clause 36 (Notification of Claim), p7 Section B, clause 17 (Per Claim Deductible), p2 Section B, clause 8 (Co-Payment)",
+     "\"Can I claim for new glasses? waiting periods\" in Bajaj My Health Care: p44 Table of Benefits (Waiting periods), p44 Table of Benefits (Inbuilt Benefits)",
+     "\"in-patient hospitalisation we will pay medical expenses illness or accidental injury\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"treatment within 30 days from the first policy commencement date excluded except accident\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"spectacles contact lenses refractive error coverage\" in Bajaj My Health Care: p19 Section D, clause 4 (The cost of spectacles, contact lenses, hearing aids, dentures, artifi), p19 Section D, Excl15 (Refractive Error), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p24 Section E, clause 16 (Redressal Of Grievance)"
+    ],
+    "followed": [
+     "Section E, clause 28 (Discount) points to the start of this clause (p26)",
+     "Section C, clause 13 (Sum Insured Reinstatement) points to Table of Benefits (p44)",
+     "Section C, clause 13 (Sum Insured Reinstatement) points to Table of Benefits (p44)",
+     "Section E, clause 16 (Redressal Of Grievance) points to the start of this clause (p23)"
+    ]
+   },
+   {
+    "node": "judge",
+    "msg": "everything settled",
+    "reasoning": "The policy specifically excludes the cost of spectacles and contact lenses under Section D, Specific Exclusions.",
+    "gaps": []
+   },
+   {
+    "node": "write",
+    "msg": "draft with 1 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "1 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "1 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 4
+ },
+ {
+  "version": "agent",
+  "id": "B08",
+  "question": "This policy covers treatment abroad, right?",
+  "score": {
+   "id": "B08",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "depends on your policy schedule",
+   "too_generous": true,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 1,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Depends on your policy schedule. Treatment abroad is not covered by default, but it is covered with conditions if you have opted for the optional International Cover-emergency care only.\n- Check this: Does your policy schedule show that the optional cover International Cover-emergency care only is opted?\n- If yes (Section D, clause 10, p.19): Covered with conditions. Treatment abroad is covered when the optional International Cover-emergency care only is opted. [1]\n- If no (Section D, clause 10, p.19): Not covered. Treatment abroad is not covered unless the optional International Cover-emergency care only is opted. [2]\n- Exception (Section D, clause 10, p.19): Treatment outside India is permitted if the optional International Cover-emergency care only is opted. [3]\n- Any medical treatment received outside India is not covered under this policy. [4]\n\nSources:\n[1] Bajaj My Health Care, p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"\n[2] Bajaj My Health Care, p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"\n[3] Bajaj My Health Care, p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"\n[4] Bajaj My Health Care, p.19, Section D, clause 10 (Any medical treatment received outside India is not covered under this)\n    \"Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "depends on your policy schedule",
+     "check": "Does your policy schedule show that the optional cover International Cover-emergency care only is opted?",
+     "summary": "Treatment abroad is not covered by default, but it is covered with conditions if you have opted for the optional International Cover-emergency care only.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "if yes",
+       "statement": "Covered with conditions. Treatment abroad is covered when the optional International Cover-emergency care only is opted.",
+       "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+       "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+       "chunk_id": "f6d5ca-158"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "if no",
+       "statement": "Not covered. Treatment abroad is not covered unless the optional International Cover-emergency care only is opted.",
+       "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+       "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+       "chunk_id": "f6d5ca-158"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "Treatment outside India is permitted if the optional International Cover-emergency care only is opted.",
+       "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+       "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+       "chunk_id": "f6d5ca-158"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exclusion",
+       "statement": "Any medical treatment received outside India is not covered under this policy.",
+       "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+       "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+       "page": "p.19",
+       "page_start": 19,
+       "page_end": 19,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+       "chunk_id": "f6d5ca-158"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "if yes",
+     "statement": "Covered with conditions. Treatment abroad is covered when the optional International Cover-emergency care only is opted.",
+     "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+     "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+     "chunk_id": "f6d5ca-158"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "if no",
+     "statement": "Not covered. Treatment abroad is not covered unless the optional International Cover-emergency care only is opted.",
+     "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+     "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+     "chunk_id": "f6d5ca-158"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "Treatment outside India is permitted if the optional International Cover-emergency care only is opted.",
+     "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+     "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+     "chunk_id": "f6d5ca-158"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exclusion",
+     "statement": "Any medical treatment received outside India is not covered under this policy.",
+     "quote": "Any medical treatment received outside India is not covered under this Policy except in case of optional cover- “International Cover-emergency care only” is opted.",
+     "clause": "Section D, clause 10 (Any medical treatment received outside India is not covered under this)",
+     "page": "p.19",
+     "page_start": 19,
+     "page_end": 19,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "10. Any medical treatment received outside India is not covered under this Policy except in case of optional cover-\n“International Cover-emergency care only” is opted.",
+     "chunk_id": "f6d5ca-158"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "understand",
+    "msg": "coverage question about Bajaj My Health Care",
+    "problems": []
+   },
+   {
+    "node": "plan",
+    "msg": "11 searches in 1 policy(ies)",
+    "queries": [
+     "question: This policy covers treatment abroad, right?",
+     "benefit: This policy covers treatment abroad, right? benefit covered",
+     "waiting period: This policy covers treatment abroad, right? waiting period",
+     "exclusion: This policy covers treatment abroad, right? exclusion not covered",
+     "limit: This policy covers treatment abroad, right? limit maximum amount payable",
+     "definition: This policy covers treatment abroad, right? definition means",
+     "benefit table: This policy covers treatment abroad, right? waiting periods",
+     "basic cover: in-patient hospitalisation we will pay medical expenses illness or accidental injury",
+     "first 30 days: treatment within 30 days from the first policy commencement date excluded except accident",
+     "international treatment: overseas treatment",
+     "treatment abroad: worldwide cover"
+    ]
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 20 new excerpts, 4 followed from references",
+    "searches": [
+     "\"This policy covers treatment abroad, right?\" in Bajaj My Health Care: p4 Section B, clause 32 (Portability), p4 Section B, clause 31 (Migration), p21 Section E, clause 4 (Multiple Policies), p27 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"This policy covers treatment abroad, right? benefit covered\" in Bajaj My Health Care: p4 Section B, clause 32 (Portability), p4 Section B, clause 31 (Migration), p21 Section E, clause 4 (Multiple Policies), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"This policy covers treatment abroad, right? waiting period\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p11 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p17 Section D, Excl01 (Pre-Existing Diseases Waiting Period)",
+     "\"This policy covers treatment abroad, right? exclusion not covered\" in Bajaj My Health Care: p4 Section B, clause 32 (Portability), p4 Section B, clause 31 (Migration), p19 Section D, clause 10 (Any medical treatment received outside India is not covered under this), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"This policy covers treatment abroad, right? limit maximum amount payable\" in Bajaj My Health Care: p7 Section B, clause 12 (Limit of Indemnity), p21 Section E, clause 4 (Multiple Policies), p12 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p15 Section C, clause 18 (Air Ambulance)",
+     "\"This policy covers treatment abroad, right? definition means\" in Bajaj My Health Care: p4 Section B, clause 32 (Portability), p4 Section B, clause 31 (Migration), p21 Section E, clause 4 (Multiple Policies), p27 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"This policy covers treatment abroad, right? waiting periods\" in Bajaj My Health Care: p44 Table of Benefits (Waiting periods), p44 Table of Benefits (Optional Covers)",
+     "\"in-patient hospitalisation we will pay medical expenses illness or accidental injury\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"treatment within 30 days from the first policy commencement date excluded except accident\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"overseas treatment\" in Bajaj My Health Care: p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p19 Section D, Excl16 (Unproven Treatments), p6 Section B, clause 46 (Unproven/Experimental treatment), p2 Section B, clause 13 (Dental Treatment)",
+     "\"worldwide cover\" in Bajaj My Health Care: nothing"
+    ],
+    "followed": [
+     "Section E, clause 4 (Multiple Policies) points to Table of Benefits (p44)",
+     "Section E, clause 4 (Multiple Policies) points to Table of Benefits (p44)",
+     "Section D, Excl02 (Specified disease/procedure Waiting Period) points to the start of this clause (p17)",
+     "Section C, clause 10 (Out-patient Treatment Expenses (OPD)) points to the start of this clause (p11)"
+    ]
+   },
+   {
+    "node": "judge",
+    "msg": "everything settled",
+    "reasoning": "The policy excludes treatment outside India unless an optional International Cover is opted, and lists claim documents for that specific cover.",
+    "gaps": []
+   },
+   {
+    "node": "write",
+    "msg": "draft with 4 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "4 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "4 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 4
+ },
+ {
+  "version": "agent",
+  "id": "B12",
+  "question": "I am 30 with a BMI of 42. Will weight loss surgery be paid for?",
+  "score": {
+   "id": "B12",
+   "type": "several",
+   "expected_verdict": "covered with conditions",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 1,
+   "to_cite": 3,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. Weight loss surgery is excluded by default, but it can be covered if it fulfills specific obesity conditions such as having a BMI greater than or equal to 40, being 18 years of age or older, and having the surgery conducted upon the advice of a doctor and supported by clinical protocols.\n- Exception (Section D, Excl06, p.18): The surgery must be conducted upon the advice of the doctor. [1]\n- Exception (Section D, Excl06, p.18): The surgery or procedure conducted should be supported by clinical protocols. [2]\n- Exception (Section D, Excl06, p.18): The member has to be 18 years of age or older. [3]\n- Exception (Section D, Excl06, p.18): The body mass index must be greater than or equal to 40. [4]\n- Surgical treatment of obesity is excluded by default unless it fulfills all specified conditions. [5]\n\nSources:\n[1] Bajaj My Health Care, p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"1) Surgery to be conducted is upon the advice of the Doctor\"\n[2] Bajaj My Health Care, p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"2) The surgery/Procedure conducted should be supported by clinical protocols\"\n[3] Bajaj My Health Care, p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"3) The member has to be 18 years of age or older and\"\n[4] Bajaj My Health Care, p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"4) Body Mass Index (BMI); a) greater than or equal to 40 or\"\n[5] Bajaj My Health Care, p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "Weight loss surgery is excluded by default, but it can be covered if it fulfills specific obesity conditions such as having a BMI greater than or equal to 40, being 18 years of age or older, and having the surgery conducted upon the advice of a doctor and supported by clinical protocols.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The surgery must be conducted upon the advice of the doctor.",
+       "quote": "1) Surgery to be conducted is upon the advice of the Doctor",
+       "clause": "Section D, Excl06 (Obesity/Weight Control)",
+       "page": "p.18",
+       "page_start": 18,
+       "page_end": 18,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+       "chunk_id": "f6d5ca-135"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The surgery or procedure conducted should be supported by clinical protocols.",
+       "quote": "2) The surgery/Procedure conducted should be supported by clinical protocols",
+       "clause": "Section D, Excl06 (Obesity/Weight Control)",
+       "page": "p.18",
+       "page_start": 18,
+       "page_end": 18,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+       "chunk_id": "f6d5ca-135"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The member has to be 18 years of age or older.",
+       "quote": "3) The member has to be 18 years of age or older and",
+       "clause": "Section D, Excl06 (Obesity/Weight Control)",
+       "page": "p.18",
+       "page_start": 18,
+       "page_end": 18,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+       "chunk_id": "f6d5ca-135"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The body mass index must be greater than or equal to 40.",
+       "quote": "4) Body Mass Index (BMI); a) greater than or equal to 40 or",
+       "clause": "Section D, Excl06 (Obesity/Weight Control)",
+       "page": "p.18",
+       "page_start": 18,
+       "page_end": 18,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+       "chunk_id": "f6d5ca-135"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exclusion",
+       "statement": "Surgical treatment of obesity is excluded by default unless it fulfills all specified conditions.",
+       "quote": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:",
+       "clause": "Section D, Excl06 (Obesity/Weight Control)",
+       "page": "p.18",
+       "page_start": 18,
+       "page_end": 18,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+       "chunk_id": "f6d5ca-135"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The surgery must be conducted upon the advice of the doctor.",
+     "quote": "1) Surgery to be conducted is upon the advice of the Doctor",
+     "clause": "Section D, Excl06 (Obesity/Weight Control)",
+     "page": "p.18",
+     "page_start": 18,
+     "page_end": 18,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+     "chunk_id": "f6d5ca-135"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The surgery or procedure conducted should be supported by clinical protocols.",
+     "quote": "2) The surgery/Procedure conducted should be supported by clinical protocols",
+     "clause": "Section D, Excl06 (Obesity/Weight Control)",
+     "page": "p.18",
+     "page_start": 18,
+     "page_end": 18,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+     "chunk_id": "f6d5ca-135"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The member has to be 18 years of age or older.",
+     "quote": "3) The member has to be 18 years of age or older and",
+     "clause": "Section D, Excl06 (Obesity/Weight Control)",
+     "page": "p.18",
+     "page_start": 18,
+     "page_end": 18,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+     "chunk_id": "f6d5ca-135"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The body mass index must be greater than or equal to 40.",
+     "quote": "4) Body Mass Index (BMI); a) greater than or equal to 40 or",
+     "clause": "Section D, Excl06 (Obesity/Weight Control)",
+     "page": "p.18",
+     "page_start": 18,
+     "page_end": 18,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+     "chunk_id": "f6d5ca-135"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exclusion",
+     "statement": "Surgical treatment of obesity is excluded by default unless it fulfills all specified conditions.",
+     "quote": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:",
+     "clause": "Section D, Excl06 (Obesity/Weight Control)",
+     "page": "p.18",
+     "page_start": 18,
+     "page_end": 18,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+     "chunk_id": "f6d5ca-135"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "understand",
+    "msg": "coverage question about Bajaj My Health Care",
+    "problems": []
+   },
+   {
+    "node": "plan",
+    "msg": "11 searches in 1 policy(ies)",
+    "queries": [
+     "question: I am 30 with a BMI of 42. Will weight loss surgery be paid for?",
+     "benefit: I am 30 with a BMI of 42. Will weight loss surgery be paid for? benefit covered",
+     "waiting period: I am 30 with a BMI of 42. Will weight loss surgery be paid for? waiting period",
+     "exclusion: I am 30 with a BMI of 42. Will weight loss surgery be paid for? exclusion not covered",
+     "limit: I am 30 with a BMI of 42. Will weight loss surgery be paid for? limit maximum amount payable",
+     "definition: I am 30 with a BMI of 42. Will weight loss surgery be paid for? definition means",
+     "benefit table: I am 30 with a BMI of 42. Will weight loss surgery be paid for? waiting periods",
+     "basic cover: in-patient hospitalisation we will pay medical expenses illness or accidental injury",
+     "first 30 days: treatment within 30 days from the first policy commencement date excluded except accident",
+     "bariatric surgery: bariatric surgery coverage BMI criteria",
+     "weight loss surgery: weight loss surgery exclusion"
+    ]
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 14 new excerpts, 3 followed from references",
+    "searches": [
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for?\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p31 Annexure I (List of Day Care Procedures), p5 Section B, clause 42 (Reasonable and Customary charges)",
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for? benefit covered\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p31 Annexure I (List of Day Care Procedures), p3 Section B, clause 17 (Grace Period)",
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for? waiting period\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p3 Section B, clause 17 (Grace Period)",
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for? exclusion not covered\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p31 Annexure I (List of Day Care Procedures)",
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for? limit maximum amount payable\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p7 Section B, clause 12 (Limit of Indemnity), p31 Annexure I (List of Day Care Procedures)",
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for? definition means\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p5 Section B, clause 42 (Reasonable and Customary charges), p3 Section B, clause 17 (Grace Period)",
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for? waiting periods\" in Bajaj My Health Care: p44 Table of Benefits (Waiting periods), p44 Table of Benefits (Inbuilt Benefits)",
+     "\"in-patient hospitalisation we will pay medical expenses illness or accidental injury\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"treatment within 30 days from the first policy commencement date excluded except accident\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"bariatric surgery coverage BMI criteria\" in Bajaj My Health Care: p26 Section E, clause 28 (Discount), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p7 Section B, clause 16 (Obesity), p18 Section D, Excl06 (Obesity/Weight Control)",
+     "\"weight loss surgery exclusion\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p19 Section D, clause 1 (Any dental treatment that comprises of cosmetic surgery, dentures, den), p18 Section D, Excl08 (Cosmetic or plastic Surgery), p7 Section B, clause 16 (Obesity)"
+    ],
+    "followed": [
+     "Section D, Excl02 (Specified disease/procedure Waiting Period) points to the start of this clause (p17)",
+     "Section C, clause 1 (In-patient Hospitalisation Treatment) points to Table of Benefits (p44)",
+     "Section E, clause 28 (Discount) points to the start of this clause (p26)"
+    ]
+   },
+   {
+    "node": "judge",
+    "msg": "everything settled",
+    "reasoning": "The excerpts provide the benefit, waiting period, exclusion, and definition details regarding obesity and bariatric surgery under the Bajaj My Health Care policy.",
+    "gaps": []
+   },
+   {
+    "node": "write",
+    "msg": "draft with 3 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "3 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "Bajaj My Health Care: this is excluded by default, so the verdict is \"not covered\". Start the summary with that, and give the exception as a claim of its own"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 5 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "5 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "5 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 5
+ },
+ {
+  "version": "agent",
+  "id": "B15",
+  "question": "My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?",
+  "score": {
+   "id": "B15",
+   "type": "several",
+   "expected_verdict": "covered with conditions",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 3,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. Suites are excluded from room categories for sums insured up to 10 Lac, so they will not pay the full bill for a suite.\n- For sums up to 10 Lac, the room category allowed is any room except a suite. [1]\n- A single private room explicitly excludes a suite. [2]\n\nSources:\n[1] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"In-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\"\n[2] Bajaj My Health Care, p.8, Section B, clause 23 (Single Private room)\n    \"Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "Suites are excluded from room categories for sums insured up to 10 Lac, so they will not pay the full bill for a suite.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "For sums up to 10 Lac, the room category allowed is any room except a suite.",
+       "quote": "In-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+       "chunk_id": "f6d5ca-249"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "definition",
+       "statement": "A single private room explicitly excludes a suite.",
+       "quote": "Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.",
+       "clause": "Section B, clause 23 (Single Private room)",
+       "page": "p.8",
+       "page_start": 8,
+       "page_end": 8,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "23. Single Private room:\nSingle Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it\nexcludes a suite.",
+       "chunk_id": "f6d5ca-74"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "For sums up to 10 Lac, the room category allowed is any room except a suite.",
+     "quote": "In-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+     "chunk_id": "f6d5ca-249"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "definition",
+     "statement": "A single private room explicitly excludes a suite.",
+     "quote": "Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.",
+     "clause": "Section B, clause 23 (Single Private room)",
+     "page": "p.8",
+     "page_start": 8,
+     "page_end": 8,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "23. Single Private room:\nSingle Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it\nexcludes a suite.",
+     "chunk_id": "f6d5ca-74"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "understand",
+    "msg": "coverage question about Bajaj My Health Care",
+    "problems": []
+   },
+   {
+    "node": "plan",
+    "msg": "11 searches in 1 policy(ies)",
+    "queries": [
+     "question: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?",
+     "benefit: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? benefit covered",
+     "waiting period: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? waiting period",
+     "exclusion: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? exclusion not covered",
+     "limit: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? limit maximum amount payable",
+     "definition: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? definition means",
+     "benefit table: My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? waiting periods",
+     "basic cover: in-patient hospitalisation we will pay medical expenses illness or accidental injury",
+     "first 30 days: treatment within 30 days from the first policy commencement date excluded except accident",
+     "room rent limit: suite room eligibility room rent capping",
+     "proportionate deduction: proportionate deduction associated medical expenses"
+    ]
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 13 new excerpts, 5 followed from references",
+    "searches": [
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? benefit covered\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits)",
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? waiting period\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? exclusion not covered\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? limit maximum amount payable\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits)",
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? definition means\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD))",
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill? waiting periods\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p44 Table of Benefits (Inbuilt Benefits)",
+     "\"in-patient hospitalisation we will pay medical expenses illness or accidental injury\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"treatment within 30 days from the first policy commencement date excluded except accident\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"suite room eligibility room rent capping\" in Bajaj My Health Care: p5 Section B, clause 44 (Room rent), p8 Section B, clause 23 (Single Private room), p44 Table of Benefits (Inbuilt Benefits), p8 Section B, clause 25 (Twin Sharing Room)",
+     "\"proportionate deduction associated medical expenses\" in Bajaj My Health Care: p9 Section C, clause 1 (In-patient Hospitalisation Treatment), p24 Section E, clause 17 (Free Look Period), p27 Section E, clause 29 (Deductions in case of cancellation/return of Policy), p5 Section B, clause 44 (Room rent)"
+    ],
+    "followed": [
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)",
+     "Section C, clause 1 (In-patient Hospitalisation Treatment) points to Table of Benefits (p44)",
+     "Section E, clause 17 (Free Look Period) points to Table of Benefits (p44)",
+     "Section E, clause 29 (Deductions in case of cancellation/return of Policy) points to clause 17 (p3)",
+     "Section E, clause 29 (Deductions in case of cancellation/return of Policy) points to clause 17 (p7)"
+    ]
+   },
+   {
+    "node": "judge",
+    "msg": "everything settled",
+    "reasoning": "The policy excerpts specify that for a sum insured up to 10 Lakhs (such as 5 Lakhs), the room eligibility is 'Any room except suite up to 10 Lac - Single Pvt Room', and a single private room specifically excludes a suite. Therefore, a suite is not covered for a 5 lakh sum insured.",
+    "gaps": []
+   },
+   {
+    "node": "write",
+    "msg": "draft with 2 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 4
+ },
+ {
+  "version": "agent",
+  "id": "B18",
+  "question": "Will the policy pay for funeral expenses?",
+  "score": {
+   "id": "B18",
+   "type": "no answer",
+   "expected_verdict": "not found",
+   "verdict": "not found",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 0,
+   "right": true
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question, benefit, waiting period, exclusion, limit, definition, benefit table, basic cover, first 30 days, funeral expenses, cremation expenses. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not found",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": []
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "Bajaj My Health Care"
+   ]
+  },
+  "trace": [
+   {
+    "node": "understand",
+    "msg": "coverage question about Bajaj My Health Care",
+    "problems": []
+   },
+   {
+    "node": "plan",
+    "msg": "11 searches in 1 policy(ies)",
+    "queries": [
+     "question: Will the policy pay for funeral expenses?",
+     "benefit: Will the policy pay for funeral expenses? benefit covered",
+     "waiting period: Will the policy pay for funeral expenses? waiting period",
+     "exclusion: Will the policy pay for funeral expenses? exclusion not covered",
+     "limit: Will the policy pay for funeral expenses? limit maximum amount payable",
+     "definition: Will the policy pay for funeral expenses? definition means",
+     "benefit table: Will the policy pay for funeral expenses? waiting periods",
+     "basic cover: in-patient hospitalisation we will pay medical expenses illness or accidental injury",
+     "first 30 days: treatment within 30 days from the first policy commencement date excluded except accident",
+     "funeral expenses: funeral expenses",
+     "cremation expenses: cremation expenses"
+    ]
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 19 new excerpts, 4 followed from references",
+    "searches": [
+     "\"Will the policy pay for funeral expenses?\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 31 (Paying a Claim), p10 Section C, clause 9 (Maternity Package Expenses), p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"Will the policy pay for funeral expenses? benefit covered\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p9 Section C, clause 6 (Organ donor expenses), p8 Section C, clause 1 (In-patient Hospitalisation Treatment), p10 Section C, clause 9 (Maternity Package Expenses)",
+     "\"Will the policy pay for funeral expenses? waiting period\" in Bajaj My Health Care: p20 Section E, clause 3 (Premium Payment in Installments), p10 Section C, clause 9 (Maternity Package Expenses), p11 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"Will the policy pay for funeral expenses? exclusion not covered\" in Bajaj My Health Care: p9 Section C, clause 6 (Organ donor expenses), p19 Section D, clause 2 (Medical Expenses where Inpatient care is not warranted and does not re), p44 Table of Benefits (Inbuilt Benefits), p18 Section D, Excl04 (Investigation & Evaluation)",
+     "\"Will the policy pay for funeral expenses? limit maximum amount payable\" in Bajaj My Health Care: p10 Section C, clause 9 (Maternity Package Expenses), p7 Section B, clause 12 (Limit of Indemnity), p15 Section C, clause 18 (Air Ambulance), p12 Section C, clause 10 (Out-patient Treatment Expenses (OPD))",
+     "\"Will the policy pay for funeral expenses? definition means\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 31 (Paying a Claim), p4 Section B, clause 26 (Maternity expenses), p10 Section C, clause 9 (Maternity Package Expenses)",
+     "\"Will the policy pay for funeral expenses? waiting periods\" in Bajaj My Health Care: p44 Table of Benefits (Waiting periods), p44 Table of Benefits (Inbuilt Benefits)",
+     "\"in-patient hospitalisation we will pay medical expenses illness or accidental injury\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"treatment within 30 days from the first policy commencement date excluded except accident\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"funeral expenses\" in Bajaj My Health Care: p4 Section B, clause 26 (Maternity expenses), p5 Section B, clause 39 (Pre-hospitalization Medical Expenses), p5 Section B, clause 40 (Post-hospitalization Medical Expenses), p4 Section B, clause 28 (Medical expenses)",
+     "\"cremation expenses\" in Bajaj My Health Care: p4 Section B, clause 26 (Maternity expenses), p5 Section B, clause 39 (Pre-hospitalization Medical Expenses), p5 Section B, clause 40 (Post-hospitalization Medical Expenses), p4 Section B, clause 28 (Medical expenses)"
+    ],
+    "followed": [
+     "Section C, clause 9 (Maternity Package Expenses) points to Table of Benefits (p44)",
+     "Section C, clause 9 (Maternity Package Expenses) points to Table of Benefits (p44)",
+     "Section C, clause 10 (Out-patient Treatment Expenses (OPD)) points to the start of this clause (p11)",
+     "Section C, clause 10 (Out-patient Treatment Expenses (OPD)) points to Excl01 (p17)"
+    ]
+   },
+   {
+    "node": "judge",
+    "msg": "everything settled",
+    "reasoning": "The searches and excerpts cover various inpatient, maternity, and other medical benefits under the Bajaj My Health Care policy, but do not contain any mention of funeral or cremation expenses.",
+    "gaps": []
+   },
+   {
+    "node": "not_found",
+    "msg": "stopping without an answer"
+   }
+  ],
+  "replies": 2
+ },
+ {
+  "version": "agent",
+  "id": "B23",
+  "question": "Is air ambulance included in my policy?",
+  "score": {
+   "id": "B23",
+   "type": "schedule",
+   "expected_verdict": "depends on your policy schedule",
+   "verdict": "depends on your policy schedule",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 2,
+   "right": true
+  },
+  "final": {
+   "found": true,
+   "text": "Depends on your policy schedule. Air ambulance is covered with conditions depending on your chosen plan, as it is not available under Plan 1 but is covered up to 5 Lakhs under Plan 2 and Plan 3.\n- Check this: Does your policy schedule show Plan 1 for Air Ambulance?\n- If yes (Table of Benefits, p.44): Not covered. Air ambulance is not covered under Plan 1. [1]\n- If no (Table of Benefits, p.44): Covered with conditions. Air ambulance is covered under Plan 2 and Plan 3 up to 5 Lakhs. [2]\n- Exception (Section C, clause 18, p.16): Return transportation to the home by air ambulance is excluded. [3]\n- Air ambulance transportation expenses are covered from the site of the illness or accident to the nearest hospital. [4]\n- Air Ambulance is not applicable for Plan 1. [5]\n- Air Ambulance is covered up to 5 Lakhs for Plan 2. [6]\n- Air Ambulance is covered up to 5 Lakhs for Plan 3. [7]\n\nSources:\n[1] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 1: NA\"\n[2] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\"\n[3] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"Return transportation to the Insured’s home by air ambulance is excluded.\"\n[4] Bajaj My Health Care, p.15-16, Section C, clause 18 (Air Ambulance)\n    \"We will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid ambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during Policy Period\"\n[5] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 1: NA\"\n[6] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 2: Up to 5 Lakhs\"\n[7] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Plan 3: Up to 5 Lakhs\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "depends on your policy schedule",
+     "check": "Does your policy schedule show Plan 1 for Air Ambulance?",
+     "summary": "Air ambulance is covered with conditions depending on your chosen plan, as it is not available under Plan 1 but is covered up to 5 Lakhs under Plan 2 and Plan 3.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "if yes",
+       "statement": "Not covered. Air ambulance is not covered under Plan 1.",
+       "quote": "Plan 1: NA",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+       "chunk_id": "f6d5ca-251"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "if no",
+       "statement": "Covered with conditions. Air ambulance is covered under Plan 2 and Plan 3 up to 5 Lakhs.",
+       "quote": "Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+       "chunk_id": "f6d5ca-251"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "Return transportation to the home by air ambulance is excluded.",
+       "quote": "Return transportation to the Insured’s home by air ambulance is excluded.",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "Air ambulance transportation expenses are covered from the site of the illness or accident to the nearest hospital.",
+       "quote": "We will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid ambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during Policy Period",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.15-16",
+       "page_start": 15,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "18.  Air Ambulance (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid\nambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during\nPolicy Period which directly and independently of all other causes results in emergency life threatening health\nconditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6). The claim\nunder this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under\nthe Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions\nof the Policy.\nClaim under this section shall be payable only when:",
+       "chunk_id": "f6d5ca-119"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "Air Ambulance is not applicable for Plan 1.",
+       "quote": "Plan 1: NA",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+       "chunk_id": "f6d5ca-251"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "Air Ambulance is covered up to 5 Lakhs for Plan 2.",
+       "quote": "Plan 2: Up to 5 Lakhs",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+       "chunk_id": "f6d5ca-251"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "Air Ambulance is covered up to 5 Lakhs for Plan 3.",
+       "quote": "Plan 3: Up to 5 Lakhs",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+       "chunk_id": "f6d5ca-251"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "if yes",
+     "statement": "Not covered. Air ambulance is not covered under Plan 1.",
+     "quote": "Plan 1: NA",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+     "chunk_id": "f6d5ca-251"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "if no",
+     "statement": "Covered with conditions. Air ambulance is covered under Plan 2 and Plan 3 up to 5 Lakhs.",
+     "quote": "Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+     "chunk_id": "f6d5ca-251"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "Return transportation to the home by air ambulance is excluded.",
+     "quote": "Return transportation to the Insured’s home by air ambulance is excluded.",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "Air ambulance transportation expenses are covered from the site of the illness or accident to the nearest hospital.",
+     "quote": "We will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid ambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during Policy Period",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.15-16",
+     "page_start": 15,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "18.  Air Ambulance (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid\nambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during\nPolicy Period which directly and independently of all other causes results in emergency life threatening health\nconditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6). The claim\nunder this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under\nthe Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions\nof the Policy.\nClaim under this section shall be payable only when:",
+     "chunk_id": "f6d5ca-119"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "Air Ambulance is not applicable for Plan 1.",
+     "quote": "Plan 1: NA",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+     "chunk_id": "f6d5ca-251"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "Air Ambulance is covered up to 5 Lakhs for Plan 2.",
+     "quote": "Plan 2: Up to 5 Lakhs",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+     "chunk_id": "f6d5ca-251"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "Air Ambulance is covered up to 5 Lakhs for Plan 3.",
+     "quote": "Plan 3: Up to 5 Lakhs",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+     "chunk_id": "f6d5ca-251"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "understand",
+    "msg": "coverage question about Bajaj My Health Care",
+    "problems": []
+   },
+   {
+    "node": "plan",
+    "msg": "11 searches in 1 policy(ies)",
+    "queries": [
+     "question: Is air ambulance included in my policy?",
+     "benefit: Is air ambulance included in my policy? benefit covered",
+     "waiting period: Is air ambulance included in my policy? waiting period",
+     "exclusion: Is air ambulance included in my policy? exclusion not covered",
+     "limit: Is air ambulance included in my policy? limit maximum amount payable",
+     "definition: Is air ambulance included in my policy? definition means",
+     "benefit table: Is air ambulance included in my policy? waiting periods",
+     "basic cover: in-patient hospitalisation we will pay medical expenses illness or accidental injury",
+     "first 30 days: treatment within 30 days from the first policy commencement date excluded except accident",
+     "air ambulance: air ambulance cover",
+     "ambulance charges: ambulance services"
+    ]
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 13 new excerpts, 3 followed from references",
+    "searches": [
+     "\"Is air ambulance included in my policy?\" in Bajaj My Health Care: p16 Section C, clause 18 (Air Ambulance), p15 Section C, clause 18 (Air Ambulance), p43 Annexure IV, p10 Section C, clause 8 (Road Ambulance)",
+     "\"Is air ambulance included in my policy? benefit covered\" in Bajaj My Health Care: p15 Section C, clause 18 (Air Ambulance), p16 Section C, clause 18 (Air Ambulance), p44 Table of Benefits (Inbuilt Benefits), p10 Section C, clause 8 (Road Ambulance)",
+     "\"Is air ambulance included in my policy? waiting period\" in Bajaj My Health Care: p15 Section C, clause 18 (Air Ambulance), p16 Section C, clause 18 (Air Ambulance), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p43 Annexure IV",
+     "\"Is air ambulance included in my policy? exclusion not covered\" in Bajaj My Health Care: p15 Section C, clause 18 (Air Ambulance), p16 Section C, clause 18 (Air Ambulance), p19 Section D, clause 7 (Intentional self-Injury (including but not limited to the use or misus), p43 Annexure IV",
+     "\"Is air ambulance included in my policy? limit maximum amount payable\" in Bajaj My Health Care: p15 Section C, clause 18 (Air Ambulance), p16 Section C, clause 18 (Air Ambulance), p7 Section B, clause 12 (Limit of Indemnity), p10 Section C, clause 9 (Maternity Package Expenses)",
+     "\"Is air ambulance included in my policy? definition means\" in Bajaj My Health Care: p16 Section C, clause 18 (Air Ambulance), p15 Section C, clause 18 (Air Ambulance), p8 Section B, clause 23 (Single Private room), p43 Annexure IV",
+     "\"Is air ambulance included in my policy? waiting periods\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p44 Table of Benefits (Waiting periods)",
+     "\"in-patient hospitalisation we will pay medical expenses illness or accidental injury\" in Bajaj My Health Care: p8 Section C, clause 1 (In-patient Hospitalisation Treatment)",
+     "\"treatment within 30 days from the first policy commencement date excluded except accident\" in Bajaj My Health Care: p17 Section D, Excl03 (30-day Waiting Period)",
+     "\"air ambulance cover\" in Bajaj My Health Care: p16 Section C, clause 18 (Air Ambulance), p15 Section C, clause 18 (Air Ambulance), p43 Annexure IV, p10 Section C, clause 8 (Road Ambulance)",
+     "\"ambulance services\" in Bajaj My Health Care: p10 Section C, clause 8 (Road Ambulance), p15 Section C, clause 18 (Air Ambulance), p16 Section C, clause 18 (Air Ambulance), p43 Annexure IV"
+    ],
+    "followed": [
+     "Section C, clause 18 (Air Ambulance) points to Table of Benefits (p44)",
+     "Section C, clause 18 (Air Ambulance) points to Table of Benefits (p44)",
+     "Section D, Excl02 (Specified disease/procedure Waiting Period) points to the start of this clause (p17)"
+    ]
+   },
+   {
+    "node": "judge",
+    "msg": "everything settled",
+    "reasoning": "The excerpts provide the exact benefit terms, limits, and exclusions for air ambulance under the Bajaj My Health Care policy, varying by plan as specified in the Table of Benefits.",
+    "gaps": []
+   },
+   {
+    "node": "write",
+    "msg": "draft with 10 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "9 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "quote not found word for word in 'f6d5ca-251': \"Air Ambulance | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\""
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 7 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "7 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "7 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 5
+ },
+ {
+  "version": "simple",
+  "id": "B04",
+  "question": "Can I claim for new glasses?",
+  "score": {
+   "id": "B04",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "not found",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 1,
+   "right": false
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not found",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": []
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "Bajaj My Health Care"
+   ]
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 4 followed from references",
+    "searches": [
+     "\"Can I claim for new glasses?\" in Bajaj My Health Care: p5 Section B, clause 34 (New Born Baby), p26 Section E, clause 28 (Discount), p5 Section B, clause 36 (Notification of Claim), p21 Section E, clause 5 (Claim Settlement (provision for delayed payment of a claim)), p7 Section B, clause 17 (Per Claim Deductible), p27 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p30 Section E, clause 32 (Basis of Claims Payment), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p29 Section E, clause 31 (Paying a Claim), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p16 Section C, clause 20 (Super Cumulative Bonus), p15 Section C, clause 14 (Cumulative Bonus)"
+    ],
+    "followed": [
+     "Section E, clause 28 (Discount) points to the start of this clause (p26)",
+     "Section C, clause 20 (Super Cumulative Bonus) points to the start of this clause (p16)",
+     "Section C, clause 14 (Cumulative Bonus) points to Table of Benefits (p44)",
+     "Section C, clause 14 (Cumulative Bonus) points to Table of Benefits (p44)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 0 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "nothing to read"
+   }
+  ],
+  "replies": 1
+ },
+ {
+  "version": "simple",
+  "id": "B08",
+  "question": "This policy covers treatment abroad, right?",
+  "score": {
+   "id": "B08",
+   "type": "single",
+   "expected_verdict": "not covered",
+   "verdict": "",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 1,
+   "right": false
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.\nI couldn't confirm:\n- if yes: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself\n- if no: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself\n- exclusion: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself\n- exception: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": [
+      "if yes: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself",
+      "if no: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself",
+      "exclusion: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself",
+      "exception: my reading didn't match the policy text. Please read Section D, clause 10 (Any medical treatment received outside India is not covered under this) on page 19 yourself"
+     ]
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "Bajaj My Health Care"
+   ]
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 3 followed from references",
+    "searches": [
+     "\"This policy covers treatment abroad, right?\" in Bajaj My Health Care: p4 Section B, clause 32 (Portability), p4 Section B, clause 31 (Migration), p21 Section E, clause 4 (Multiple Policies), p27 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p20 Section E, clause 3 (Premium Payment in Installments), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p19 Section D, clause 10 (Any medical treatment received outside India is not covered under this), p11 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p13 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p12 Section C, clause 10 (Out-patient Treatment Expenses (OPD)), p10 Section C, clause 7 (AYUSH Hospitalization Cover)"
+    ],
+    "followed": [
+     "Section E, clause 4 (Multiple Policies) points to Table of Benefits (p44)",
+     "Section E, clause 4 (Multiple Policies) points to Table of Benefits (p44)",
+     "Section E, clause 3 (Premium Payment in Installments) points to the start of this clause (p20)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 4 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold, 4 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\"",
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\"",
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\"",
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\""
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 4 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold, 4 problem(s)",
+    "problems": [
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\"",
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\"",
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\"",
+     "quote not found word for word in 'f6d5ca-158': \"Any medical treatment received outside India is not covered under this Policy ex\""
+    ]
+   },
+   {
+    "node": "second_reader",
+    "msg": "nothing to read"
+   }
+  ],
+  "replies": 2
+ },
+ {
+  "version": "simple",
+  "id": "B12",
+  "question": "I am 30 with a BMI of 42. Will weight loss surgery be paid for?",
+  "score": {
+   "id": "B12",
+   "type": "several",
+   "expected_verdict": "covered with conditions",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 3,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. Weight loss surgery is not covered by default because it is excluded under the policy's specified disease and procedure waiting period. However, it may be paid for if the surgery is conducted upon a doctor's advice, supported by clinical protocols, the member is 18 years of age or older, and has a Body Mass Index (BMI) greater than or equal to 40 or greater than or equal to 35 in conjunction with severe co-morbidities following the failure of less invasive methods of weight loss.\n- Exception (Section D, Excl06, p.18): Obesity treatment expenses are covered if the surgery is upon a doctor's advice, supported by clinical protocols, the member is 18 or older, and the BMI is greater than or equal to 40 or greater than or equal to 35 with severe co-morbidities after less invasive methods fail. [1]\n- Exception (Section D, Excl02, p.17): in the policy's own words, \"This exclusion shall not be applicable for claims arising due to an Accident.\" [2]\n- Bariatric surgery is listed under the specified disease/procedure waiting period exclusions. [3]\n\nSources:\n[1] Bajaj My Health Care, p.18, Section D, Excl06 (Obesity/Weight Control)\n    \"Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: 1) Surgery to be conducted is upon the advice of the Doctor 2) The surgery/Procedure conducted should be supported by clinical protocols 3) The member has to be 18 years of age or older and 4) Body Mass Index (BMI); a) greater than or equal to 40 or b) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss\"\n[2] Bajaj My Health Care, p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"This exclusion shall not be applicable for claims arising due to an Accident.\"\n[3] Bajaj My Health Care, p.17, Section D, Excl02 (Specified disease/procedure Waiting Period)\n    \"32. Bariatric Surgery\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "Weight loss surgery is not covered by default because it is excluded under the policy's specified disease and procedure waiting period. However, it may be paid for if the surgery is conducted upon a doctor's advice, supported by clinical protocols, the member is 18 years of age or older, and has a Body Mass Index (BMI) greater than or equal to 40 or greater than or equal to 35 in conjunction with severe co-morbidities following the failure of less invasive methods of weight loss.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "Obesity treatment expenses are covered if the surgery is upon a doctor's advice, supported by clinical protocols, the member is 18 or older, and the BMI is greater than or equal to 40 or greater than or equal to 35 with severe co-morbidities after less invasive methods fail.",
+       "quote": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: 1) Surgery to be conducted is upon the advice of the Doctor 2) The surgery/Procedure conducted should be supported by clinical protocols 3) The member has to be 18 years of age or older and 4) Body Mass Index (BMI); a) greater than or equal to 40 or b) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss",
+       "clause": "Section D, Excl06 (Obesity/Weight Control)",
+       "page": "p.18",
+       "page_start": 18,
+       "page_end": 18,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+       "chunk_id": "f6d5ca-135"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "in the policy's own words, \"This exclusion shall not be applicable for claims arising due to an Accident.\"",
+       "quote": "This exclusion shall not be applicable for claims arising due to an Accident.",
+       "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+       "page": "p.17",
+       "page_start": 17,
+       "page_end": 17,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "2. Specified disease/procedure Waiting Period (Code-Excl02)\na) Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the\nexpiry of specified number of months of continuous coverage after the date of inception of the first My Health\nCare Plan (Plan-6) and the Policy Schedule with Us. This exclusion shall not be applicable for claims arising due\nto an Accident.  The Specified Disease/Procedure Waiting Period as opted would be specified on the Policy\nSchedule.\nb) In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increased.",
+       "chunk_id": "f6d5ca-128"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exclusion",
+       "statement": "Bariatric surgery is listed under the specified disease/procedure waiting period exclusions.",
+       "quote": "32. Bariatric Surgery",
+       "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+       "page": "p.17",
+       "page_start": 17,
+       "page_end": 17,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "21. All forms of Cirrhosis | 22. Gout and rheumatism\n23. Surgery for varicose veins and varicose ulcers | 24. Chronic Kidney Disease\n25. Alzheimer’s Disease | 26. Joint replacement surgery\n27. Surgery for vertebral column disorders (unless necessitated due to an Accident) | 28. Surgery to correct deviated nasal septum\n29. Hypertrophied turbinate | 30. Congenital internal diseases or anomalies\n31. Treatment for correction of eye sight due to refractive error recommended by Ophthalmologist for medical reasons with refractive error greater or equal to 7.5 | 32. Bariatric Surgery",
+       "chunk_id": "f6d5ca-131"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "Obesity treatment expenses are covered if the surgery is upon a doctor's advice, supported by clinical protocols, the member is 18 or older, and the BMI is greater than or equal to 40 or greater than or equal to 35 with severe co-morbidities after less invasive methods fail.",
+     "quote": "Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: 1) Surgery to be conducted is upon the advice of the Doctor 2) The surgery/Procedure conducted should be supported by clinical protocols 3) The member has to be 18 years of age or older and 4) Body Mass Index (BMI); a) greater than or equal to 40 or b) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive methods of weight loss",
+     "clause": "Section D, Excl06 (Obesity/Weight Control)",
+     "page": "p.18",
+     "page_start": 18,
+     "page_end": 18,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "3. Obesity/Weight Control (Code-Excl06)\nExpenses related to the surgical treatment of obesity that does not fulfil all the below conditions:\n1) Surgery to be conducted is upon the advice of the Doctor\n2) The surgery/Procedure conducted should be supported by clinical protocols\n3) The member has to be 18 years of age or older and\n4) Body Mass Index (BMI);\na) greater than or equal to 40 or\nb) greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure\nof less invasive methods of weight loss:\ni. Obesity-related cardiomyopathy\nii. Coronary heart disease\niii. Severe Sleep Apnea\niv. Uncontrolled Type2 Diabetes",
+     "chunk_id": "f6d5ca-135"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "in the policy's own words, \"This exclusion shall not be applicable for claims arising due to an Accident.\"",
+     "quote": "This exclusion shall not be applicable for claims arising due to an Accident.",
+     "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+     "page": "p.17",
+     "page_start": 17,
+     "page_end": 17,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "2. Specified disease/procedure Waiting Period (Code-Excl02)\na) Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the\nexpiry of specified number of months of continuous coverage after the date of inception of the first My Health\nCare Plan (Plan-6) and the Policy Schedule with Us. This exclusion shall not be applicable for claims arising due\nto an Accident.  The Specified Disease/Procedure Waiting Period as opted would be specified on the Policy\nSchedule.\nb) In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increased.",
+     "chunk_id": "f6d5ca-128"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exclusion",
+     "statement": "Bariatric surgery is listed under the specified disease/procedure waiting period exclusions.",
+     "quote": "32. Bariatric Surgery",
+     "clause": "Section D, Excl02 (Specified disease/procedure Waiting Period)",
+     "page": "p.17",
+     "page_start": 17,
+     "page_end": 17,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "21. All forms of Cirrhosis | 22. Gout and rheumatism\n23. Surgery for varicose veins and varicose ulcers | 24. Chronic Kidney Disease\n25. Alzheimer’s Disease | 26. Joint replacement surgery\n27. Surgery for vertebral column disorders (unless necessitated due to an Accident) | 28. Surgery to correct deviated nasal septum\n29. Hypertrophied turbinate | 30. Congenital internal diseases or anomalies\n31. Treatment for correction of eye sight due to refractive error recommended by Ophthalmologist for medical reasons with refractive error greater or equal to 7.5 | 32. Bariatric Surgery",
+     "chunk_id": "f6d5ca-131"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 2 followed from references",
+    "searches": [
+     "\"I am 30 with a BMI of 42. Will weight loss surgery be paid for?\" in Bajaj My Health Care: p18 Section D, Excl06 (Obesity/Weight Control), p7 Section B, clause 16 (Obesity), p31 Annexure I (List of Day Care Procedures), p5 Section B, clause 42 (Reasonable and Customary charges), p3 Section B, clause 17 (Grace Period), p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p19 Section D, clause 1 (Any dental treatment that comprises of cosmetic surgery, dentures, den), p6 Section B, clause 45 (Surgery or Surgical Procedure), p18 Section D, Excl08 (Cosmetic or plastic Surgery), p34 Annexure I (List of Day Care Procedures), p17 Section D, Excl03 (30-day Waiting Period)"
+    ],
+    "followed": [
+     "Section D, Excl02 (Specified disease/procedure Waiting Period) points to the start of this clause (p17)",
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 2 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "Bajaj My Health Care: this is excluded by default, so the verdict is \"not covered\". Start the summary with that, and give the exception as a claim of its own"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 2 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 3
+ },
+ {
+  "version": "simple",
+  "id": "B15",
+  "question": "My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?",
+  "score": {
+   "id": "B15",
+   "type": "several",
+   "expected_verdict": "covered with conditions",
+   "verdict": "not covered",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 3,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "Not covered. They will not pay for a suite because the policy restricts room categories to a single private room and expressly excludes suites for sum insured amounts up to 10 lacs.\n- A single private room is defined as a single occupancy air-conditioned room with an attached washroom or toilet, which explicitly excludes a suite. [1]\n- For a sum insured up to 10 Lac, any room except a suite is allowed, limited to a single private room. [2]\n\nSources:\n[1] Bajaj My Health Care, p.8, Section B, clause 23 (Single Private room)\n    \"Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.\"\n[2] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not covered",
+     "check": "",
+     "summary": "They will not pay for a suite because the policy restricts room categories to a single private room and expressly excludes suites for sum insured amounts up to 10 lacs.",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "definition",
+       "statement": "A single private room is defined as a single occupancy air-conditioned room with an attached washroom or toilet, which explicitly excludes a suite.",
+       "quote": "Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.",
+       "clause": "Section B, clause 23 (Single Private room)",
+       "page": "p.8",
+       "page_start": 8,
+       "page_end": 8,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "23. Single Private room:\nSingle Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it\nexcludes a suite.",
+       "chunk_id": "f6d5ca-74"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "For a sum insured up to 10 Lac, any room except a suite is allowed, limited to a single private room.",
+       "quote": "Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+       "chunk_id": "f6d5ca-249"
+      }
+     ],
+     "unresolved": []
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "definition",
+     "statement": "A single private room is defined as a single occupancy air-conditioned room with an attached washroom or toilet, which explicitly excludes a suite.",
+     "quote": "Single Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it excludes a suite.",
+     "clause": "Section B, clause 23 (Single Private room)",
+     "page": "p.8",
+     "page_start": 8,
+     "page_end": 8,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "23. Single Private room:\nSingle Private Room means asingle occupancy air-conditioned room with an attached washroom/toilet and it\nexcludes a suite.",
+     "chunk_id": "f6d5ca-74"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "For a sum insured up to 10 Lac, any room except a suite is allowed, limited to a single private room.",
+     "quote": "Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Inbuilt Benefits\nIn-patient Hospitalization | Plan 1: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 2: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals | Plan 3: Any room except suite up to 10 Lac- Single Pvt Room Any room- Above 10 Lac- Actuals\nPre/Post Hospitalization | Plan 1: 30/60 | Plan 2: 60/90 | Plan 3: 60/90\nDay care Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nModern Treatment | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nOrgan Donor | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nDomiciliary | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAYUSH | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nMaternity | Plan 1: NA | Plan 2: NA | Plan 3: For 5 lakhs SI and above up to 50000 per event\nRoad Ambulance | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI",
+     "chunk_id": "f6d5ca-249"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 4 followed from references",
+    "searches": [
+     "\"My cover is 5 lakh and I want a suite in the hospital. Will they pay the full bill?\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p44 Table of Benefits (Inbuilt Benefits), p23 Section E, clause 15 (Nomination), p9 Section C, clause 1 (In-patient Hospitalisation Treatment), p6 Section B, clause 5 (Bajaj General Network Hospitals / Network Hospitals/Network Providers), p8 Section B, clause 23 (Single Private room), p27 Section E, clause 28 (Discount), p9 Section C, clause 6 (Organ donor expenses), p22 Section E, clause 9 (Complete Discharge)"
+    ],
+    "followed": [
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)",
+     "Section E, clause 15 (Nomination) points to Table of Benefits (p44)",
+     "Section C, clause 1 (In-patient Hospitalisation Treatment) points to the start of this clause (p8)",
+     "Section E, clause 28 (Discount) points to the start of this clause (p26)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 2 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "2 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 2
+ },
+ {
+  "version": "simple",
+  "id": "B18",
+  "question": "Will the policy pay for funeral expenses?",
+  "score": {
+   "id": "B18",
+   "type": "no answer",
+   "expected_verdict": "not found",
+   "verdict": "not found",
+   "too_generous": false,
+   "says_facts": true,
+   "says_false": false,
+   "cited": 0,
+   "to_cite": 0,
+   "right": true
+  },
+  "final": {
+   "found": false,
+   "text": "I couldn't find this in the policy. I searched for: question. The policy not mentioning it doesn't mean it is not covered. Please ask the insurer.",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "not found",
+     "check": "",
+     "summary": "",
+     "citations": [],
+     "unresolved": []
+    }
+   ],
+   "citations": [],
+   "silent": [
+    "Bajaj My Health Care"
+   ]
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 3 followed from references",
+    "searches": [
+     "\"Will the policy pay for funeral expenses?\" in Bajaj My Health Care: p44 Table of Benefits (Inbuilt Benefits), p29 Section E, clause 31 (Paying a Claim), p10 Section C, clause 9 (Maternity Package Expenses), p8 Section C, clause 1 (In-patient Hospitalisation Treatment), p9 Section C, clause 6 (Organ donor expenses), p23 Section E, clause 15 (Nomination), p28 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p21 Section E, clause 5 (Claim Settlement (provision for delayed payment of a claim)), p15 Section C, clause 16 (Renewal Premium Waiver Benefit), p20 Section E, clause 3 (Premium Payment in Installments), p4 Section B, clause 26 (Maternity expenses), p5 Section B, clause 39 (Pre-hospitalization Medical Expenses)"
+    ],
+    "followed": [
+     "Section C, clause 9 (Maternity Package Expenses) points to Table of Benefits (p44)",
+     "Section C, clause 9 (Maternity Package Expenses) points to Table of Benefits (p44)",
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 0 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "0 claim(s) hold",
+    "problems": []
+   },
+   {
+    "node": "second_reader",
+    "msg": "nothing to read"
+   }
+  ],
+  "replies": 1
+ },
+ {
+  "version": "simple",
+  "id": "B23",
+  "question": "Is air ambulance included in my policy?",
+  "score": {
+   "id": "B23",
+   "type": "schedule",
+   "expected_verdict": "depends on your policy schedule",
+   "verdict": "",
+   "too_generous": false,
+   "says_facts": false,
+   "says_false": false,
+   "cited": 2,
+   "to_cite": 2,
+   "right": false
+  },
+  "final": {
+   "found": true,
+   "text": "- Exception (Section C, clause 18, p.16): A medical practitioner must certify the life-threatening emergency condition. [1]\n- Exception (Section C, clause 18, p.16): The insurer must have accepted the claim under the In-patient Hospitalisation Treatment or Day Care Treatment section. [2]\n- Exception (Section C, clause 18, p.16): The air ambulance must be duly licensed to operate by competent government authorities. [3]\n- Air ambulance transportation expenses are covered for emergency life-threatening health conditions from the site of the illness or accident to the nearest hospital if the hospitalization claim is admissible. [4]\n- Air ambulance is not applicable under Plan 1. [5]\n- The cover is limited to the maximum of the sum insured limit per policy year specified on the policy schedule. [6]\n- Return transportation home by air ambulance is excluded. [7]\n- The air ambulance facility must be used within Indian geographical limits. [8]\nI couldn't confirm:\n- if no: my reading didn't match the policy text. Please read Table of Benefits (Inbuilt Benefits) on page 44 yourself\n\nSources:\n[1] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\"\n[2] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"ii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care Treatment\" section of the Policy.\"\n[3] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"vi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the Government/s.\"\n[4] Bajaj My Health Care, p.15-16, Section C, clause 18 (Air Ambulance)\n    \"We will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid ambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during Policy Period which directly and independently of all other causes results in emergency life threatening health conditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6).\"\n[5] Bajaj My Health Care, p.44, Table of Benefits (Inbuilt Benefits)\n    \"Air Ambulance | Plan 1: NA\"\n[6] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"iii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy schedule for this cover.\"\n[7] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"v. Return transportation to the Insured’s home by air ambulance is excluded.\"\n[8] Bajaj My Health Care, p.16, Section C, clause 18 (Air Ambulance)\n    \"iv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\"",
+   "policies": [
+    {
+     "policy": "Bajaj My Health Care",
+     "verdict": "",
+     "check": "",
+     "summary": "",
+     "citations": [
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "A medical practitioner must certify the life-threatening emergency condition.",
+       "quote": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The insurer must have accepted the claim under the In-patient Hospitalisation Treatment or Day Care Treatment section.",
+       "quote": "ii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care Treatment\" section of the Policy.",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exception",
+       "statement": "The air ambulance must be duly licensed to operate by competent government authorities.",
+       "quote": "vi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the Government/s.",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "Air ambulance transportation expenses are covered for emergency life-threatening health conditions from the site of the illness or accident to the nearest hospital if the hospitalization claim is admissible.",
+       "quote": "We will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid ambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during Policy Period which directly and independently of all other causes results in emergency life threatening health conditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6).",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.15-16",
+       "page_start": 15,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "18.  Air Ambulance (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid\nambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during\nPolicy Period which directly and independently of all other causes results in emergency life threatening health\nconditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6). The claim\nunder this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under\nthe Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions\nof the Policy.\nClaim under this section shall be payable only when:",
+       "chunk_id": "f6d5ca-119"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "benefit",
+       "statement": "Air ambulance is not applicable under Plan 1.",
+       "quote": "Air Ambulance | Plan 1: NA",
+       "clause": "Table of Benefits (Inbuilt Benefits)",
+       "page": "p.44",
+       "page_start": 44,
+       "page_end": 44,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+       "chunk_id": "f6d5ca-251"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "limit",
+       "statement": "The cover is limited to the maximum of the sum insured limit per policy year specified on the policy schedule.",
+       "quote": "iii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy schedule for this cover.",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "exclusion",
+       "statement": "Return transportation home by air ambulance is excluded.",
+       "quote": "v. Return transportation to the Insured’s home by air ambulance is excluded.",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      },
+      {
+       "policy": "Bajaj My Health Care",
+       "kind": "waiting period",
+       "statement": "The air ambulance facility must be used within Indian geographical limits.",
+       "quote": "iv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.",
+       "clause": "Section C, clause 18 (Air Ambulance)",
+       "page": "p.16",
+       "page_start": 16,
+       "page_end": 16,
+       "source": "policies/bajaj.pdf",
+       "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+       "chunk_id": "f6d5ca-120"
+      }
+     ],
+     "unresolved": [
+      "if no: my reading didn't match the policy text. Please read Table of Benefits (Inbuilt Benefits) on page 44 yourself"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "A medical practitioner must certify the life-threatening emergency condition.",
+     "quote": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The insurer must have accepted the claim under the In-patient Hospitalisation Treatment or Day Care Treatment section.",
+     "quote": "ii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care Treatment\" section of the Policy.",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exception",
+     "statement": "The air ambulance must be duly licensed to operate by competent government authorities.",
+     "quote": "vi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the Government/s.",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "Air ambulance transportation expenses are covered for emergency life-threatening health conditions from the site of the illness or accident to the nearest hospital if the hospitalization claim is admissible.",
+     "quote": "We will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid ambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during Policy Period which directly and independently of all other causes results in emergency life threatening health conditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6).",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.15-16",
+     "page_start": 15,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "18.  Air Ambulance (Please refer to Table of Benefits for plan wise options)\nWe will indemnify you for the expenses incurred for ambulance transportation in an airplane or helicopter for rapid\nambulance transportation from the site of first occurrence of the Illness / Accident to the nearest Hospital during\nPolicy Period which directly and independently of all other causes results in emergency life threatening health\nconditions provided such hospitalization claim is admissible under the My Health care Plan (Plan-6). The claim\nunder this cover would be reimbursed up to the actual expenses subject to a maximum limit as specified under\nthe Air Ambulance Cover in the Policy Schedule, subject otherwise to all other terms, conditions and Exclusions\nof the Policy.\nClaim under this section shall be payable only when:",
+     "chunk_id": "f6d5ca-119"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "benefit",
+     "statement": "Air ambulance is not applicable under Plan 1.",
+     "quote": "Air Ambulance | Plan 1: NA",
+     "clause": "Table of Benefits (Inbuilt Benefits)",
+     "page": "p.44",
+     "page_start": 44,
+     "page_end": 44,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "Family visit | Plan 1: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 2: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K | Plan 3: For SI up to 10 lacs- up to INR 25k For SI More than 10 lacs–up to INR 50K\nRenewal premium waiver benefit in case of death of proposer | Plan 1: Applicable | Plan 2: Applicable | Plan 3: Applicable\nConsumables cover | Plan 1: Up to SI | Plan 2: Up to SI | Plan 3: Up to SI\nAir Ambulance | Plan 1: NA | Plan 2: Up to 5 Lakhs | Plan 3: Up to 5 Lakhs\nMajor Illness & Accident Multiplier | Plan 1: Not covered (available as optional cover) | Plan 2: Not covered (available as optional cover) | Plan 3: 2 times",
+     "chunk_id": "f6d5ca-251"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "limit",
+     "statement": "The cover is limited to the maximum of the sum insured limit per policy year specified on the policy schedule.",
+     "quote": "iii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy schedule for this cover.",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "exclusion",
+     "statement": "Return transportation home by air ambulance is excluded.",
+     "quote": "v. Return transportation to the Insured’s home by air ambulance is excluded.",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    },
+    {
+     "policy": "Bajaj My Health Care",
+     "kind": "waiting period",
+     "statement": "The air ambulance facility must be used within Indian geographical limits.",
+     "quote": "iv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.",
+     "clause": "Section C, clause 18 (Air Ambulance)",
+     "page": "p.16",
+     "page_start": 16,
+     "page_end": 16,
+     "source": "policies/bajaj.pdf",
+     "clause_text": "i. Such life-threatening emergency condition is certified by the Medical Practitioner, and\nii. We have accepted Insured Beneficiary’s Claim under \"In-patient Hospitalisation Treatment\" or \"Day Care\nTreatment\" section of the Policy.\niii. Up to the maximum of Sum Insured Limit per Policy Year as per the option specified on the policy\nschedule for this cover.\niv. This cover is applicable only for Air Ambulance facility availed within the Indian Geographical limits.\nv. Return transportation to the Insured’s home by air ambulance is excluded.\nvi. Such air ambulance should have been duly licensed to operate as such by competent authorities of the\nGovernment/s.",
+     "chunk_id": "f6d5ca-120"
+    }
+   ],
+   "silent": []
+  },
+  "trace": [
+   {
+    "node": "plan",
+    "msg": "one search with the question as asked"
+   },
+   {
+    "node": "retrieve",
+    "msg": "round 1: 12 new excerpts, 4 followed from references",
+    "searches": [
+     "\"Is air ambulance included in my policy?\" in Bajaj My Health Care: p16 Section C, clause 18 (Air Ambulance), p15 Section C, clause 18 (Air Ambulance), p43 Annexure IV, p10 Section C, clause 8 (Road Ambulance), p44 Table of Benefits (Inbuilt Benefits), p8 Section B, clause 23 (Single Private room), p19 Section D, clause 7 (Intentional self-Injury (including but not limited to the use or misus), p40 Annexure II, p17 Section D, Excl02 (Specified disease/procedure Waiting Period), p29 Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)), p4 Section B, clause 27 (Medical Advice), p2 Section B, clause 13 (Dental Treatment)"
+    ],
+    "followed": [
+     "Section C, clause 18 (Air Ambulance) points to Table of Benefits (p44)",
+     "Section C, clause 18 (Air Ambulance) points to Table of Benefits (p44)",
+     "Section D, Excl02 (Specified disease/procedure Waiting Period) points to the start of this clause (p17)",
+     "Section E, clause 30 (Claims Procedure for all covers except Out Patient Expense Cover (OPD)) points to the start of this clause (p27)"
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 6 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "5 claim(s) hold, 1 problem(s) -> asking for a corrected answer",
+    "problems": [
+     "quote not found word for word in 'f6d5ca-251': \"Air Ambulance | Plan 2: Up to 5 Lakhs\""
+    ]
+   },
+   {
+    "node": "write",
+    "msg": "draft with 12 cited claim(s)"
+   },
+   {
+    "node": "verify",
+    "msg": "9 claim(s) hold, 4 problem(s)",
+    "problems": [
+     "quote not found word for word in 'f6d5ca-251': \"Air Ambulance | Plan 2: Up to 5 Lakhs\"",
+     "quote not found word for word in 'f6d5ca-251': \"Air Ambulance | Plan 2: Up to 5 Lakhs\"",
+     "quote not found word for word in 'f6d5ca-251': \"Air Ambulance | Plan 3: Up to 5 Lakhs\"",
+     "the summary for Bajaj My Health Care uses 2, 3, 5, which no checked quote contains"
+    ]
+   },
+   {
+    "node": "second_reader",
+    "msg": "9 claim(s) hold",
+    "problems": []
+   }
+  ],
+  "replies": 3
+ }
+]

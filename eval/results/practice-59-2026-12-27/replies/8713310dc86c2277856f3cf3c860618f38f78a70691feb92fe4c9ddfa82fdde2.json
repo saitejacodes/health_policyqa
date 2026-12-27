@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":[],"sub_queries":[{"facet":"maternity expenses","query":"maternity expenses C-section delivery coverage"},{"facet":"waiting period","query":"maternity waiting period continuous coverage"},{"facet":"sum insured limit","query":"maternity sub-limit delivery expenses"}]}

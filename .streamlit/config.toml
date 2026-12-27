@@ -1,0 +1,6 @@
+[server]
+address = "localhost"  # this computer only, because the page has no login
+maxUploadSize = 50  # MB, the same as MAX_MB in policyqa/ingest.py
+
+[client]
+showErrorDetails = "none"  # never show a stack trace to a visitor

@@ -1,0 +1,802 @@
+{
+ "do I get anything extra for years I never made a claim": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "no claim bonus",
+    "query": "no claim bonus cumulative bonus"
+   },
+   {
+    "facet": "claim-free years",
+    "query": "cumulative bonus policy year without claim"
+   }
+  ]
+ },
+ "I used up all my cover this year, will it fill up again": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "recharge",
+    "query": "no claim bonus"
+   },
+   {
+    "facet": "restoration",
+    "query": "restoration of sum insured"
+   },
+   {
+    "facet": "refill",
+    "query": "automatic replenishment of sum insured"
+   }
+  ]
+ },
+ "medicines I buy after I come home from hospital": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "post-hospitalization medical expenses",
+    "query": "post-hospitalization medical expenses"
+   },
+   {
+    "facet": "medicines after discharge",
+    "query": "post hospitalization medication"
+   }
+  ]
+ },
+ "gloves, syringes and masks on my hospital bill": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "consumables",
+    "query": "non-medical expenses"
+   },
+   {
+    "facet": "hospitalisation expenses",
+    "query": "sundries and accessories"
+   }
+  ]
+ },
+ "operation done by a robot": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "robotic surgery",
+    "query": "robotic surgery"
+   },
+   {
+    "facet": "advanced procedures",
+    "query": "minimally invasive surgery"
+   }
+  ]
+ },
+ "small operation and I went home the same evening": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "day care treatment",
+    "query": "day care procedure"
+   },
+   {
+    "facet": "hospitalization",
+    "query": "24 hours hospitalization"
+   }
+  ]
+ },
+ "admitted to a homeopathy hospital": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "alternative treatment",
+    "query": "Ayush treatment homeopathy hospitalization"
+   },
+   {
+    "facet": "hospital definition",
+    "query": "hospital definition AYUSH hospital network"
+   }
+  ]
+ },
+ "my brother flying in to be with me while I am admitted": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "companion cover",
+    "query": "attendant allowance"
+   },
+   {
+    "facet": "room rent limit",
+    "query": "hospitalization expenses"
+   }
+  ]
+ },
+ "wheelchair or crutches": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "medical equipment",
+    "query": "durable medical equipment"
+   },
+   {
+    "facet": "assistive devices",
+    "query": "walking aids crutches wheelchair"
+   }
+  ]
+ },
+ "fixed cash for each day I am in hospital": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "daily cash benefit",
+    "query": "hospital daily cash allowance"
+   },
+   {
+    "facet": "hospitalization cash benefit",
+    "query": "daily hospital cash"
+   }
+  ]
+ },
+ "nurse looking after me at my house after an operation": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "home nursing",
+    "query": "home nursing"
+   },
+   {
+    "facet": "post-hospitalization care",
+    "query": "post-hospitalization nursing expenses"
+   }
+  ]
+ },
+ "I changed my mind a few days after buying, want full refund": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "free look period",
+    "query": "free look period cancellation refund"
+   },
+   {
+    "facet": "cancellation",
+    "query": "policy cancellation premium refund"
+   }
+  ]
+ },
+ "I fall sick on holiday in America": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "international coverage",
+    "query": "emergency hospitalization abroad"
+   },
+   {
+    "facet": "geographical limits",
+    "query": "worldwide cover"
+   }
+  ]
+ },
+ "only went in for tests, they found nothing": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "diagnostic tests",
+    "query": "investigation and evaluation"
+   },
+   {
+    "facet": "outpatient diagnostics",
+    "query": "diagnostic procedures not leading to hospitalization"
+   }
+  ]
+ },
+ "old person needs someone to bathe and feed him": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "custodial care",
+    "query": "custodial care"
+   },
+   {
+    "facet": "attendant allowance",
+    "query": "attendant allowance"
+   },
+   {
+    "facet": "home nursing",
+    "query": "home nursing care"
+   }
+  ]
+ },
+ "got hurt while committing a robbery": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "exclusions",
+    "query": "illegal act exclusion"
+   },
+   {
+    "facet": "exclusions",
+    "query": "breach of law"
+   }
+  ]
+ },
+ "the hospital is on your blacklist": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "network hospital",
+    "query": "blacklisted hospital"
+   },
+   {
+    "facet": "network hospital",
+    "query": "non-network hospital provider list"
+   }
+  ]
+ },
+ "spa and nature cure stay": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "alternative treatments",
+    "query": "naturopathy"
+   },
+   {
+    "facet": "excluded expenses",
+    "query": "spa and health hydro"
+   }
+  ]
+ },
+ "new therapy that doctors have not proven yet": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "exclusions",
+    "query": "experimental treatment"
+   },
+   {
+    "facet": "exclusions",
+    "query": "unproven efficacy"
+   },
+   {
+    "facet": "exclusions",
+    "query": "investigational therapy"
+   }
+  ]
+ },
+ "operation to stop having more children": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "maternity and family planning",
+    "query": "voluntary sterilization"
+   },
+   {
+    "facet": "specific exclusions",
+    "query": "sterilization procedure"
+   }
+  ]
+ },
+ "injured in a war": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "exclusions",
+    "query": "war and nuclear perils exclusion"
+   },
+   {
+    "facet": "coverage",
+    "query": "war risk coverage"
+   }
+  ]
+ },
+ "false teeth and gum treatment": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "dental treatment",
+    "query": "dental treatment expenses"
+   },
+   {
+    "facet": "dentures",
+    "query": "artificial teeth dentures"
+   }
+  ]
+ },
+ "machine to help me hear": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "hearing aid",
+    "query": "hearing aid expenses"
+   },
+   {
+    "facet": "medical appliance",
+    "query": "externally worn appliance"
+   }
+  ]
+ },
+ "covid and flu jabs": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "vaccination expenses",
+    "query": "vaccination expenses"
+   },
+   {
+    "facet": "immunization coverage",
+    "query": "immunization"
+   }
+  ]
+ },
+ "child born with a deformed hand": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "congenital anomaly",
+    "query": "congenital internal external anomaly"
+   },
+   {
+    "facet": "newborn coverage",
+    "query": "newborn baby cover"
+   }
+  ]
+ },
+ "can I pay for the policy monthly": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "premium payment frequency",
+    "query": "installment premium payment mode monthly"
+   },
+   {
+    "facet": "payment options",
+    "query": "payment of premium frequency monthly half-yearly quarterly"
+   }
+  ]
+ },
+ "I have health insurance from two companies, who pays": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "contribution clause",
+    "query": "contribution clause"
+   },
+   {
+    "facet": "multiple policies",
+    "query": "insurance under more than one policy"
+   }
+  ]
+ },
+ "how many days will you take to pay me": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "claim settlement period",
+    "query": "time taken to settle claims"
+   },
+   {
+    "facet": "reimbursement timeline",
+    "query": "payment of claim"
+   }
+  ]
+ },
+ "what if you stop selling this plan": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "withdrawal of policy",
+    "query": "withdrawal of policy"
+   },
+   {
+    "facet": "migration and modification",
+    "query": "migration of policy"
+   }
+  ]
+ },
+ "after how many years can you no longer question my old answers": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "moratorium period",
+    "query": "moratorium period"
+   },
+   {
+    "facet": "non-disclosure time limit",
+    "query": "fraud misrepresentation non-disclosure period"
+   }
+  ]
+ },
+ "someone gave fake bills": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "fraudulent claims",
+    "query": "fraud misrepresentation false statement"
+   },
+   {
+    "facet": "claim rejection",
+    "query": "forfeiture of claims fraudulent documents"
+   }
+  ]
+ },
+ "who gets the money if I die": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "nominee",
+    "query": "nominee death claim payment beneficiary"
+   },
+   {
+    "facet": "claim settlement",
+    "query": "payment of claim in case of death of insured"
+   }
+  ]
+ },
+ "will the price go up later": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "premium revision",
+    "query": "renewal premium revision"
+   },
+   {
+    "facet": "loading",
+    "query": "premium loading"
+   }
+  ]
+ },
+ "add my new wife to the plan": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "dependent addition",
+    "query": "addition of spouse"
+   },
+   {
+    "facet": "mid term inclusion",
+    "query": "inclusion of newly married spouse"
+   }
+  ]
+ },
+ "switch to a different plan of the same company": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "migration",
+    "query": "migration of policy"
+   },
+   {
+    "facet": "portability",
+    "query": "portability option"
+   },
+   {
+    "facet": "renewal",
+    "query": "renewal and shift to another plan"
+   }
+  ]
+ },
+ "which papers do I send to get my money": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "claim procedure",
+    "query": "claim documents required"
+   },
+   {
+    "facet": "reimbursement",
+    "query": "reimbursement claim form documents"
+   }
+  ]
+ },
+ "hospital sends the bill straight to you, I pay nothing": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "cashless hospitalization",
+    "query": "cashless hospitalization network hospital settlement"
+   },
+   {
+    "facet": "direct settlement",
+    "query": "direct payment claim settlement hospital"
+   }
+  ]
+ },
+ "free yearly body checkup": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "health check-up",
+    "query": "preventive health check-up"
+   },
+   {
+    "facet": "annual health check",
+    "query": "free annual health check-up"
+   }
+  ]
+ },
+ "talk to a doctor on the phone": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "teleconsultation",
+    "query": "teleconsultation"
+   },
+   {
+    "facet": "virtual consultation",
+    "query": "virtual consultation"
+   }
+  ]
+ },
+ "lump sum if I get cancer": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "critical illness benefit",
+    "query": "critical illness cover lump sum payment cancer"
+   },
+   {
+    "facet": "sum insured payout",
+    "query": "defined benefit malignant cancer"
+   }
+  ]
+ },
+ "money if I lose a leg in a crash": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "accidental death and dismemberment",
+    "query": "loss of limb accident benefit"
+   },
+   {
+    "facet": "personal accident cover",
+    "query": "permanent total disablement compensation"
+   }
+  ]
+ },
+ "points for walking every day": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "wellness rewards",
+    "query": "wellness program health rewards step count walking"
+   }
+  ]
+ },
+ "I live in a small town, do I pay less": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "zone pricing",
+    "query": "zone classification premium tier"
+   },
+   {
+    "facet": "location discount",
+    "query": "tier 2 tier 3 city discount"
+   }
+  ]
+ },
+ "which city's court do we go to": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "jurisdiction",
+    "query": "legal jurisdiction"
+   },
+   {
+    "facet": "legal proceedings",
+    "query": "court of competent jurisdiction"
+   }
+  ]
+ },
+ "settle a fight without going to court": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "dispute resolution",
+    "query": "grievance redressal"
+   },
+   {
+    "facet": "arbitration",
+    "query": "arbitration clause"
+   },
+   {
+    "facet": "ombudsman",
+    "query": "insurance ombudsman"
+   }
+  ]
+ },
+ "my address and phone number changed": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "contact details",
+    "query": "change of address"
+   },
+   {
+    "facet": "contact details",
+    "query": "update contact information"
+   }
+  ]
+ },
+ "my doctor is also my cousin": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "family member as medical practitioner",
+    "query": "immediate family member as treating physician"
+   },
+   {
+    "facet": "conflict of interest",
+    "query": "medical practitioner related to insured"
+   }
+  ]
+ },
+ "does my father-in-law count as family": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "family definition",
+    "query": "dependent family members definition"
+   },
+   {
+    "facet": "eligible family members",
+    "query": "family definition father-in-law"
+   }
+  ]
+ },
+ "the part of the bill I must share": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "copayment",
+    "query": "co-payment"
+   },
+   {
+    "facet": "deductible",
+    "query": "deductible"
+   },
+   {
+    "facet": "cost sharing",
+    "query": "insured share"
+   }
+  ]
+ },
+ "hospital charged much more than others nearby": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "reasonable and customary charges",
+    "query": "reasonable and customary charges"
+   },
+   {
+    "facet": "room rent and proportionate charges",
+    "query": "proportionate deduction"
+   }
+  ]
+ },
+ "does my cover grow as prices rise every year": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "cumulative bonus",
+    "query": "cumulative bonus increase in sum insured"
+   },
+   {
+    "facet": "inflation protection",
+    "query": "sum insured escalation inflation protection"
+   }
+  ]
+ },
+ "money to rest at home after a very long hospital stay": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "domiciliary hospitalization",
+    "query": "domiciliary hospitalization"
+   },
+   {
+    "facet": "post-hospitalization expenses",
+    "query": "post-hospitalization medical expenses"
+   }
+  ]
+ },
+ "too ill to pay next year's premium": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "premium waiver",
+    "query": "premium waiver waiver of premium critical illness disability"
+   },
+   {
+    "facet": "renewal",
+    "query": "renewal of policy grace period for renewal"
+   }
+  ]
+ },
+ "I am not an Indian citizen": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "eligibility",
+    "query": "citizenship requirement"
+   },
+   {
+    "facet": "eligibility",
+    "query": "resident status"
+   }
+  ]
+ },
+ "bomb blast by terrorists": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "exclusion",
+    "query": "act of terrorism"
+   },
+   {
+    "facet": "exclusion",
+    "query": "war and nuclear perils"
+   }
+  ]
+ },
+ "job as a chemical factory worker now, must I tell you": {
+  "kind": "fact",
+  "sub": [
+   {
+    "facet": "change of occupation",
+    "query": "change in occupation"
+   },
+   {
+    "facet": "hazard disclosure",
+    "query": "hazardous occupation disclosure"
+   }
+  ]
+ },
+ "I drank poison on purpose": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "exclusions",
+    "query": "self-inflicted injury"
+   },
+   {
+    "facet": "exclusions",
+    "query": "suicide or attempted suicide"
+   }
+  ]
+ },
+ "circumcision for my son": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "circumcision",
+    "query": "circumcision"
+   },
+   {
+    "facet": "specific exclusions",
+    "query": "circumcision exclusion"
+   }
+  ]
+ },
+ "losing weight by surgery": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "bariatric surgery",
+    "query": "bariatric surgery coverage"
+   },
+   {
+    "facet": "weight loss surgery",
+    "query": "obesity treatment surgery"
+   }
+  ]
+ },
+ "treatment for smoking and drugs": {
+  "kind": "coverage",
+  "sub": [
+   {
+    "facet": "exclusion",
+    "query": "substance abuse treatment"
+   },
+   {
+    "facet": "exclusion",
+    "query": "de-addiction treatment"
+   }
+  ]
+ }
+}

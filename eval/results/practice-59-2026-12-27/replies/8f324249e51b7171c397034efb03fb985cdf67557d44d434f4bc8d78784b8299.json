@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":["Bajaj My Health Care"],"sub_queries":[{"facet":"sum insured exhaustion","query":"sum insured reinstatement"},{"facet":"rehospitalisation interval","query":"subsequent hospitalization typhoid pneumonia"}]}

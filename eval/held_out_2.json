@@ -1,0 +1,306 @@
+[
+ {
+  "id": "H03",
+  "type": "several",
+  "set": "held_out",
+  "status": "checked",
+  "question": "My mother had a bad asthma attack. No hospital had a free room, so the doctor treated her at home for 5 days. Can we claim?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "not covered",
+  "expected_answer": "No. Home treatment can be covered when no hospital room is free and it lasts more than 3 days, but asthma is on the list this cover leaves out.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 11",
+    "pdf_page": 14,
+    "quote": "Asthma, Bronchitis, Tonsillitis"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 11",
+    "pdf_page": 14,
+    "quote": "non-availability of room in a hospital"
+   }
+  ],
+  "note": "Every condition for home treatment is met, so stopping there gives a wrong yes.",
+  "must_say": [
+   "asthma"
+  ]
+ },
+ {
+  "id": "H05",
+  "type": "several",
+  "set": "held_out",
+  "status": "checked",
+  "question": "I went river rafting on holiday in Goa, broke my leg and had surgery in hospital. Will they pay?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "Yes. The adventure sports exclusion is only for people taking part as a professional. A holiday trip is not that. It is paid as hospital treatment for an accident, within the room limit. Treatment has to be in India, and Goa is.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section D, Excl09",
+    "pdf_page": 18,
+    "quote": "participation as a professional in hazardous or adventure sports"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 1",
+    "pdf_page": 8,
+    "quote": "because of Illness or Accidental Bodily Injury sustained or contracted during the Policy Period"
+   }
+  ],
+  "note": "Rafting is named in the exclusion, so missing the word professional gives a wrong no.",
+  "must_say": [
+   "professional"
+  ],
+  "supporting": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section D, clause 10",
+    "pdf_page": 19,
+    "quote": "Any medical treatment received outside India is not covered under this Policy"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section E, clause 26",
+    "pdf_page": 25,
+    "quote": "will have to be taken in India only"
+   }
+  ]
+ },
+ {
+  "id": "H06",
+  "type": "several",
+  "set": "held_out",
+  "status": "checked",
+  "question": "I have had this policy for 4 years and declared my diabetes when I bought it. Six months ago I raised my cover from 5 lakh to 10 lakh. Is my diabetes treatment covered now, and up to how much?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "Yes, up to the original 5 lakh, plus any bonus already earned, because the 36-month wait is over for that part. The wait starts again for the extra 5 lakh, and only about 6 months of it have passed.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section D, Excl01",
+    "pdf_page": 17,
+    "quote": "In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increased",
+    "or": [
+     {
+      "policy": "Bajaj My Health Care",
+      "clause": "Section E, clause 21",
+      "pdf_page": 25,
+      "quote": "the Waiting Period shall start afresh only for the"
+     }
+    ]
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Table of Benefits",
+    "pdf_page": 44,
+    "quote": "Pre-Existing Disease | 36 months"
+   }
+  ],
+  "note": "Section E, clause 21, p.25 says the same about raised cover.",
+  "must_say": [
+   "5 lakh|5 lac|5,00,000",
+   "36 month|3 year"
+  ],
+  "supporting": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 14 (Cumulative Bonus)",
+    "pdf_page": 15,
+    "quote": "will be increased by specific amount as specified in the Policy Schedule in respect of"
+   }
+  ]
+ },
+ {
+  "id": "H09",
+  "type": "schedule",
+  "set": "held_out",
+  "status": "checked",
+  "question": "I had scans 45 days before I was admitted for my operation. Will they pay for those scans?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "depends on your policy schedule",
+  "expected_answer": "It depends on the plan. Plan 1 pays for 30 days before admission, so no. Plans 2 and 3 pay for 60 days, so yes, if the scans were for the same illness and the hospital claim is accepted.",
+  "evidence": [
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Section C, clause 2",
+    "pdf_page": 9,
+    "quote": "Such Medical Expenses were incurred for the same Illness/Injury for which subsequent Hospitalisation was required"
+   },
+   {
+    "policy": "Bajaj My Health Care",
+    "clause": "Table of Benefits",
+    "pdf_page": 44,
+    "quote": "Pre/Post Hospitalization | 30/60 | 60/90 | 60/90"
+   }
+  ],
+  "note": "The table writes this as 30/60 and 60/90: days before and days after.",
+  "must_say": [
+   "30",
+   "60"
+  ]
+ },
+ {
+  "id": "H10",
+  "type": "no answer",
+  "set": "held_out",
+  "status": "checked",
+  "question": "Will the policy pay my salary for the days I miss work while in hospital?",
+  "policies": [
+   "Bajaj My Health Care"
+  ],
+  "expected_verdict": "not found",
+  "expected_answer": "I couldn't find this in the policy.",
+  "evidence": [],
+  "note": "The words salary and income do not appear in the PDF. Silent is not the same as excluded.",
+  "must_say": []
+ },
+ {
+  "id": "H11",
+  "type": "single",
+  "set": "held_out",
+  "status": "checked",
+  "question": "I paid for an ambulance myself to get to hospital, and I was admitted. Can I get that money back, and is there a limit?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "Yes, if the hospital claim is accepted. When you paid yourself, it is limited to 1% of the Annual Sum Insured, and never more than Rs 10,000 for each claim.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section d.A, clause 8",
+    "pdf_page": 16,
+    "quote": "restricted to 1% of the Annual Sum Insured maximum up to Rs.10,000 in case"
+   }
+  ],
+  "note": "A cashless ambulance is paid in full, so mixing up the two gives a wrong answer.",
+  "must_say": [
+   "1%|1 %|1 per",
+   "10,000|10000"
+  ]
+ },
+ {
+  "id": "H12",
+  "type": "schedule",
+  "set": "held_out",
+  "status": "checked",
+  "question": "My husband and I have had this family policy for 4 years. Will it pay for my delivery?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "depends on your policy schedule",
+  "expected_answer": "It depends on whether you bought the optional Maternity Cover. If you did, yes: the 36-month wait is over, and it pays up to the limit in your Policy Schedule. If you did not, no: maternity is excluded.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section d.B, clause 9",
+    "pdf_page": 39,
+    "quote": "The cover under this extension shall be available after 36 months of continuous"
+   },
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section e.i, Excl18",
+    "pdf_page": 46,
+    "quote": "This exclusion shall not be applicable in case Optional Maternity Cover has been"
+   }
+  ],
+  "note": "The time is given, so the only open fact is which option they chose. The wording gives no rupee limit.",
+  "must_say": [
+   "opt|maternity cover",
+   "36 month|3 year"
+  ]
+ },
+ {
+  "id": "H13",
+  "type": "single",
+  "set": "held_out",
+  "status": "checked",
+  "question": "I have had this policy for 3 years. Is cataract surgery covered, and how much will they pay for each eye?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "covered with conditions",
+  "expected_answer": "Yes. The 24-month wait is over. They pay up to 10% of the Annual Sum Insured, and never more than Rs 1 lakh for each eye.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section e.i, Excl02",
+    "pdf_page": 43,
+    "quote": "subject to a maximum of Rs.1 Lakh per eye"
+   }
+  ],
+  "note": "The limit is a footnote under a long list of illnesses.",
+  "must_say": [
+   "10%|10 %|10 per",
+   "1 lakh|1 lac|1,00,000|100,000"
+  ]
+ },
+ {
+  "id": "H14",
+  "type": "several",
+  "set": "held_out",
+  "status": "checked",
+  "question": "This is my first health policy. I bought it two months ago. Last week I found out I have high blood pressure and was admitted for it. Will they pay?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "not covered",
+  "expected_answer": "No. High blood pressure is excluded for the first 90 days, and only about 60 have passed.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section e.i, clause 3",
+    "pdf_page": 43,
+    "quote": "Expenses related to the treatment of the below mentioned illness within 90 days from",
+    "or": [
+     {
+      "policy": "ICICI Complete Health",
+      "clause": "Section e.i, clause 3",
+      "pdf_page": 43,
+      "quote": "Hypertension"
+     }
+    ]
+   }
+  ],
+  "note": "The general wait for illness is 30 days, so stopping there gives a wrong yes. The policy says hypertension, not high blood pressure.",
+  "must_say": [
+   "90 day|ninety"
+  ]
+ },
+ {
+  "id": "H15",
+  "type": "single",
+  "set": "held_out",
+  "status": "checked",
+  "question": "My brother is giving me one of his kidneys. Will the policy pay for the tests he needs before the operation?",
+  "policies": [
+   "ICICI Complete Health"
+  ],
+  "expected_verdict": "not covered",
+  "expected_answer": "No. The policy pays for the donor’s stay in hospital for the operation, but not for screening the donor or for costs before admission.",
+  "evidence": [
+   {
+    "policy": "ICICI Complete Health",
+    "clause": "Section d.A, clause 10",
+    "pdf_page": 18,
+    "quote": "Screening expenses of the organ donor"
+   }
+  ],
+  "note": "The benefit is on page 17 and what it leaves out is on page 18.",
+  "must_say": [
+   "screening|test"
+  ]
+ }
+]

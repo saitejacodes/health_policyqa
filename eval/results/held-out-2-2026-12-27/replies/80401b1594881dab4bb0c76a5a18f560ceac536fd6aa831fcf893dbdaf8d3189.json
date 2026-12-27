@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":[],"sub_queries":[{"facet":"pre-hospitalization expenses","query":"pre-hospitalization medical expenses"},{"facet":"diagnostic tests","query":"investigation charges before admission"}]}

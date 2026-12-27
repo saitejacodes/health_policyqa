@@ -1,0 +1,1 @@
+{"kind":"coverage","policies_named":["Star Health Assure"],"sub_queries":[{"facet":"maternity expenses","query":"maternity expenses delivery c-section"},{"facet":"waiting period","query":"maternity waiting period continuous coverage"}]}
